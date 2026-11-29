@@ -37,9 +37,31 @@ header a{font-size:.8rem}
 <div id="msg"></div>
 <div id="sc"><div id="pages"></div></div>
 <div id="zl"></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
-pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+/* libreria PDF.js: prima la copia sul sito dell'app (versione "legacy", compatibile anche con browser meno recenti
+   come Samsung Internet), poi cdnjs come riserva. Se nessuna si carica si offre di aprire il PDF con il lettore del telefono. */
+function pdfFail(why) {
+  const f = new URLSearchParams(location.search).get('file') || '';
+  document.body.classList.add('bar');
+  const m = document.getElementById('msg');
+  if (m.dataset.ko) return; m.dataset.ko = 1; m.style.top = 'calc(var(--hb) + 64px)';
+  m.innerHTML = '<p style="margin:0 0 6px;color:var(--ink);font-weight:600">' + why + '</p><p style="margin:0 0 14px">Puoi aprire il documento con il lettore PDF del telefono.</p>' +
+    (/^(pdf\/)?[\w.\-]+\.pdf$/.test(f) ? '<a href="' + f + '" style="display:inline-block;background:#fdeb05;color:#111;font-weight:700;padding:12px 18px;border-radius:10px;text-decoration:none">📄 Apri il PDF</a>' : '');
+}
+function pdfLib(srcs) {
+  return new Promise((ok, ko) => {
+    const next = i => {
+      if (i >= srcs.length) return ko();
+      const s = document.createElement('script'); s.src = srcs[i][0];
+      s.onload = () => { if (window.pdfjsLib) { pdfjsLib.GlobalWorkerOptions.workerSrc = srcs[i][1]; ok(); } else next(i + 1); };
+      s.onerror = () => next(i + 1);
+      document.head.appendChild(s);
+    };
+    next(0);
+  });
+}
+</script>
+<script>
 const params = new URLSearchParams(location.search);
 const file = params.get('file') || '';
 const start = parseInt((location.hash.match(/page=(\d+)/) || [])[1] || '1', 10);
@@ -51,9 +73,11 @@ document.getElementById('title').textContent = decodeURIComponent(file.split('/'
 
 if (!/^(pdf\/)?[\w.\-]+\.pdf$/.test(file)) {
   document.getElementById('msg').textContent = 'Documento non valido.';
-} else {
+} else pdfLib([['pdfjs/pdf.min.js', 'pdfjs/pdf.worker.min.js'], ['https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js', 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js']]).then(() => {
+  document.getElementById('msg').textContent = 'Apertura del documento…';
+  const lento = setTimeout(() => { if (!document.querySelector('.pg canvas')) pdfFail('Il documento non si è ancora aperto.'); }, 25000);
   pdfjsLib.getDocument({url: file, disableRange: true, disableAutoFetch: true}).promise.then(async d => {
-    doc = d;
+    doc = d; document.getElementById('msg').textContent = '';
     const v = (await d.getPage(1)).getViewport({scale: 1}), ratio = v.height / v.width;
     for (let i = 1; i <= d.numPages; i++) {
       const el = document.createElement('div');
@@ -72,8 +96,8 @@ if (!/^(pdf\/)?[\w.\-]+\.pdf$/.test(file)) {
     sc.addEventListener('scroll', counter, {passive: true}); counter();
     loadRatios(d);
     try { if (!localStorage.getItem('saf-viewer-hint')) { const h = document.createElement('div'); h.id = 'hint'; h.textContent = 'Allarga con due dita per ingrandire il testo, doppio tocco per ingrandire o tornare alla pagina intera.'; document.body.appendChild(h); setTimeout(() => h.remove(), 5000); h.onclick = () => h.remove(); localStorage.setItem('saf-viewer-hint', '1'); } } catch (e) {}
-  }).catch(e => { document.getElementById('msg').textContent = 'Impossibile aprire il documento: ' + e.message; });
-}
+  }).catch(e => { clearTimeout(lento); pdfFail('Impossibile aprire il documento nel lettore dell\'app (' + (e && e.message || 'errore') + ').'); });
+}, () => pdfFail('Il lettore PDF dell\'app non si è caricato.'));
 
 /* proporzioni reali di ogni pagina, lette in background: se una pagina sopra quella visibile cambia altezza, la vista non salta */
 async function loadRatios(d) {
