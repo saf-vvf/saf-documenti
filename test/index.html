@@ -284,7 +284,7 @@ button.card.tool{font:inherit;text-align:left;color:inherit;cursor:pointer;width
 .ggme-cone{position:absolute;inset:0;transition:transform .2s linear}.ggme-arr{position:absolute;left:25px;top:25px;transition:transform .3s linear;filter:drop-shadow(0 1px 3px #0009)}
 .ggme-d{position:absolute;left:32px;top:32px;width:16px;height:16px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 1px 4px #0008}
 .gglab{background:none;border:0;width:0;height:0}.gglab span{position:absolute;transform:translate(-50%,-50%);background:#e00000;color:#fff;font-weight:700;font-size:.8rem;padding:2px 8px;border-radius:999px;white-space:nowrap;box-shadow:0 1px 4px #0007;border:2px solid #fff}
-#ggask{position:fixed;inset:0;z-index:9600;background:#0009;display:flex;align-items:center;justify-content:center;padding:16px}#ggask .nv{background:var(--card,#fff);color:var(--ink);border-radius:14px;padding:16px;max-width:420px;width:100%;box-shadow:0 6px 30px #0008}
+#ggask{position:fixed;inset:0;z-index:9600;background:#0009;display:flex;align-items:center;justify-content:center;padding:16px}#ggask .nv{background:var(--surface);color:var(--ink);border-radius:14px;padding:16px;max-width:420px;width:100%;box-shadow:0 6px 30px #0008;border-top:5px solid #fdeb05}#ggask .note{color:var(--ink);opacity:.85}
 .ggaskb{display:grid;gap:8px;margin-top:10px}.ggaskb .btn{width:100%;justify-content:center}
 .geoleg{position:absolute;right:8px;bottom:22px;z-index:500;background:#fffe;color:#222;font-size:.74rem;line-height:1.5;padding:5px 8px;border-radius:8px;box-shadow:0 1px 4px #0005;pointer-events:none}
 .geolg{display:inline-block;width:18px;height:0;border-top:4px solid var(--c);vertical-align:middle;margin-right:5px}.geolg.g{border-top:3px dotted #555}.geovia{background:none;border:0}.geovia span{display:flex;width:24px;height:24px;align-items:center;justify-content:center;background:#fff;border-radius:6px;box-shadow:0 1px 4px #0007;font-size:15px}
@@ -15332,7 +15332,17 @@ function ggCompass() {
     const so = (screen.orientation && screen.orientation.angle) || window.orientation || 0;
     GG.hc = (a + so + 360) % 360; ggUpd();
   };
-  GG.ori = h;
+  GG.ori = h; GG.hcT = Date.now();
+  /* riserva per i browser che non inviano deviceorientationabsolute: sensore di orientamento assoluto (Chrome/Samsung) */
+  setTimeout(() => {
+    if (GG.hc != null || !GG.oriOn || !('AbsoluteOrientationSensor' in window)) return;
+    try {
+      const so = new AbsoluteOrientationSensor({frequency: 15, referenceFrame: 'screen'});
+      so.addEventListener('reading', () => { const [x, y, z, w] = so.quaternion, a = Math.atan2(2 * (w * z + x * y), 1 - 2 * (y * y + z * z)) * 180 / Math.PI; GG.hc = (360 - a + 360) % 360; ggUpd(); });
+      so.addEventListener('error', () => {});
+      so.start(); GG.aos = so;
+    } catch (e) {}
+  }, 2000);
   try {
     if (typeof DeviceOrientationEvent !== 'undefined' && typeof DeviceOrientationEvent.requestPermission === 'function') DeviceOrientationEvent.requestPermission().then(r => { if (r === 'granted') window.addEventListener('deviceorientation', h, true); }).catch(() => {});
     else { window.addEventListener('deviceorientationabsolute', h, true); window.addEventListener('deviceorientation', h, true); }
@@ -15422,6 +15432,7 @@ function ggClose() {
   ggStore();
   if (GG.watch != null) navigator.geolocation.clearWatch(GG.watch); GG.watch = null;
   if (GG.ori) { window.removeEventListener('deviceorientationabsolute', GG.ori, true); window.removeEventListener('deviceorientation', GG.ori, true); GG.oriOn = false; GG.hc = null; }
+  try { if (GG.aos) GG.aos.stop(); } catch (e) {} GG.aos = null;
   try { if (GG.wl) GG.wl.release(); } catch (e) {} GG.wl = null;
   document.removeEventListener('visibilitychange', ggVis);
   try { if (GG.map) GG.map.remove(); } catch (e) {} GG.map = null;
@@ -15490,7 +15501,7 @@ function ggUpd(force) {
   $('gg-d').textContent = ggKm(d);
   const msg = $('gg-m');
   if (d <= Math.max(15, Math.min(me[2], 40))) msg.innerHTML = '🎯 <b>Sei arrivato al punto</b>';
-  else msg.textContent = `GPS ±${Math.round(me[2])} m${GG.head == null ? ' · direzione: muoviti o abilita la bussola' : ' · direzione da ' + GG.hsrc}`;
+  else msg.textContent = `GPS ±${Math.round(me[2])} m · ${GG.hc != null ? 'bussola attiva' : Date.now() - (GG.hcT || 0) > 4000 ? 'bussola non disponibile' : 'bussola in avvio…'}`;
   if (GEOR.r && GG.cum) {
     const P = GEOR.r.pts; let bi = 0, bd = 1e12;
     for (let i = 0; i < P.length; i++) { const x = ggDist(me, P[i]); if (x < bd) { bd = x; bi = i; } }
