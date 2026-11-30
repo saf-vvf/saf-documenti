@@ -67,18 +67,22 @@ function pdfLib(srcs) {
 <script>
 const params = new URLSearchParams(location.search);
 const file = params.get('file') || '';
+/* nome leggibile passato dall'app (per il titolo e per il file salvato o condiviso) */
+const nome = (params.get('n') || '').replace(/[\\/:*?"<>|]+/g, '-').replace(/\s+/g, ' ').trim().slice(0, 120);
+const fname = nome ? nome + '.pdf' : decodeURIComponent(file.split('/').pop());
+const fileUrl = new URL(file, document.baseURI).href;
 const start = parseInt((location.hash.match(/page=(\d+)/) || [])[1] || '1', 10);
 const sc = document.getElementById('sc'), box = document.getElementById('pages');
 const ZMIN = 0.5, ZMAX = 8, MAXPX = 12e6;
 let doc, zoom = 1, rendered = new Map(), io;
-document.getElementById('title').textContent = decodeURIComponent(file.split('/').pop());
+document.getElementById('title').textContent = nome || decodeURIComponent(file.split('/').pop());
 
 if (!/^(pdf\/)?[\w.\-]+\.pdf$/.test(file)) {
   document.getElementById('msg').textContent = 'Documento non valido.';
 } else pdfLib([['pdfjs/pdf.min.js', 'pdfjs/pdf.worker.min.js'], ['https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js', 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js']]).then(() => {
   document.getElementById('msg').textContent = 'Apertura del documento…';
   const lento = setTimeout(() => { if (!document.querySelector('.pg canvas')) pdfFail('Il documento non si è ancora aperto.'); }, 25000);
-  pdfjsLib.getDocument({url: file, disableRange: true, disableAutoFetch: true}).promise.then(async d => {
+  pdfjsLib.getDocument({url: fileUrl, disableRange: true, disableAutoFetch: true}).promise.then(async d => {
     doc = d; document.getElementById('msg').textContent = '';
     const v = (await d.getPage(1)).getViewport({scale: 1}), ratio = v.height / v.width;
     for (let i = 1; i <= d.numPages; i++) {
@@ -292,8 +296,8 @@ function safDone(box, r, cosa, ok) {
 
 /* salva il PDF nella cartella SAFe_App, nella sottocartella del suo tipo */
 document.getElementById('dl').onclick = () => {
-  const name = decodeURIComponent(file.split('/').pop()), box = document.getElementById('svbox');
-  const sub = /^bug-/.test(name) ? 'Bugiardini' : /^(circ-|lc-)/.test(name) ? 'Circolari' : 'Manuali';
+  const base = decodeURIComponent(file.split('/').pop()), name = fname, box = document.getElementById('svbox');
+  const sub = /^bug-/.test(base) ? 'Bugiardini' : /^(circ-|lc-)/.test(base) ? 'Circolari' : 'Manuali';
   box.hidden = false; box.innerHTML = '';
   safGo(box, async () => {
     box.innerHTML = 'Salvataggio…';
@@ -308,8 +312,8 @@ document.getElementById('dl').onclick = () => {
 };
 /* condivisione: prima il file PDF, altrimenti il collegamento */
 document.getElementById('share').onclick = async () => {
-  const name = decodeURIComponent(file.split('/').pop());
-  const link = new URL(file, location.href).href;
+  const name = fname;
+  const link = fileUrl;
   const z = document.getElementById('zl');
   const say = t => { z.textContent = t; z.classList.add('on'); clearTimeout(zlT); zlT = setTimeout(() => z.classList.remove('on'), 2200); };
   try {

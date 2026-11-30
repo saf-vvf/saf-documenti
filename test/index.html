@@ -14173,7 +14173,20 @@ temaApply(temaGet());
 })();
 const levelHasContent = id => D.schede.some(s => MAN[s.manuale].livello === id) || D.circolari.some(c => c.livelli.includes(id));
 const VIEWER = 'viewer.html?file=';
-const pdf = (url, p) => VIEWER + encodeURIComponent(url) + (p ? '#page=' + p : '');
+/* nome leggibile del documento (usato dal lettore per il file salvato o condiviso) */
+let FNM = null;
+function docNome(url) {
+  if (!FNM) {
+    FNM = {}; const put = (u, n) => { if (u && n && !FNM[u]) FNM[u] = n; }, anno = x => { const m = /(19|20)\d\d/.exec(x || ''); return m ? ' (' + m[0] + ')' : ''; };
+    (D.manuali || []).forEach(m => put(m.url || m.file, m.titolo + anno(m.id)));
+    (D.altri_manuali || []).forEach(a => put(a.url || a.file, (a.sigla && a.titolo.indexOf(a.sigla) !== 0 ? a.sigla + ' – ' : '') + a.titolo + anno(a.id)));
+    (D.circolari || []).forEach(c => put(c.url || c.file, (c.numero ? (c.tipo === 'circolare' && !/^(lett|circ)/i.test(c.numero) ? 'Circolare ' : '') + c.numero + ' – ' : '') + c.titolo));
+    if (D.sacche && D.sacche.fonte) put(D.sacche.fonte.url, D.sacche.fonte.titolo.replace(/"/g, '') + ' (' + D.sacche.fonte.ed + ')');
+    (D.bugiardini || []).forEach(b => { const P = (D.produttori || {})[b.produttore], pn = String(P && P.nome || b.produttore || '').replace(/\s*\(.*?\)\s*/g, ' ').trim().replace(/\s*(S\.?p\.?A\.?|S\.?r\.?l\.?|GmbH|Inc\.?|Ltd\.?|AG)\s*$/i, '').trim(); put(b.url || b.file, (pn && b.titolo.toLowerCase().indexOf(pn.toLowerCase()) !== 0 ? pn + ' – ' : '') + b.titolo); });
+  }
+  return FNM[url] || '';
+}
+const pdf = (url, p) => { const n = docNome(url); return VIEWER + encodeURIComponent(url) + (n ? '&n=' + encodeURIComponent(n) : '') + (p ? '#page=' + p : ''); };
 const PUB = 'https://saf-vvf.github.io/saf-documenti/';
 const SHIC = '<svg class="shic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>';
 const shareBtn = (url, title) => `<button type="button" class="btn ghost seg shr" data-doc="${esc(url)}" data-tit="${esc(title)}">${SHIC} Condividi</button>`;
@@ -15708,7 +15721,7 @@ function bindInst() { iosBar();
 /* --- condivisione dei documenti senza aprire il visualizzatore --- */
 const SHPREP = {};
 async function shareDoc(btn) {
-  const url = btn.dataset.doc, tit = btn.dataset.tit || url, name = url.split('/').pop(), link = PUB + 'viewer.html?file=' + encodeURIComponent(url);
+  const url = btn.dataset.doc, tit = btn.dataset.tit || url, dn = docNome(url), name = dn ? dn.replace(/[\\/:*?"<>|]+/g, '-').replace(/\s+/g, ' ').trim().slice(0, 120) + '.pdf' : url.split('/').pop(), link = PUB + 'viewer.html?file=' + encodeURIComponent(url);
   const old = btn.dataset.lbl || btn.innerHTML; btn.dataset.lbl = old;
   const say = (t, k) => { btn.innerHTML = t; clearTimeout(btn._t); if (!k) btn._t = setTimeout(() => btn.innerHTML = old, 2500); };
   try {
