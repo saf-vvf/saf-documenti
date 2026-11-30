@@ -264,16 +264,20 @@ button.card.tool{font:inherit;text-align:left;color:inherit;cursor:pointer;width
 .geoseta{position:absolute;left:56px;right:8px;bottom:12px;flex-wrap:wrap;z-index:500;display:flex;gap:8px;justify-content:center;pointer-events:none}.geoseta .btn{pointer-events:auto;box-shadow:0 2px 8px #0006}.geoseta .btn.ghost{background:var(--surface)}
 .btn.geobig#geo-guide{width:100%;justify-content:center}
 #geoguide{position:fixed;inset:0;z-index:9500;background:var(--bg,#111);display:flex;flex-direction:column}
-#geoguide .ggtop{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:6px;padding:calc(env(safe-area-inset-top) + 6px) 8px 6px;background:#1d232b;color:#fff;align-items:stretch}
-.ggdir{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:64px}.ggdir small{font-size:.68rem;opacity:.85;white-space:nowrap}
+#geoguide .ggtop{display:grid;grid-template-columns:58px repeat(3,minmax(0,1fr));gap:5px;padding:calc(env(safe-area-inset-top) + 6px) 6px 6px;background:#1d232b;color:#fff;align-items:stretch}
+.ggdir{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0}.ggdir small{font-size:.62rem;opacity:.85;text-align:center;line-height:1.1}
 #gg-arr{transition:transform .25s linear;filter:drop-shadow(0 1px 2px #000a)}
-.ggt{background:#2c343e;border-radius:10px;padding:6px 8px;display:flex;flex-direction:column;justify-content:center;min-width:0}.ggt small{font-size:.66rem;opacity:.8;line-height:1.15}.ggt b{font-size:1.15rem;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ggt{background:#2c343e;border-radius:10px;padding:5px 6px;display:flex;flex-direction:column;justify-content:center;min-width:0;text-align:center}.ggt small{font-size:.68rem;opacity:.85;line-height:1.1}.ggt b{font-size:clamp(.95rem,4.4vw,1.25rem);line-height:1.25;white-space:nowrap}.ggt i{font-style:normal;font-size:.6rem;opacity:.7;line-height:1.1}
 #geoguide .ggmap{flex:1;min-height:0;isolation:isolate;z-index:0}
 .ggmsg{position:absolute;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top) + 86px);z-index:600;background:#000c;color:#fff;font-size:.8rem;padding:4px 12px;border-radius:999px;white-space:nowrap;max-width:94vw;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
-.ggst{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom) + 74px);z-index:600;background:#fffe;color:#111;font-size:.85rem;font-weight:600;padding:5px 12px;border-radius:999px;box-shadow:0 1px 6px #0006;white-space:nowrap}
+.ggst{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(100% + 8px);z-index:600;background:#fffe;color:#111;font-size:.85rem;font-weight:600;padding:5px 12px;border-radius:999px;box-shadow:0 1px 6px #0006;white-space:nowrap}
 .ggdot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d50000;animation:ggb 1s infinite;vertical-align:-1px}@keyframes ggb{50%{opacity:.2}}
-.ggbar{display:flex;gap:6px;align-items:center;padding:8px 8px calc(env(safe-area-inset-bottom) + 8px);background:#1d232b;flex-wrap:wrap}.ggbar>span:first-child{display:flex;gap:6px;flex-wrap:wrap}.ggsp{flex:1}
-.ggb{border:2px solid #fdeb05;background:#2c343e;color:#fff;font:inherit;font-weight:700;font-size:.9rem;padding:9px 12px;border-radius:10px;cursor:pointer}.ggb.red{background:#c62828;border-color:#c62828}.ggb.yel{background:#fdeb05;color:#111}.ggb.on{background:#fdeb05;color:#111}.ggx{border-color:#5f6b78}
+.ggbar{position:relative;z-index:650;display:flex;gap:5px;align-items:center;padding:8px 6px calc(env(safe-area-inset-bottom) + 8px);background:#1d232b;flex-wrap:nowrap}.ggbar>span{display:flex;gap:5px}.ggsp{flex:1}
+.ggb{border:2px solid #fdeb05;background:#2c343e;color:#fff;font:inherit;font-weight:700;font-size:.84rem;padding:9px 9px;white-space:nowrap;border-radius:10px;cursor:pointer}.ggb.red{background:#c62828;border-color:#c62828}.ggb.yel{background:#fdeb05;color:#111}.ggb.on{background:#fdeb05;color:#111}.ggx{border-color:#5f6b78}
+.ggic{display:flex;align-items:center;justify-content:center;padding:7px 10px}.ggic.on{color:#111}
+.ggsv,.safhint{font-size:.85rem;line-height:1.4}.ggsv{position:absolute;left:8px;right:8px;bottom:calc(100% + 44px);z-index:700;background:#fff;color:#111;border-radius:12px;padding:10px 12px;box-shadow:0 2px 12px #0008}
+.safhint{background:color-mix(in srgb,#fdeb05 12%,transparent);border:1px solid #fdeb05;border-radius:10px;padding:8px 10px;color:var(--ink)}.ggsv .safhint{color:#111;background:#fffbd6}
+.safgo{margin-top:6px;border:2px solid #fdeb05;background:#fdeb05;color:#111;font:inherit;font-weight:700;padding:6px 14px;border-radius:8px;cursor:pointer}
 .ggme{background:none;border:0}.ggme-c{position:relative;width:44px;height:44px}.ggme-d{position:absolute;left:14px;top:14px;width:16px;height:16px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 1px 4px #0008}
 .ggme-h{position:absolute;inset:0;transition:transform .25s linear}.ggme-h::before{content:"";position:absolute;left:50%;top:0;margin-left:-11px;border-left:11px solid transparent;border-right:11px solid transparent;border-bottom:20px solid #1a73e8cc}
 .geoleg{position:absolute;right:8px;bottom:22px;z-index:500;background:#fffe;color:#222;font-size:.74rem;line-height:1.5;padding:5px 8px;border-radius:8px;box-shadow:0 1px 4px #0005;pointer-events:none}
@@ -14162,7 +14166,7 @@ temaApply(temaGet());
   document.head.appendChild(st);
 })();
 const levelHasContent = id => D.schede.some(s => MAN[s.manuale].livello === id) || D.circolari.some(c => c.livelli.includes(id));
-const VIEWER = 'https://saf-vvf.github.io/saf-documenti/viewer.html?file=';
+const VIEWER = 'viewer.html?file=';
 const pdf = (url, p) => VIEWER + encodeURIComponent(url) + (p ? '#page=' + p : '');
 const PUB = 'https://saf-vvf.github.io/saf-documenti/';
 const SHIC = '<svg class="shic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>';
@@ -15001,7 +15005,6 @@ function geoRender() {
   const txt = GEOS.src !== 'gps';
   const fsel = fl.find(x => x[0] === fm) || fl[0];
   o.innerHTML = `<div class="card geo lab sdinfo" style="--lc:#2e7d32"><h4>${txt ? '📌 Punto trovato' : '📍 La tua posizione'}</h4><p class="note" style="margin:0 0 6px">${src}</p>
-    ${txt ? `<button class="btn geobig" id="geo-guide" style="margin-bottom:8px">🧭 Guida fino al punto${GEOR.r ? ' (con il percorso)' : ''}</button>` : ''}
     <div class="btns"><button class="btn ghost" id="geo-mapbtn">🗺️ ${GEOMAP ? 'Nascondi la mappa' : 'Mostra sulla mappa'}</button>${txt ? `<a class="btn ghost" href="${sdNav([GEOS.lat, GEOS.lon])}" target="_blank" rel="noopener">🚗 Naviga con Google Maps</a>` : ''}</div>
     <div class="sdmapbox" id="geo-mapbox" hidden></div>
 </div>
@@ -15075,7 +15078,9 @@ function geoRouteBox() {
     ${GEOR.start === 'map' ? `<div class="georow2"><span class="note">${GEOR.pick ? '🎯 Metti il mirino sul punto di partenza e tocca <b>Imposta partenza qui</b>' : GEOR.sp ? `Partenza: ${GEOR.sp[0].toFixed(5)}, ${GEOR.sp[1].toFixed(5)}` : 'Partenza non ancora scelta'}</span>${GEOR.pick ? '' : `<button type="button" class="btn ghost" id="geo-pick" style="padding:6px 12px">🎯 ${GEOR.sp ? 'Cambia' : 'Scegli sulla mappa'}</button>`}</div>` : ''}
     <div class="georow2"><span class="note">Tipo</span><select id="geo-prof">${GPROF.map(([k, n]) => `<option value="${k}"${k === GEOR.prof ? ' selected' : ''}>${n}</option>`).join('')}</select></div>
     <div class="btns" style="margin-top:8px"><button class="btn" id="geo-route">Calcola il percorso</button>${r ? `<button class="btn ghost geopaste" id="geo-gpx">⬇️ Salva GPX</button>` : ''}</div>
-    <p class="note" id="geo-rm" style="margin:6px 0 0">${r ? `${r.legs && r.legs.length > 1 ? r.legs.map(l => `${l.t === 'auto' ? '🚗 In auto' : '🥾 A piedi'}: <b>${l.km.toFixed(1).replace('.', ',')} km</b>, circa ${geoMin(l.min)}${l.t !== 'auto' && l.up >= 10 ? `, ↗ ${Math.round(l.up)} m` : ''}${l.t !== 'auto' && l.dn >= 10 ? ` ↘ ${Math.round(l.dn)} m` : ''}`).join('<br>') + '<br>Totale: ' : ''}<b>${(r.km).toFixed(1).replace('.', ',')} km</b>${r.min ? ` · circa ${geoMin(r.min)}` : ''}${r.legs && r.legs.length > 1 ? '' : r.up ? ` · ↗ ${Math.round(r.up)} m` : ''} · ${esc((GPROF.find(x => x[0] === r.prof) || [, ''])[1])}${r.bars && r.bars.length ? `<br>🚧 ${r.bars.length === 1 ? '1 sbarra o cancello' : r.bars.length + ' sbarre o cancelli'} sul percorso in auto: considerati transitabili per i mezzi di soccorso.` : ''}${r.aq === 2 ? '<br><b style="color:#e65100">⚠️ L\'ultimo tratto senza sentiero fino al punto attraversa un corso d\'acqua: controlla sulla mappa di arrivare dalla riva giusta.</b>' : r.aq === 1 ? '<br>⚠️ L\'ultimo tratto fino al punto attraversa un ruscello.' : ''}${r.n > 1 ? `<br><span style="font-size:.85em">Scelto l'accesso più rapido tra ${r.n} possibili (conta anche il dislivello a piedi${r.prof === 'mix' ? ' ed evita la riva sbagliata dei corsi d\'acqua' : ''}).${r.prof === 'mix' && r.soc === false ? ' Profilo dei mezzi di soccorso non disponibile: usate solo le strade aperte al traffico.' : ''}</span>` : ''}${r.kt ? '<br>' + Object.keys(GTER).filter(k => r.kt[k] >= .05).map(k => `<span class="geolg" style="--c:${GTER[k][1]}"></span>${GTER[k][0]} ${r.kt[k].toFixed(1).replace('.', ',')} km`).join(' · ') : ''}` : ''}</p></div>`;
+    <div class="note" id="geo-gpxm" style="margin:6px 0 0"></div>
+    <p class="note" id="geo-rm" style="margin:6px 0 0">${r ? `${r.legs && r.legs.length > 1 ? r.legs.map(l => `${l.t === 'auto' ? '🚗 In auto' : '🥾 A piedi'}: <b>${l.km.toFixed(1).replace('.', ',')} km</b>, circa ${geoMin(l.min)}${l.t !== 'auto' && l.up >= 10 ? `, ↗ ${Math.round(l.up)} m` : ''}${l.t !== 'auto' && l.dn >= 10 ? ` ↘ ${Math.round(l.dn)} m` : ''}`).join('<br>') + '<br>Totale: ' : ''}<b>${(r.km).toFixed(1).replace('.', ',')} km</b>${r.min ? ` · circa ${geoMin(r.min)}` : ''}${r.legs && r.legs.length > 1 ? '' : r.up ? ` · ↗ ${Math.round(r.up)} m` : ''} · ${esc((GPROF.find(x => x[0] === r.prof) || [, ''])[1])}${r.bars && r.bars.length ? `<br>🚧 ${r.bars.length === 1 ? '1 sbarra o cancello' : r.bars.length + ' sbarre o cancelli'} sul percorso in auto: considerati transitabili per i mezzi di soccorso.` : ''}${r.aq === 2 ? '<br><b style="color:#e65100">⚠️ L\'ultimo tratto senza sentiero fino al punto attraversa un corso d\'acqua: controlla sulla mappa di arrivare dalla riva giusta.</b>' : r.aq === 1 ? '<br>⚠️ L\'ultimo tratto fino al punto attraversa un ruscello.' : ''}${r.n > 1 ? `<br><span style="font-size:.85em">Scelto l'accesso più rapido tra ${r.n} possibili (conta anche il dislivello a piedi${r.prof === 'mix' ? ' ed evita la riva sbagliata dei corsi d\'acqua' : ''}).${r.prof === 'mix' && r.soc === false ? ' Profilo dei mezzi di soccorso non disponibile: usate solo le strade aperte al traffico.' : ''}</span>` : ''}${r.kt ? '<br>' + Object.keys(GTER).filter(k => r.kt[k] >= .05).map(k => `<span class="geolg" style="--c:${GTER[k][1]}"></span>${GTER[k][0]} ${r.kt[k].toFixed(1).replace('.', ',')} km`).join(' · ') : ''}` : ''}</p>
+    <button class="btn geobig" id="geo-guide" style="margin-top:10px">🧭 Guida fino al punto${r ? ' con il percorso' : ''}</button></div>`;
 }
 /* un tratto calcolato da BRouter tra due punti con un profilo */
 /* profilo BRouter "mezzi di soccorso": sterrate e piste percorribili, divieti ignorati, sbarre e cancelli non bloccano
@@ -15234,6 +15239,50 @@ function geoPickOpen() {
   bx.scrollIntoView({behavior: 'smooth', block: 'center'});
 }
 function geoRedraw() { const y = window.scrollY; geoRender(); bindGeoOut(); window.scrollTo(0, y); }
+/* SAFe – salvataggio dei file nella cartella SAFe_App del telefono, divisa per tipo (Manuali, Circolari, Bugiardini,
+   Percorsi calcolati, Tracciati GPS). Dove il browser lo permette (Chrome per Android 132+, Chrome/Edge su computer)
+   si sceglie una volta la cartella (consigliata Download) e l'app la ricorda; altrimenti il file va nei Download
+   con il nome "SAFe_App - <tipo> - <file>". */
+const SAFDIR = {
+  db() { return new Promise((ok, ko) => { const r = indexedDB.open('safe-fs', 1); r.onupgradeneeded = () => r.result.createObjectStore('h'); r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error); }); },
+  async get() { try { const d = await this.db(); return await new Promise(ok => { const q = d.transaction('h').objectStore('h').get('root'); q.onsuccess = () => ok(q.result || null); q.onerror = () => ok(null); }); } catch (e) { return null; } },
+  async put(h) { try { const d = await this.db(); await new Promise(ok => { const t = d.transaction('h', 'readwrite'); t.objectStore('h').put(h, 'root'); t.oncomplete = ok; t.onerror = ok; }); } catch (e) {} },
+  async del() { try { const d = await this.db(); await new Promise(ok => { const t = d.transaction('h', 'readwrite'); t.objectStore('h').delete('root'); t.oncomplete = ok; t.onerror = ok; }); } catch (e) {} }
+};
+async function safSave(blob, name, sub) {
+  if (window.showDirectoryPicker && window.indexedDB) {
+    try {
+      let root = await SAFDIR.get();
+      if (root) { let p = await root.queryPermission({mode: 'readwrite'}); if (p !== 'granted') p = await root.requestPermission({mode: 'readwrite'}); if (p !== 'granted') root = null; }
+      if (!root) {
+        const h = await window.showDirectoryPicker({id: 'safe-app', mode: 'readwrite', startIn: 'downloads'});
+        root = /^safe_app$/i.test(h.name) ? h : await h.getDirectoryHandle('SAFe_App', {create: true});
+        await SAFDIR.put(root);
+      }
+      const dir = await root.getDirectoryHandle(sub, {create: true});
+      const fh = await dir.getFileHandle(name, {create: true}), w = await fh.createWritable();
+      await w.write(blob); await w.close();
+      return {ok: true, where: 'SAFe_App › ' + sub + ' › ' + name};
+    } catch (e) {
+      if (e && e.name === 'AbortError') return {abort: true};
+      await SAFDIR.del();
+    }
+  }
+  const n = 'SAFe_App - ' + sub + ' - ' + name, a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = n; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  return {ok: true, dl: true, where: 'Download › ' + n};
+}
+/* la prima volta (se il browser permette di scegliere la cartella) si spiega cosa fare prima di aprire la scelta */
+async function safGo(box, save) {
+  if (window.showDirectoryPicker && window.indexedDB && !(await SAFDIR.get()) && box) {
+    box.innerHTML = '<div class="safhint">📁 <b>Scegli dove salvare i file dell\'app.</b><br>Nella finestra che si apre entra in <b>Download</b>, crea la cartella <b>SAFe_App</b> (pulsante “Nuova cartella” o ⋮) e selezionala con <b>Usa questa cartella</b> → <b>Consenti</b>. L\'app la ricorderà e ci creerà dentro le sottocartelle.<br><button type="button" class="safgo">Continua</button></div>';
+    box.querySelector('.safgo').onclick = () => save();
+    return;
+  }
+  save();
+}
+
 /* ================= GUIDA FINO AL PUNTO =================
    mappa a tutto schermo con percorso, propria posizione e direzione (bussola o GPS), distanza dal punto, distanza sul
    percorso, dislivello mancante (quote dal modello del terreno Open-Meteo/Copernicus, altrimenti GPS), registrazione
@@ -15277,14 +15326,13 @@ function ggOpen() {
   ggDem([to]).then(e => { if (e && e[0] != null) { GG.zTo = e[0]; ggUpd(); } }).catch(() => {});
   const w = document.createElement('div'); w.id = 'geoguide';
   w.innerHTML = `<div class="ggtop">
-    <div class="ggdir"><svg id="gg-arr" viewBox="0 0 40 40" width="46" height="46"><path d="M20 3 L33 35 L20 27 L7 35 Z" fill="#fdeb05" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg><small id="gg-brg">—</small></div>
-    <div class="ggt"><small>Al punto (in linea d'aria)</small><b id="gg-d">—</b></div>
-    <div class="ggt"><small>${r ? 'Sul percorso' : 'Percorso'}</small><b id="gg-r">${r ? '—' : 'non calcolato'}</b></div>
-    <div class="ggt"><small>Dislivello mancante</small><b id="gg-z">—</b></div></div>
+    <div class="ggdir"><svg id="gg-arr" viewBox="0 0 40 40" width="44" height="44"><path d="M20 3 L33 35 L20 27 L7 35 Z" fill="#fdeb05" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg><small id="gg-brg">—</small></div>
+    <div class="ggt"><small>Al punto</small><b id="gg-d">—</b><i>in linea d'aria</i></div>
+    <div class="ggt"><small>Sul percorso</small><b id="gg-r">—</b><i id="gg-ri">${r ? 'da percorrere' : 'non calcolato'}</i></div>
+    <div class="ggt"><small>Dislivello</small><b id="gg-z">—</b><i id="gg-zi">mancante</i></div></div>
     <div class="ggmap"></div>
     <div class="ggmsg" id="gg-m">⏳ Cerco la tua posizione…</div>
-    <div class="ggst" id="gg-st" hidden></div>
-    <div class="ggbar"><span id="gg-recb"></span><span class="ggsp"></span><button type="button" class="ggb" id="gg-ctr" title="Segui la mia posizione">🎯</button><button type="button" class="ggb ggx" id="gg-x">✕ Esci</button></div>`;
+    <div class="ggbar"><div class="ggst" id="gg-st" hidden></div><div class="ggsv" id="gg-sv" hidden></div><span id="gg-recb"></span><span class="ggsp"></span><button type="button" class="ggb ggic" id="gg-ctr" title="Centra sulla mia posizione" aria-label="Centra sulla mia posizione"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.6" fill="currentColor" stroke="none"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/></svg></button><button type="button" class="ggb ggx" id="gg-x">✕ Esci</button></div>`;
   document.body.appendChild(w); document.body.classList.add('sdnoscroll');
   try { history.pushState({gguide: 1}, '', location.href); } catch (e) {}
   w.querySelector('#gg-x').onclick = () => { if (history.state && history.state.gguide) history.back(); else ggClose(); };
@@ -15373,11 +15421,11 @@ function ggUpd(force) {
     const P = GEOR.r.pts; let bi = 0, bd = 1e12;
     for (let i = 0; i < P.length; i++) { const x = ggDist(me, P[i]); if (x < bd) { bd = x; bi = i; } }
     const rest = GG.cum[GG.cum.length - 1] - GG.cum[bi] + bd;
-    $('gg-r').innerHTML = bd > 150 ? `<span style="color:#ff9800">fuori di ${ggKm(bd)}</span>` : ggKm(rest);
+    $('gg-r').innerHTML = bd > 150 ? `<span style="color:#ff9800">${ggKm(bd)}</span>` : ggKm(rest); $('gg-ri').innerHTML = bd > 150 ? '<span style="color:#ff9800">fuori percorso</span>' : 'da percorrere';
     if (bd <= 150 && P[bi][2] != null) GG.zRt = P[bi][2]; else GG.zRt = null;
   }
   const zMe = GG.zMe != null ? GG.zMe : GG.zRt != null ? GG.zRt : me[3];
-  if (GG.zTo != null && zMe != null) { const dz = Math.round(GG.zTo - zMe); $('gg-z').textContent = (dz > 0 ? '↗ +' : dz < 0 ? '↘ ' : '') + dz + ' m'; $('gg-z').title = GG.zMe != null ? 'Quote dal modello del terreno' : 'Quota attuale dal GPS'; } else $('gg-z').innerHTML = '<span style="font-size:.8rem;opacity:.7">non disponibile</span>';
+  if (GG.zTo != null && zMe != null) { const dz = Math.round(GG.zTo - zMe); $('gg-z').textContent = (dz > 0 ? '↗ +' : dz < 0 ? '↘ ' : '') + dz + ' m'; $('gg-z').title = GG.zMe != null ? 'Quote dal modello del terreno' : 'Quota attuale dal GPS'; } else { $('gg-z').textContent = '—'; $('gg-zi').textContent = 'non disponibile'; }
   if (GG.segs.length) { const s = ggStats(), st = $('gg-st'); st.hidden = false; st.innerHTML = `${GG.rec === 1 ? '<span class="ggdot"></span> Registrazione' : GG.rec === 2 ? '⏸ In pausa' : '⏹ Traccia terminata'} · ${ggKm(s.d)} · ${Math.floor(s.t / 3600000) ? Math.floor(s.t / 3600000) + ' h ' : ''}${Math.round(s.t / 60000) % 60} min${s.up >= 5 ? ' · ↗ ' + Math.round(s.up) + ' m' : ''}`; }
 }
 function ggBtns() {
@@ -15386,7 +15434,7 @@ function ggBtns() {
   b.innerHTML = GG.rec === 0 ? B('gg-rec', '⏺ Registra traccia', 'red')
     : GG.rec === 1 ? B('gg-pau', '⏸ Sospendi') + B('gg-stop', '⏹ Termina')
     : GG.rec === 2 ? B('gg-res', '▶ Riprendi', 'red') + B('gg-stop', '⏹ Termina')
-    : B('gg-save', GG.saved ? '✓ Salvata · salva di nuovo' : '💾 Salva GPX', 'yel') + B('gg-del', '🗑️ Scarta');
+    : B('gg-save', GG.saved ? '✓ Salva ancora' : '💾 Salva GPX', 'yel') + B('gg-del', '🗑️ Scarta');
   const on = (id, f) => { const e = document.getElementById(id); if (e) e.onclick = () => { f(); ggStore(); ggBtns(); ggUpd(true); }; };
   on('gg-rec', () => { GG.segs = [[]]; GG.tAcc = 0; GG.tSt = Date.now(); GG.rec = 1; GG.saved = false; });
   on('gg-pau', () => { GG.tAcc += Date.now() - GG.tSt; GG.rec = 2; });
@@ -15399,27 +15447,25 @@ function ggBtns() {
 function ggSaveGpx() {
   const x = v => v.toFixed(6), dt = new Date(), nm = 'Traccia SAFe ' + dt.toLocaleDateString('it-IT') + ' ' + dt.toLocaleTimeString('it-IT', {hour: '2-digit', minute: '2-digit'});
   const g = `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="SAFe – Supporto Operatore SAF" xmlns="http://www.topografix.com/GPX/1/1">\n<metadata><name>${nm}</name><time>${dt.toISOString()}</time></metadata>\n<wpt lat="${x(GEOS.lat)}" lon="${x(GEOS.lon)}"><name>Punto da raggiungere</name></wpt>\n<trk><name>${nm}</name>\n${GG.segs.map(sg => '<trkseg>\n' + sg.map(q => `<trkpt lat="${x(q[0])}" lon="${x(q[1])}">${q[2] != null ? `<ele>${q[2]}</ele>` : ''}<time>${new Date(q[3]).toISOString()}</time></trkpt>`).join('\n') + '\n</trkseg>').join('\n')}\n</trk>\n</gpx>\n`;
-  const name = 'traccia-safe-' + dt.toISOString().slice(0, 16).replace(/[-:T]/g, '') + '.gpx', m = document.getElementById('gg-m');
-  const scarica = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([g], {type: 'application/gpx+xml'})); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000); if (m) m.innerHTML = '✓ Traccia salvata nei <b>Download</b> del telefono (' + esc(name) + ').'; };
-  GG.saved = true;
-  let f = null; try { f = new File([g], name, {type: 'application/gpx+xml'}); } catch (e) {}
-  if (f && navigator.canShare && navigator.canShare({files: [f]})) { navigator.share({files: [f], title: nm}).catch(e => { if (e.name !== 'AbortError') scarica(); }); return; }
-  scarica();
+  const name = 'traccia-' + dt.toISOString().slice(0, 16).replace(/[-:T]/g, '') + '.gpx', box = document.getElementById('gg-sv');
+  box.hidden = false;
+  safGo(box, async () => {
+    const r = await safSave(new Blob([g], {type: 'application/gpx+xml'}), name, 'Tracciati GPS');
+    if (r.abort) { box.hidden = true; return; }
+    GG.saved = true; ggBtns();
+    box.innerHTML = '✓ Traccia salvata in <b>' + esc(r.where) + '</b> <button type="button" class="safgo" onclick="this.parentNode.hidden=true">OK</button>';
+  });
 }
 function geoGpx() {
   const r = GEOR.r; if (!r) return;
   const x = v => v.toFixed(6), nm = 'Percorso SAFe ' + new Date().toLocaleDateString('it-IT');
   const g = `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="SAFe – Supporto Operatore SAF" xmlns="http://www.topografix.com/GPX/1/1">\n<metadata><name>${nm}</name></metadata>\n<wpt lat="${x(r.from[0])}" lon="${x(r.from[1])}"><name>Partenza</name></wpt>\n${r.via ? `<wpt lat="${x(r.via[0])}" lon="${x(r.via[1])}"><name>Fine tratto in auto</name></wpt>\n` : ''}${(r.bars || []).map(q => `<wpt lat="${x(q[0])}" lon="${x(q[1])}"><name>${q[2]}</name></wpt>\n`).join('')}<wpt lat="${x(GEOS.lat)}" lon="${x(GEOS.lon)}"><name>Arrivo</name></wpt>\n<trk><name>${nm}</name><trkseg>\n${r.pts.map(p => `<trkpt lat="${x(p[0])}" lon="${x(p[1])}">${p[2] != null && !isNaN(p[2]) ? `<ele>${Math.round(p[2])}</ele>` : ''}</trkpt>`).join('\n')}\n</trkseg></trk>\n</gpx>\n`;
-  const name = 'percorso-safe.gpx', m = document.getElementById('geo-rm');
-  const msg = t => { if (!m) return; m.querySelector('.gpxm')?.remove(); m.insertAdjacentHTML('beforeend', `<span class="gpxm"><br>${t}</span>`); };
-  const scarica = () => {
-    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([g], {type: 'application/gpx+xml'})); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
-    msg('✓ File <b>' + name + '</b> salvato nei <b>Download</b> del telefono: aprilo da lì con l\'app di mappe o condividilo.');
-  };
-  /* Android non permette di condividere file .gpx dalle app web: si prova, altrimenti si salva il file */
-  let f = null; try { f = new File([g], name, {type: 'application/gpx+xml'}); } catch (e) {}
-  if (f && navigator.canShare && navigator.canShare({files: [f]})) { navigator.share({files: [f], title: nm}).catch(e => { if (e.name !== 'AbortError') scarica(); }); return; }
-  scarica();
+  const dt = new Date(), name = 'percorso-' + dt.toISOString().slice(0, 16).replace(/[-:T]/g, '') + '.gpx';
+  const box = document.getElementById('geo-gpxm');
+  safGo(box, async () => {
+    const r = await safSave(new Blob([g], {type: 'application/gpx+xml'}), name, 'Percorsi calcolati');
+    if (box && !r.abort) box.innerHTML = '✓ Percorso salvato in <b>' + esc(r.where) + '</b>';
+  });
 }
 const geoUri = () => /Android/i.test(navigator.userAgent) ? `geo:${GEOS.lat.toFixed(6)},${GEOS.lon.toFixed(6)}?q=${GEOS.lat.toFixed(6)},${GEOS.lon.toFixed(6)}(Posizione)` : `https://maps.google.com/?q=${GEOS.lat.toFixed(6)},${GEOS.lon.toFixed(6)}`;
 function geoText(id) {
