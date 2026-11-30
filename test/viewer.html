@@ -254,13 +254,16 @@ async function safSave(blob, name, sub) {
       if (root) { let p = await root.queryPermission({mode: 'readwrite'}); if (p !== 'granted') p = await root.requestPermission({mode: 'readwrite'}); if (p !== 'granted') root = null; }
       if (!root) {
         const h = await window.showDirectoryPicker({id: 'safe-app', mode: 'readwrite', startIn: 'downloads'});
-        root = /^safe_app$/i.test(h.name) ? h : await h.getDirectoryHandle('SAFe_App', {create: true});
+        /* la cartella scelta diventa la cartella dell'app, qualunque nome abbia; se però è una cartella generale
+           (Download, Documenti…) o contiene già SAFe_App, si usa la sottocartella SAFe_App */
+        let sub0 = null; try { sub0 = await h.getDirectoryHandle('SAFe_App'); } catch (e) {}
+        root = sub0 || (/^(download|downloads|documents|documenti|0|emulated|sdcard|storage|home)$/i.test(h.name) ? await h.getDirectoryHandle('SAFe_App', {create: true}) : h);
         await SAFDIR.put(root);
       }
       const dir = await root.getDirectoryHandle(sub, {create: true});
       const fh = await dir.getFileHandle(name, {create: true}), w = await fh.createWritable();
       await w.write(blob); await w.close();
-      return {ok: true, where: 'SAFe_App › ' + sub + ' › ' + name};
+      return {ok: true, where: root.name + ' › ' + sub + ' › ' + name, dir: true};
     } catch (e) {
       if (e && e.name === 'AbortError') return {abort: true};
       await SAFDIR.del();
@@ -274,11 +277,17 @@ async function safSave(blob, name, sub) {
 /* la prima volta (se il browser permette di scegliere la cartella) si spiega cosa fare prima di aprire la scelta */
 async function safGo(box, save) {
   if (window.showDirectoryPicker && window.indexedDB && !(await SAFDIR.get()) && box) {
-    box.innerHTML = '<div class="safhint">📁 <b>Scegli dove salvare i file dell\'app.</b><br>Nella finestra che si apre entra in <b>Download</b>, crea la cartella <b>SAFe_App</b> (pulsante “Nuova cartella” o ⋮) e selezionala con <b>Usa questa cartella</b> → <b>Consenti</b>. L\'app la ricorderà e ci creerà dentro le sottocartelle.<br><button type="button" class="safgo">Continua</button></div>';
+    box.innerHTML = '<div class="safhint">📁 <b>Scegli dove salvare i file dell\'app.</b><br>Nella finestra che si apre entra in <b>Download</b>, crea una cartella (consigliato il nome <b>SAFe_App</b>) e selezionala con <b>Usa questa cartella</b> → <b>Consenti</b>. L\'app la ricorderà e ci creerà dentro le sottocartelle.<br><button type="button" class="safgo">Continua</button></div>';
     box.querySelector('.safgo').onclick = () => save();
     return;
   }
   save();
+}
+/* dopo il salvataggio: dove è finito il file e, se si è scelta una cartella, la possibilità di cambiarla */
+function safDone(box, r, cosa, ok) {
+  box.innerHTML = '✓ ' + cosa + ' salvat' + (/a$/.test(cosa) ? 'a' : 'o') + ' in <b>' + String(r.where).replace(/[<>&]/g, '') + '</b><br><button type="button" class="safgo" data-ok>OK</button>' + (r.dir ? ' <button type="button" class="safgo safch" data-ch>📁 Cambia cartella</button>' : '');
+  box.querySelector('[data-ok]').onclick = () => { box.hidden = true; if (ok) ok(); };
+  const ch = box.querySelector('[data-ch]'); if (ch) ch.onclick = async () => { await SAFDIR.del(); box.innerHTML = 'Al prossimo salvataggio potrai scegliere un\'altra cartella. <button type="button" class="safgo" data-ok>OK</button>'; box.querySelector('[data-ok]').onclick = () => { box.hidden = true; }; };
 }
 
 /* salva il PDF nella cartella SAFe_App, nella sottocartella del suo tipo */
@@ -292,7 +301,7 @@ document.getElementById('dl').onclick = () => {
       const data = doc ? await doc.getData() : await (await fetch(file)).arrayBuffer();
       const r = await safSave(new Blob([data], {type: 'application/pdf'}), name, sub);
       if (r.abort) { box.hidden = true; return; }
-      box.innerHTML = '✓ Salvato in <b>' + r.where.replace(/[<>&]/g, '') + '</b> <button type="button" class="safgo" id="svok">OK</button>';
+      safDone(box, r, 'Documento'); return;
     } catch (e) { box.innerHTML = 'Salvataggio non riuscito. <button type="button" class="safgo" id="svok">OK</button>'; }
     const ok = document.getElementById('svok'); if (ok) ok.onclick = () => { box.hidden = true; };
   });
