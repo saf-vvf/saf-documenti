@@ -280,8 +280,12 @@ button.card.tool{font:inherit;text-align:left;color:inherit;cursor:pointer;width
 .safgo{margin-top:6px;border:2px solid #fdeb05;background:#fdeb05;color:#111;font:inherit;font-weight:700;padding:6px 14px;border-radius:8px;cursor:pointer}
 .sdloc{position:absolute;left:10px;bottom:76px;z-index:1000;width:44px;height:44px;border-radius:10px;border:0;background:#fff;color:#1a73e8;box-shadow:0 2px 8px #0005;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
 .sdloc.wait svg{animation:gsp 1.2s linear infinite}.sdloc.ko{color:#c62828}
-.ggme{background:none;border:0}.ggme-c{position:relative;width:44px;height:44px}.ggme-d{position:absolute;left:14px;top:14px;width:16px;height:16px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 1px 4px #0008}
-.ggme-h{position:absolute;inset:0;transition:transform .25s linear}.ggme-h::before{content:"";position:absolute;left:50%;top:0;margin-left:-11px;border-left:11px solid transparent;border-right:11px solid transparent;border-bottom:20px solid #1a73e8cc}
+.ggme{background:none;border:0}.ggme-c{position:relative;width:80px;height:80px}
+.ggme-cone{position:absolute;inset:0;transition:transform .2s linear}.ggme-arr{position:absolute;left:25px;top:25px;transition:transform .3s linear;filter:drop-shadow(0 1px 3px #0009)}
+.ggme-d{position:absolute;left:32px;top:32px;width:16px;height:16px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 1px 4px #0008}
+.gglab{background:none;border:0;width:0;height:0}.gglab span{position:absolute;transform:translate(-50%,-50%);background:#e00000;color:#fff;font-weight:700;font-size:.8rem;padding:2px 8px;border-radius:999px;white-space:nowrap;box-shadow:0 1px 4px #0007;border:2px solid #fff}
+#ggask{position:fixed;inset:0;z-index:9600;background:#0009;display:flex;align-items:center;justify-content:center;padding:16px}#ggask .nv{background:var(--card,#fff);color:var(--ink);border-radius:14px;padding:16px;max-width:420px;width:100%;box-shadow:0 6px 30px #0008}
+.ggaskb{display:grid;gap:8px;margin-top:10px}.ggaskb .btn{width:100%;justify-content:center}
 .geoleg{position:absolute;right:8px;bottom:22px;z-index:500;background:#fffe;color:#222;font-size:.74rem;line-height:1.5;padding:5px 8px;border-radius:8px;box-shadow:0 1px 4px #0005;pointer-events:none}
 .geolg{display:inline-block;width:18px;height:0;border-top:4px solid var(--c);vertical-align:middle;margin-right:5px}.geolg.g{border-top:3px dotted #555}.geovia{background:none;border:0}.geovia span{display:flex;width:24px;height:24px;align-items:center;justify-content:center;background:#fff;border-radius:6px;box-shadow:0 1px 4px #0007;font-size:15px}
 .geohint{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:500;background:#000b;color:#fff;font-size:.78rem;padding:4px 10px;border-radius:999px;pointer-events:none;white-space:nowrap}.geodrop{background:none;border:0}.geodrop svg{filter:drop-shadow(0 2px 3px #0007)}.geohelp summary{cursor:pointer;color:var(--muted)}.geohelp ul{padding-left:18px;margin:6px 0}.geohelp li{margin:4px 0}.geohelp code{font-size:.8rem;background:var(--bg);padding:1px 4px;border-radius:4px}
@@ -15326,7 +15330,7 @@ function ggCompass() {
     else if ((e.absolute || e.type === 'deviceorientationabsolute') && e.alpha != null) a = (360 - e.alpha) % 360;
     if (a == null) return;
     const so = (screen.orientation && screen.orientation.angle) || window.orientation || 0;
-    GG.head = (a + so + 360) % 360; GG.hsrc = 'bussola'; ggUpd();
+    GG.hc = (a + so + 360) % 360; ggUpd();
   };
   GG.ori = h;
   try {
@@ -15339,10 +15343,33 @@ function ggDem(pts) {
   return geoFetch(u, {}, 10000).then(r => r.ok ? r.json() : Promise.reject()).then(j => j.elevation);
 }
 function ggOpen() {
-  if (!GEOS || document.getElementById('geoguide')) return;
+  if (!GEOS || document.getElementById('geoguide') || document.getElementById('ggask')) return;
   ggCompass();
+  ggLoad();
+  if (GG.segs.length) return ggAsk();
+  ggStart(true);
+}
+/* c'è una traccia in memoria non salvata: si chiede cosa farne prima di aprire la guida */
+function ggAsk() {
+  const s = ggStats(), w = document.createElement('div'); w.id = 'ggask';
+  w.innerHTML = `<div class="nv"><p style="margin:0 0 4px;font-size:1.1rem;font-weight:700">Traccia non ancora salvata</p>
+    <p class="note" style="margin:0 0 10px">In memoria c'è una traccia ${GG.rec === 3 ? 'terminata' : 'in pausa'} di <b>${ggKm(s.d)}</b>${GG.segs[0] && GG.segs[0][0] ? ' del ' + new Date(GG.segs[0][0][3]).toLocaleString('it-IT', {day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit'}) : ''}. Cosa vuoi fare prima di avviare la guida?</p>
+    <div id="ggask-sv"></div>
+    <div class="ggaskb"><button class="btn" id="ggask-s">💾 Salva e avvia una nuova traccia</button>${GG.rec === 2 ? '<button class="btn ghost geopaste" id="ggask-c">▶ Continua questa traccia</button>' : ''}<button class="btn ghost geopaste" id="ggask-d">🗑️ Scartala e avvia una nuova traccia</button><button class="btn ghost" id="ggask-x">Annulla</button></div></div>`;
+  document.body.appendChild(w);
+  const fine = nuova => { w.remove(); if (nuova) { GG.segs = []; GG.tAcc = 0; GG.rec = 0; GG.saved = false; ggStore(); } ggStart(nuova); };
+  w.querySelector('#ggask-x').onclick = () => { w.remove(); if (GG.ori) { window.removeEventListener('deviceorientationabsolute', GG.ori, true); window.removeEventListener('deviceorientation', GG.ori, true); GG.oriOn = false; } };
+  w.querySelector('#ggask-d').onclick = () => fine(true);
+  const c = w.querySelector('#ggask-c'); if (c) c.onclick = () => { GG.segs.push([]); GG.tSt = Date.now(); GG.rec = 1; fine(false); };
+  w.querySelector('#ggask-s').onclick = () => {
+    if (GG.rec !== 3) { if (GG.rec === 1) GG.tAcc += Date.now() - GG.tSt; GG.rec = 3; GG.segs = GG.segs.filter(x => x.length); }
+    ggSaveGpx(document.getElementById('ggask-sv'), r => { if (r && !r.abort) fine(true); });
+  };
+}
+function ggStart(nuova) {
   try { if (navigator.wakeLock) navigator.wakeLock.request('screen').then(w => { GG.wl = w; }).catch(() => {}); } catch (e) {}
-  ggLoad(); GG.follow = true; GG.t = 0;
+  if (nuova) { GG.segs = [[]]; GG.tAcc = 0; GG.tSt = Date.now(); GG.rec = 1; GG.saved = false; ggStore(); }
+  GG.follow = true; GG.t = 0; GG.hg = null; GG.hgFrom = null;
   const to = [GEOS.lat, GEOS.lon], r = GEOR.r;
   GG.cum = null;
   if (r && r.pts && r.pts.length > 1) { GG.cum = [0]; for (let i = 1; i < r.pts.length; i++) GG.cum.push(GG.cum[i - 1] + ggDist(r.pts[i - 1], r.pts[i])); }
@@ -15361,7 +15388,7 @@ function ggOpen() {
   try { history.pushState({gguide: 1}, '', location.href); } catch (e) {}
   w.querySelector('#gg-x').onclick = () => {
     const esci = () => { if (history.state && history.state.gguide) history.back(); else ggClose(); };
-    if (GG.rec === 3 && !GG.saved) { const b = document.getElementById('gg-sv'); b.hidden = false; b.innerHTML = '⚠️ <b>La traccia non è ancora stata salvata.</b><br>Resterà nel telefono e la ritroverai riaprendo la guida.<br><button type="button" class="safgo" id="gg-sv1">💾 Salva GPX</button> <button type="button" class="safgo" id="gg-sv2" style="background:#fff">Esci comunque</button>'; b.querySelector('#gg-sv1').onclick = ggSaveGpx; b.querySelector('#gg-sv2').onclick = esci; return; }
+    if (GG.rec === 3 && !GG.saved) { const b = document.getElementById('gg-sv'); b.hidden = false; b.innerHTML = '⚠️ <b>La traccia non è ancora stata salvata.</b><br>Resterà nel telefono e la ritroverai riaprendo la guida.<br><button type="button" class="safgo" id="gg-sv1">💾 Salva GPX</button> <button type="button" class="safgo" id="gg-sv2" style="background:#fff">Esci comunque</button>'; b.querySelector('#gg-sv1').onclick = () => ggSaveGpx(); b.querySelector('#gg-sv2').onclick = esci; return; }
     esci();
   };
   w.querySelector('#gg-ctr').onclick = () => { GG.follow = true; w.querySelector('#gg-ctr').classList.add('on'); if (GG.me && GG.map) GG.map.setView([GG.me[0], GG.me[1]], Math.max(GG.map.getZoom(), 16)); };
@@ -15380,6 +15407,7 @@ function ggOpen() {
     GG.ly = {trk: L.layerGroup().addTo(m), acc: null, me: null, line: null};
     ggDrawTrk();
     if (r && r.pts) m.fitBounds(r.pts.map(q => [q[0], q[1]]), {padding: [30, 30]}); else m.setView(to, 15);
+    m.on('zoomend moveend', ggLab);
     m.on('dragstart', () => { GG.follow = false; const c = document.getElementById('gg-ctr'); if (c) c.classList.remove('on'); });
     setTimeout(() => m.invalidateSize(), 200);
     ggUpd();
@@ -15393,7 +15421,7 @@ function ggClose() {
   if (GG.rec === 1) { GG.tAcc += Date.now() - GG.tSt; GG.rec = 2; }
   ggStore();
   if (GG.watch != null) navigator.geolocation.clearWatch(GG.watch); GG.watch = null;
-  if (GG.ori) { window.removeEventListener('deviceorientationabsolute', GG.ori, true); window.removeEventListener('deviceorientation', GG.ori, true); GG.oriOn = false; GG.head = null; }
+  if (GG.ori) { window.removeEventListener('deviceorientationabsolute', GG.ori, true); window.removeEventListener('deviceorientation', GG.ori, true); GG.oriOn = false; GG.hc = null; }
   try { if (GG.wl) GG.wl.release(); } catch (e) {} GG.wl = null;
   document.removeEventListener('visibilitychange', ggVis);
   try { if (GG.map) GG.map.remove(); } catch (e) {} GG.map = null;
@@ -15403,7 +15431,10 @@ window.addEventListener('popstate', e => { if (document.getElementById('geoguide
 function ggPos(p) {
   const c = p.coords, me = [c.latitude, c.longitude, c.accuracy, c.altitude, c.altitudeAccuracy, p.timestamp];
   const prev = GG.me; GG.me = me;
-  if (!GG.hsrc || GG.hsrc === 'GPS') { if (c.heading != null && !isNaN(c.heading) && (c.speed || 0) > .7) { GG.head = c.heading; GG.hsrc = 'GPS'; } }
+  /* direzione di marcia dal GPS: quella fornita dal telefono o, se manca, quella tra due posizioni distanti almeno 8 m */
+  if (c.heading != null && !isNaN(c.heading) && (c.speed || 0) > .7) GG.hg = c.heading;
+  else if (GG.hgFrom && ggDist(GG.hgFrom, me) >= Math.max(8, c.accuracy * .6)) GG.hg = ggBear(GG.hgFrom, me);
+  if (!GG.hgFrom || ggDist(GG.hgFrom, me) >= Math.max(8, c.accuracy * .6)) GG.hgFrom = [me[0], me[1]];
   if (GG.rec === 1 && c.accuracy <= 40) {
     const sg = GG.segs[GG.segs.length - 1], last = sg && sg[sg.length - 1];
     if (!last || ggDist(last, me) >= Math.max(5, c.accuracy / 3)) { sg.push([+c.latitude.toFixed(6), +c.longitude.toFixed(6), c.altitude != null ? Math.round(c.altitude) : null, Date.now()]); ggDrawTrk(); if (!GG.lastSave || Date.now() - GG.lastSave > 10000) { GG.lastSave = Date.now(); ggStore(); } }
@@ -15414,12 +15445,20 @@ function ggPos(p) {
     const L = window.L, ll = [me[0], me[1]];
     if (!GG.ly.me) {
       GG.ly.acc = L.circle(ll, {radius: me[2], color: '#1a73e8', weight: 1, fillOpacity: .12, interactive: false}).addTo(GG.map);
-      GG.ly.me = L.marker(ll, {icon: L.divIcon({className: 'ggme', html: '<div class="ggme-c"><div class="ggme-h"></div><div class="ggme-d"></div></div>', iconSize: [44, 44], iconAnchor: [22, 22]}), zIndexOffset: 1000}).addTo(GG.map);
+      GG.ly.me = L.marker(ll, {icon: L.divIcon({className: 'ggme', html: '<div class="ggme-c"><svg class="ggme-cone" viewBox="0 0 80 80" width="80" height="80"><defs><radialGradient id="ggcg" cx="40" cy="40" r="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1a73e8" stop-opacity=".55"/><stop offset="1" stop-color="#1a73e8" stop-opacity="0"/></radialGradient></defs><path d="M40 40 L22 4 A40 40 0 0 1 58 4 Z" fill="url(#ggcg)"/></svg><svg class="ggme-arr" viewBox="0 0 30 30" width="30" height="30"><path d="M15 2 L26 27 L15 21 L4 27 Z" fill="#1a73e8" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></svg><div class="ggme-d"></div></div>', iconSize: [80, 80], iconAnchor: [40, 40]}), zIndexOffset: 1000}).addTo(GG.map);
       GG.ly.line = L.polyline([ll, [GEOS.lat, GEOS.lon]], {color: '#e00000', weight: 4, opacity: .9, dashArray: '10 8', interactive: false}).addTo(GG.map);
+      GG.ly.lab = L.marker(ll, {icon: L.divIcon({className: 'gglab', html: '<span></span>', iconSize: [0, 0]}), interactive: false, keyboard: false}).addTo(GG.map);
       if (GG.follow) GG.map.setView(ll, Math.max(GG.map.getZoom(), 16));
     } else { GG.ly.acc.setLatLng(ll).setRadius(me[2]); GG.ly.me.setLatLng(ll); GG.ly.line.setLatLngs([ll, [GEOS.lat, GEOS.lon]]); if (GG.follow && (!prev || ggDist(prev, me) > 2)) GG.map.panTo(ll, {animate: true}); }
   }
   ggUpd(true);
+}
+/* etichetta della distanza sulla linea rossa: a metà se la linea è corta sullo schermo, altrimenti vicino a me */
+function ggLab() {
+  const m = GG.map, me = GG.me; if (!m || !me || !GG.ly.lab) return;
+  const a = m.latLngToLayerPoint([me[0], me[1]]), b = m.latLngToLayerPoint([GEOS.lat, GEOS.lon]), dx = b.x - a.x, dy = b.y - a.y, l = Math.hypot(dx, dy);
+  const k = l > 220 ? 110 / l : .5;
+  GG.ly.lab.setLatLng(m.layerPointToLatLng(L.point(a.x + dx * k, a.y + dy * k)));
 }
 function ggDrawTrk() {
   if (!GG.map || !GG.ly.trk) return; GG.ly.trk.clearLayers();
@@ -15436,9 +15475,16 @@ function ggUpd(force) {
   const me = GG.me, to = [GEOS.lat, GEOS.lon], $ = id => document.getElementById(id);
   if (!$('geoguide')) return;
   const arr = $('gg-arr'), mk = GG.ly.me && GG.ly.me.getElement && GG.ly.me.getElement();
-  if (mk) { const h = mk.querySelector('.ggme-h'); if (h) { h.style.display = GG.head == null ? 'none' : ''; h.style.transform = `rotate(${GG.head || 0}deg)`; } }
+  if (mk) {
+    const cn = mk.querySelector('.ggme-cone'), ar = mk.querySelector('.ggme-arr'), dt = mk.querySelector('.ggme-d');
+    if (cn) { cn.style.display = GG.hc == null ? 'none' : ''; cn.style.transform = `rotate(${GG.hc || 0}deg)`; }
+    if (ar) { ar.style.display = GG.hg == null ? 'none' : ''; ar.style.transform = `rotate(${GG.hg || 0}deg)`; }
+    if (dt) dt.style.display = GG.hg == null ? '' : 'none';
+  }
   if (!me) return;
+  GG.head = GG.hc != null ? GG.hc : GG.hg; GG.hsrc = GG.hc != null ? 'bussola' : GG.hg != null ? 'GPS' : '';
   const d = ggDist(me, to), b = ggBear(me, to), rel = GG.head == null ? b : (b - GG.head + 360) % 360;
+  if (GG.ly.lab) { ggLab(); const e = GG.ly.lab.getElement && GG.ly.lab.getElement(); if (e) e.firstChild.textContent = ggKm(d); }
   arr.style.transform = `rotate(${rel}deg)`;
   $('gg-brg').textContent = GG.head == null ? `${ggCard(b)} ${Math.round(b)}° (nord in alto)` : `${ggCard(b)} ${Math.round(b)}°`;
   $('gg-d').textContent = ggKm(d);
@@ -15468,19 +15514,21 @@ function ggBtns() {
   on('gg-pau', () => { GG.tAcc += Date.now() - GG.tSt; GG.rec = 2; });
   on('gg-res', () => { GG.segs.push([]); GG.tSt = Date.now(); GG.rec = 1; });
   on('gg-stop', () => { if (GG.rec === 1) GG.tAcc += Date.now() - GG.tSt; GG.rec = 3; GG.segs = GG.segs.filter(s => s.length); if (!GG.segs.length) GG.rec = 0; });
-  on('gg-save', ggSaveGpx);
+  on('gg-save', () => ggSaveGpx());
   const del = document.getElementById('gg-del');
   if (del) del.onclick = () => { if (!del.dataset.ok) { del.dataset.ok = 1; del.textContent = '⚠️ Tocca ancora per scartare'; setTimeout(() => { if (document.body.contains(del)) { delete del.dataset.ok; del.textContent = '🗑️ Scarta'; } }, 4000); return; } GG.segs = []; GG.rec = 0; GG.tAcc = 0; ggStore(); ggDrawTrk(); const st = document.getElementById('gg-st'); if (st) st.hidden = true; ggBtns(); };
 }
-function ggSaveGpx() {
+function ggSaveGpx(box0, cb) {
   const x = v => v.toFixed(6), dt = new Date(), nm = 'Traccia SAFe ' + dt.toLocaleDateString('it-IT') + ' ' + dt.toLocaleTimeString('it-IT', {hour: '2-digit', minute: '2-digit'});
   const g = `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="SAFe – Supporto Operatore SAF" xmlns="http://www.topografix.com/GPX/1/1">\n<metadata><name>${nm}</name><time>${dt.toISOString()}</time></metadata>\n<wpt lat="${x(GEOS.lat)}" lon="${x(GEOS.lon)}"><name>Punto da raggiungere</name></wpt>\n<trk><name>${nm}</name>\n${GG.segs.map(sg => '<trkseg>\n' + sg.map(q => `<trkpt lat="${x(q[0])}" lon="${x(q[1])}">${q[2] != null ? `<ele>${q[2]}</ele>` : ''}<time>${new Date(q[3]).toISOString()}</time></trkpt>`).join('\n') + '\n</trkseg>').join('\n')}\n</trk>\n</gpx>\n`;
-  const name = 'traccia-' + dt.toISOString().slice(0, 16).replace(/[-:T]/g, '') + '.gpx', box = document.getElementById('gg-sv');
+  const name = 'traccia-' + dt.toISOString().slice(0, 16).replace(/[-:T]/g, '') + '.gpx', box = box0 && box0.nodeType ? box0 : document.getElementById('gg-sv');
+  if (typeof cb !== 'function') cb = null;
   box.hidden = false;
   safGo(box, async () => {
     const r = await safSave(new Blob([g], {type: 'application/gpx+xml'}), name, 'Tracciati GPS');
-    if (r.abort) { box.hidden = true; return; }
+    if (r.abort) { box.hidden = true; if (cb) cb(r); return; }
     GG.saved = true; ggStore(); ggBtns();
+    if (cb) return cb(r);
     safDone(box, r, 'Traccia');
   });
 }
