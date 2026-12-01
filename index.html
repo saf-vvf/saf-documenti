@@ -244,7 +244,7 @@ button.card.tool{font:inherit;text-align:left;color:inherit;cursor:pointer;width
 .geoinw{position:relative}.geoinw textarea{padding-right:42px;padding-bottom:36px}
 .geoclr{position:absolute;top:12px;right:6px;width:32px;height:32px;border-radius:50%;border:0;background:var(--line);color:var(--ink);font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center}.geoclr[hidden]{display:none}
 .btn.geopaste{border:2px solid #fdeb05}
-.geo3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}.geo3 .btn{margin:0;padding:8px 4px;font-size:.84rem;line-height:1.2;text-align:center;justify-content:center;white-space:normal;min-width:0}
+.geo3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}.geo3b{margin-top:0}.geo3b .btn{min-height:52px}.geo3 .btn{margin:0;padding:8px 4px;font-size:.84rem;line-height:1.2;text-align:center;justify-content:center;white-space:normal;min-width:0}
 .geoopts{display:flex;align-items:center;gap:6px;margin-top:8px}.geoopts .btn{flex:1 1 0;min-width:0;justify-content:center;text-align:center;padding-left:8px;padding-right:8px}.geoopts .note{margin:0;font-size:.8rem}
 .geogo{position:absolute;right:6px;bottom:12px;border:0;border-radius:999px;background:#fdeb05;color:#111;font:inherit;font-size:.82rem;font-weight:700;padding:5px 10px;cursor:pointer}.geogo[hidden]{display:none}
 #geo-pickbox{margin-top:10px}
@@ -262,6 +262,31 @@ button.card.tool{font:inherit;text-align:left;color:inherit;cursor:pointer;width
 .geocross{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;z-index:500;pointer-events:none;border:2px solid #c8102e;border-radius:50%;box-shadow:0 0 0 2px #fff8}
 .geocross::before,.geocross::after{content:"";position:absolute;background:#c8102e;box-shadow:0 0 0 1px #fff8}.geocross::before{left:50%;top:-12px;bottom:-12px;width:2px;margin-left:-1px}.geocross::after{top:50%;left:-12px;right:-12px;height:2px;margin-top:-1px}
 .geoseta{position:absolute;left:56px;right:8px;bottom:12px;flex-wrap:wrap;z-index:500;display:flex;gap:8px;justify-content:center;pointer-events:none}.geoseta .btn{pointer-events:auto;box-shadow:0 2px 8px #0006}.geoseta .btn.ghost{background:var(--surface)}
+.btn.geobig#geo-guide{width:100%;justify-content:center}
+#geoguide{position:fixed;inset:0;z-index:9500;background:var(--bg,#111);display:flex;flex-direction:column}
+#geoguide .ggtop{display:grid;grid-template-columns:58px repeat(3,minmax(0,1fr));gap:5px;padding:calc(env(safe-area-inset-top) + 6px) 6px 6px;background:#1d232b;color:#fff;align-items:stretch}
+.ggdir{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0}.ggdir small{font-size:.62rem;opacity:.85;text-align:center;line-height:1.1}
+#gg-arr{transition:transform .25s linear;filter:drop-shadow(0 1px 2px #000a)}
+.ggt{background:#2c343e;border-radius:10px;padding:5px 6px;display:flex;flex-direction:column;justify-content:center;min-width:0;text-align:center}.ggt small{font-size:.68rem;opacity:.85;line-height:1.1}.ggt b{font-size:clamp(.95rem,4.4vw,1.25rem);line-height:1.25;white-space:nowrap}.ggt i{font-style:normal;font-size:.6rem;opacity:.7;line-height:1.1}
+#geoguide .ggmap{flex:1;min-height:0;isolation:isolate;z-index:0}
+.ggmsg{position:absolute;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top) + 86px);z-index:600;background:#000c;color:#fff;font-size:.8rem;padding:4px 12px;border-radius:999px;white-space:nowrap;max-width:94vw;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+.ggst{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(100% + 8px);z-index:600;background:#fffe;color:#111;font-size:.85rem;font-weight:600;padding:5px 12px;border-radius:999px;box-shadow:0 1px 6px #0006;white-space:nowrap}
+.ggdot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#d50000;animation:ggb 1s infinite;vertical-align:-1px}@keyframes ggb{50%{opacity:.2}}
+.ggbar{position:relative;z-index:650;display:flex;gap:5px;align-items:center;padding:8px 6px calc(env(safe-area-inset-bottom) + 8px);background:#1d232b;flex-wrap:nowrap}.ggbar>span{display:flex;gap:5px}.ggsp{flex:1}
+.ggb{border:2px solid #fdeb05;background:#2c343e;color:#fff;font:inherit;font-weight:700;font-size:.84rem;padding:9px 9px;white-space:nowrap;border-radius:10px;cursor:pointer}.ggb.red{background:#c62828;border-color:#c62828}.ggb.yel{background:#fdeb05;color:#111}.ggb.on{background:#fdeb05;color:#111}.ggx{border-color:#5f6b78}
+.ggic{display:flex;align-items:center;justify-content:center;padding:7px 10px}.ggic.on{color:#111}
+.ggsv,.safhint{font-size:.85rem;line-height:1.4}.ggsv{position:absolute;left:8px;right:8px;bottom:calc(100% + 44px);z-index:700;background:#fff;color:#111;border-radius:12px;padding:10px 12px;box-shadow:0 2px 12px #0008}
+.safhint{background:color-mix(in srgb,#fdeb05 12%,transparent);border:1px solid #fdeb05;border-radius:10px;padding:8px 10px;color:var(--ink)}.ggsv .safhint{color:#111;background:#fffbd6}
+.safgo{margin-top:6px;border:2px solid #fdeb05;background:#fdeb05;color:#111;font:inherit;font-weight:700;padding:6px 14px;border-radius:8px;cursor:pointer}
+.sdloc{position:absolute;left:10px;bottom:76px;z-index:1000;width:44px;height:44px;border-radius:10px;border:0;background:#fff;color:#1a73e8;box-shadow:0 2px 8px #0005;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.sdloc.wait svg{animation:gsp 1.2s linear infinite}.sdloc.ko{color:#c62828}
+.ggme{background:none;border:0}.ggme-c{position:relative;width:120px;height:120px}
+.ggme-cone{position:absolute;inset:0;transition:transform .2s linear}.ggme-ray{position:absolute;left:59px;bottom:60px;width:2px;height:4000px;background:repeating-linear-gradient(to top,#0b3d91 0 10px,transparent 10px 18px);transform-origin:50% 100%;transition:transform .2s linear;pointer-events:none}
+.ggme-arr{position:absolute;left:45px;top:45px;transition:transform .3s linear;filter:drop-shadow(0 1px 3px #0009)}
+.ggme-d{position:absolute;left:49px;top:49px;width:16px;height:16px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 1px 4px #0008}
+.gglab{background:none;border:0;width:0;height:0}.gglab span{position:absolute;transform:translate(-50%,-50%);background:#e00000;color:#fff;font-weight:700;font-size:.8rem;padding:2px 8px;border-radius:999px;white-space:nowrap;box-shadow:0 1px 4px #0007;border:2px solid #fff}
+#ggask{position:fixed;inset:0;z-index:9600;background:#0009;display:flex;align-items:center;justify-content:center;padding:16px}#ggask .nv{background:var(--surface);color:var(--ink);border-radius:14px;padding:16px;max-width:420px;width:100%;box-shadow:0 6px 30px #0008;border-top:5px solid #fdeb05}#ggask .note{color:var(--ink);opacity:.85}
+.ggaskb{display:grid;gap:8px;margin-top:10px}.ggaskb .btn{width:100%;justify-content:center}
 .geoleg{position:absolute;right:8px;bottom:22px;z-index:500;background:#fffe;color:#222;font-size:.74rem;line-height:1.5;padding:5px 8px;border-radius:8px;box-shadow:0 1px 4px #0005;pointer-events:none}
 .geolg{display:inline-block;width:18px;height:0;border-top:4px solid var(--c);vertical-align:middle;margin-right:5px}.geolg.g{border-top:3px dotted #555}.geovia{background:none;border:0}.geovia span{display:flex;width:24px;height:24px;align-items:center;justify-content:center;background:#fff;border-radius:6px;box-shadow:0 1px 4px #0007;font-size:15px}
 .geohint{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:500;background:#000b;color:#fff;font-size:.78rem;padding:4px 10px;border-radius:999px;pointer-events:none;white-space:nowrap}.geodrop{background:none;border:0}.geodrop svg{filter:drop-shadow(0 2px 3px #0007)}.geohelp summary{cursor:pointer;color:var(--muted)}.geohelp ul{padding-left:18px;margin:6px 0}.geohelp li{margin:4px 0}.geohelp code{font-size:.8rem;background:var(--bg);padding:1px 4px;border-radius:4px}
@@ -12071,6 +12096,16 @@ window.SAFDATA = {
  ],
  "novita": [
   {
+   "id": "2026-12-01.1",
+   "data": "2026-12-01",
+   "voci": [
+    "Versione 1.4: nuova 🧭 Guida fino al punto nello strumento Coordinate. Mappa a tutto schermo con percorso, tua posizione, direzione di marcia (freccia) e bussola (cono e linea). Mostra distanza dal punto, distanza sul percorso e dislivello mancante.",
+    "Guida: registrazione della traccia GPS con pausa, ripresa e salvataggio in GPX. Se c'è una traccia non salvata, l'app chiede cosa farne prima di avviare la guida.",
+    "Nuova cartella SAFe_App: documenti, percorsi e tracce si salvano nelle sottocartelle Manuali, Circolari, Bugiardini, Percorsi calcolati e Tracciati GPS, con nomi leggibili. Nel lettore PDF c'è il pulsante ⬇ per salvare il documento.",
+    "Coordinate: sezione unica «Trova un punto» con tre pulsanti e pulsante per centrarsi sulla propria posizione in tutte le mappe. Il calcolo del percorso si ferma dopo 75 secondi se il servizio non risponde e propone Riprova."
+   ]
+  },
+  {
    "id": "2026-11-29.1",
    "data": "2026-11-29",
    "voci": [
@@ -12254,7 +12289,7 @@ window.SAFDATA = {
    ]
   }
  ],
- "condivisione": "*SAFe* – _Supporto Operatore SAF (v{versione})_\nL'app di consultazione per gli operatori SAF dei Vigili del Fuoco\n\nTutta la documentazione SAF in tasca, sempre aggiornata e *consultabile anche senza connessione*.\n\n📘 *Manuali* SAF di tutti i livelli, indicizzati scheda per scheda: ogni manovra o materiale si apre alla pagina giusta.\n📄 *Circolari* : {circolari} circolari divise per sezione, con allegati e correlate.\n🔧 *Bugiardini* : {bugiardini} libretti d'uso e manutenzione, collegati alle schede.\n📚 *Altri manuali* in consultazione.\n\n*Strumenti*\n🔍 Ricerca anche dentro i documenti, con filtri per specializzazione\n📏 *Normative EN*, 📖 *Glossario* e 🎒 *Controllo sacche*\n🧮 *Calcolatori* per ancoraggi, paranchi e fattore di caduta\n📍 *Coordinate* : posizione e conversione in tutti i formati, mappa topografica e percorso fino al punto (in auto fin dove si può, poi a piedi) da salvare in GPX\n🚒 *Sedi VVF* : comando competente, canali radio, sale operative e mappa di tutte le sedi d'Italia\n❓ *Quiz di autoverifica* per i mantenimenti\n📤 *Condividi* i documenti in PDF e ⚑ segnala errori dall'app\n\nPer installarla apri il link e *segui i passi successivi* :\n\nhttps://saf-vvf.github.io/saf-documenti/\n\n📱 *Android* :\napri il link in Chrome e tocca \"📲 Installa l'app\" (oppure menu ⋮ → \"Installa app\")\n\n🍏 *iPhone* :\nin Safari tocca ⋯ → Condividi → \"Aggiungi alla schermata Home\" → \"Aggiungi\"\nin Chrome tocca Condividi ⬆︎ nella barra dell'indirizzo → \"Aggiungi alla schermata Home\"\n\n_Se il link si apre dentro WhatsApp, scegli prima \"Apri in Chrome\" (o in Safari)._\n\n_Iniziativa non ufficiale: non sostituisce la documentazione ufficiale del CNVVF._\n\nSupporto:\n*Francesco Franz*\nComando VVF Pordenone · app.safe.vvf@gmail.com",
+ "condivisione": "*SAFe* – _Supporto Operatore SAF (v{versione})_\nL'app di consultazione per gli operatori SAF dei Vigili del Fuoco\n\nTutta la documentazione SAF in tasca, sempre aggiornata e *consultabile anche senza connessione*.\n\n📘 *Manuali* SAF di tutti i livelli, indicizzati scheda per scheda: ogni manovra o materiale si apre alla pagina giusta.\n📄 *Circolari* : {circolari} circolari divise per sezione, con allegati e correlate.\n🔧 *Bugiardini* : {bugiardini} libretti d'uso e manutenzione, collegati alle schede.\n📚 *Altri manuali* in consultazione.\n\n*Strumenti*\n🔍 Ricerca anche dentro i documenti, con filtri per specializzazione\n📏 *Normative EN*, 📖 *Glossario* e 🎒 *Controllo sacche*\n🧮 *Calcolatori* per ancoraggi, paranchi e fattore di caduta\n📍 *Coordinate* : posizione e conversione in tutti i formati, percorso fino al punto (in auto fin dove si può, poi a piedi) e 🧭 *guida* con bussola e registrazione della traccia in GPX\n🚒 *Sedi VVF* : comando competente, canali radio, sale operative e mappa di tutte le sedi d'Italia\n❓ *Quiz di autoverifica* per i mantenimenti\n📤 *Condividi* i documenti in PDF e ⚑ segnala errori dall'app\n\nPer installarla apri il link e *segui i passi successivi* :\n\nhttps://saf-vvf.github.io/saf-documenti/\n\n📱 *Android* :\napri il link in Chrome e tocca \"📲 Installa l'app\" (oppure menu ⋮ → \"Installa app\")\n\n🍏 *iPhone* :\nin Safari tocca ⋯ → Condividi → \"Aggiungi alla schermata Home\" → \"Aggiungi\"\nin Chrome tocca Condividi ⬆︎ nella barra dell'indirizzo → \"Aggiungi alla schermata Home\"\n\n_Se il link si apre dentro WhatsApp, scegli prima \"Apri in Chrome\" (o in Safari)._\n\n_Iniziativa non ufficiale: non sostituisce la documentazione ufficiale del CNVVF._\n\nSupporto:\n*Francesco Franz*\nComando VVF Pordenone · app.safe.vvf@gmail.com",
  "glossario": [
   {
    "t": "ABS",
@@ -14149,7 +14184,20 @@ temaApply(temaGet());
 })();
 const levelHasContent = id => D.schede.some(s => MAN[s.manuale].livello === id) || D.circolari.some(c => c.livelli.includes(id));
 const VIEWER = 'viewer.html?file=';
-const pdf = (url, p) => VIEWER + encodeURIComponent(url) + (p ? '#page=' + p : '');
+/* nome leggibile del documento (usato dal lettore per il file salvato o condiviso) */
+let FNM = null;
+function docNome(url) {
+  if (!FNM) {
+    FNM = {}; const put = (u, n) => { if (u && n && !FNM[u]) FNM[u] = n; }, anno = x => { const m = /(19|20)\d\d/.exec(x || ''); return m ? ' (' + m[0] + ')' : ''; };
+    (D.manuali || []).forEach(m => put(m.url || m.file, m.titolo + anno(m.id)));
+    (D.altri_manuali || []).forEach(a => put(a.url || a.file, (a.sigla && a.titolo.indexOf(a.sigla) !== 0 ? a.sigla + ' – ' : '') + a.titolo + anno(a.id)));
+    (D.circolari || []).forEach(c => put(c.url || c.file, (c.numero ? (c.tipo === 'circolare' && !/^(lett|circ)/i.test(c.numero) ? 'Circolare ' : '') + c.numero + ' – ' : '') + c.titolo));
+    if (D.sacche && D.sacche.fonte) put(D.sacche.fonte.url, D.sacche.fonte.titolo.replace(/"/g, '') + ' (' + D.sacche.fonte.ed + ')');
+    (D.bugiardini || []).forEach(b => { const P = (D.produttori || {})[b.produttore], pn = String(P && P.nome || b.produttore || '').replace(/\s*\(.*?\)\s*/g, ' ').trim().replace(/\s*(S\.?p\.?A\.?|S\.?r\.?l\.?|GmbH|Inc\.?|Ltd\.?|AG)\s*$/i, '').trim(); put(b.url || b.file, (pn && b.titolo.toLowerCase().indexOf(pn.toLowerCase()) !== 0 ? pn + ' – ' : '') + b.titolo); });
+  }
+  return FNM[url] || '';
+}
+const pdf = (url, p) => { const n = docNome(url); return VIEWER + encodeURIComponent(url) + (n ? '&n=' + encodeURIComponent(n) : '') + (p ? '#page=' + p : ''); };
 const PUB = 'https://saf-vvf.github.io/saf-documenti/';
 const SHIC = '<svg class="shic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>';
 const shareBtn = (url, title) => `<button type="button" class="btn ghost seg shr" data-doc="${esc(url)}" data-tit="${esc(title)}">${SHIC} Condividi</button>`;
@@ -14367,8 +14415,8 @@ function viewBugiardino(id) {
   ${b.note ? `<p class="note">${esc(b.note)}</p>` : ''}`;
 }
 
-const VER = '1.3';
-const AGG = '29/11/2026'; // data dei contenuti: aggiornarla a ogni modifica
+const VER = '1.4';
+const AGG = '01/12/2026'; // data dei contenuti: aggiornarla a ogni modifica
 try { const _v = document.querySelector('.brand .ver'); if (_v) _v.textContent = 'v' + VER; } catch (e) {}
 function viewInfo() {
   const mail = 'app.safe.vvf@gmail.com';
@@ -14955,13 +15003,11 @@ function viewCoordinate() {
   const F = [['dd', 'Gradi decimali'], ['ddm', 'Gradi e primi decimali'], ['dms', 'Gradi, primi e secondi'], ['utm', 'UTM WGS84'], ['mgrs', 'MGRS'], ['gb', 'Gauss-Boaga Roma40'], ['ed50', 'UTM ED50'], ['all', 'Tutti i formati']];
   return `<h2>Coordinate e posizione</h2>
   <p class="note">Trova la tua posizione con il GPS del telefono (funziona anche senza rete) oppure incolla delle coordinate: l'app riconosce il formato e le converte in tutti gli altri.</p>
-  <div class="card geo lab sdinfo" style="--lc:#e0a800"><h4>📍 La mia posizione</h4>
-    <button class="btn geobig" id="geo-find">📍 Trova la mia posizione</button>
-    <p class="note" id="geo-st" style="margin:8px 0 0"></p>
-  </div>
-  <div class="card geo lab sdinfo" style="--lc:#2457c5"><h4><label for="geo-in">🔎 Incolla, scrivi o scegli un punto</label></h4>
+  <div class="card geo lab sdinfo" style="--lc:#2457c5"><h4><label for="geo-in">📍 Trova un punto</label></h4>
+    <div class="geo3 geo3b"><button class="btn" id="geo-find">📍 La mia posizione</button><button class="btn ghost geopaste" id="geo-paste">📋 Incolla e trova</button><button class="btn ghost geopaste" id="geo-mpick">🗺️ Scegli sulla mappa</button></div>
+    <p class="note" id="geo-st" style="margin:6px 0 0"></p>
+    <p class="note" style="margin:8px 0 4px">oppure scrivi le coordinate:</p>
     <div class="geoinw"><textarea id="geo-in" rows="2" placeholder="Es. 45.9562, 12.66 oppure 33T UH 93628 48750" autocomplete="off" autocapitalize="characters" spellcheck="false"></textarea><button type="button" class="geoclr" id="geo-clr" aria-label="Cancella" hidden>✕</button><button type="button" class="geogo" id="geo-conv" aria-label="Trova" hidden>🔎 Trova</button></div>
-    <div class="geoopts"><button class="btn geopaste" id="geo-paste">📋 Incolla e trova</button><span class="note">oppure</span><button class="btn ghost geopaste" id="geo-mpick">🗺️ Scegli sulla mappa</button></div>
     <div class="sdmapbox" id="geo-pickbox" hidden></div>
     <p class="note" id="geo-pm" style="margin:6px 0 0"></p>
     <details class="geohelp"><summary>Formati riconosciuti</summary><ul>
@@ -14987,7 +15033,7 @@ function geoRender() {
   const txt = GEOS.src !== 'gps';
   const fsel = fl.find(x => x[0] === fm) || fl[0];
   o.innerHTML = `<div class="card geo lab sdinfo" style="--lc:#2e7d32"><h4>${txt ? '📌 Punto trovato' : '📍 La tua posizione'}</h4><p class="note" style="margin:0 0 6px">${src}</p>
-    <div class="btns"><button class="btn ghost" id="geo-mapbtn">🗺️ ${GEOMAP ? 'Nascondi la mappa' : 'Mostra sulla mappa'}</button>${txt ? `<a class="btn ghost" href="${sdNav([GEOS.lat, GEOS.lon])}" target="_blank" rel="noopener">🧭 Naviga con Google Maps</a>` : ''}</div>
+    <div class="btns"><button class="btn ghost" id="geo-mapbtn">🗺️ ${GEOMAP ? 'Nascondi la mappa' : 'Mostra sulla mappa'}</button>${txt ? `<a class="btn ghost" href="${sdNav([GEOS.lat, GEOS.lon])}" target="_blank" rel="noopener">🚗 Naviga con Google Maps</a>` : ''}</div>
     <div class="sdmapbox" id="geo-mapbox" hidden></div>
 </div>
   <div class="card geo lab sdinfo" style="--lc:#6a1b9a"><h4>📤 Condividi la posizione</h4>
@@ -14998,7 +15044,10 @@ function geoRender() {
     <div class="geo3"><button class="btn ghost geopaste" id="geo-share">📤 Condividi</button><button class="btn ghost geopaste" id="geo-copy">📋 Copia</button><a class="btn ghost geopaste" id="geo-open" href="${geoUri()}">🗺️ Apri nelle mappe</a></div>
     <p class="note" id="geo-sm" style="margin:6px 0 0"></p>
     <p class="note" style="margin:6px 0 0;font-size:.78rem">≈ Gauss-Boaga ed ED50 sono calcolati con i parametri medi nazionali (EPSG): vanno bene per trovare un punto sulla carta, non per rilievi di precisione.</p></div>
-  ${txt ? `<div class="card geo lab sdinfo" style="--lc:#00838f">${geoRouteBox()}</div>` : ''}`;
+  ${txt ? `<div class="card geo lab sdinfo" style="--lc:#00838f">${geoRouteBox()}</div>
+  <div class="card geo lab sdinfo" style="--lc:#c62828"><h4>🧭 Guida fino al punto</h4>
+    <p class="note" style="margin:0 0 8px">Mappa a tutto schermo con la tua posizione e direzione${GEOR.r ? ', il percorso calcolato' : ''}, distanza e dislivello mancanti; registrazione della traccia con salvataggio in GPX.</p>
+    <button class="btn geobig" id="geo-guide">🧭 Avvia la guida${GEOR.r ? ' con il percorso' : ''}</button></div>` : ''}`;
 }
 /* --- percorso fino al punto inserito: partenza dalla propria posizione o da un punto scelto sulla mappa; BRouter (strade, sterrate, sentieri); GPX --- */
 let GEOSHO = false, GEOIN = '';
@@ -15008,7 +15057,7 @@ let GEOSHO = false, GEOIN = '';
   if (!history.pushState) return;
   const qui = () => location.hash === '#t-coordinate', ha = () => GEOS && (GEOS.src !== 'gps' || GEOR.r);
   let sug = false; /* true quando la voce corrente è la guardia */
-  const arma = () => { if (qui() && ha() && !(history.state && history.state.geog) && !document.getElementById('exitq')) { history.pushState({geog: 1}, '', location.href); sug = true; } };
+  const arma = () => { if (qui() && ha() && !(history.state && history.state.geog) && !document.getElementById('exitq') && !document.getElementById('geoguide')) { history.pushState({geog: 1}, '', location.href); sug = true; } };
   document.addEventListener('click', () => setTimeout(arma, 0), true);
   window.addEventListener('popstate', e => {
     const era = sug; sug = !!(e.state && e.state.geog);
@@ -15060,6 +15109,7 @@ function geoRouteBox() {
     ${GEOR.start === 'map' ? `<div class="georow2"><span class="note">${GEOR.pick ? '🎯 Metti il mirino sul punto di partenza e tocca <b>Imposta partenza qui</b>' : GEOR.sp ? `Partenza: ${GEOR.sp[0].toFixed(5)}, ${GEOR.sp[1].toFixed(5)}` : 'Partenza non ancora scelta'}</span>${GEOR.pick ? '' : `<button type="button" class="btn ghost" id="geo-pick" style="padding:6px 12px">🎯 ${GEOR.sp ? 'Cambia' : 'Scegli sulla mappa'}</button>`}</div>` : ''}
     <div class="georow2"><span class="note">Tipo</span><select id="geo-prof">${GPROF.map(([k, n]) => `<option value="${k}"${k === GEOR.prof ? ' selected' : ''}>${n}</option>`).join('')}</select></div>
     <div class="btns" style="margin-top:8px"><button class="btn" id="geo-route">Calcola il percorso</button>${r ? `<button class="btn ghost geopaste" id="geo-gpx">⬇️ Salva GPX</button>` : ''}</div>
+    <div class="note" id="geo-gpxm" style="margin:6px 0 0"></div>
     <p class="note" id="geo-rm" style="margin:6px 0 0">${r ? `${r.legs && r.legs.length > 1 ? r.legs.map(l => `${l.t === 'auto' ? '🚗 In auto' : '🥾 A piedi'}: <b>${l.km.toFixed(1).replace('.', ',')} km</b>, circa ${geoMin(l.min)}${l.t !== 'auto' && l.up >= 10 ? `, ↗ ${Math.round(l.up)} m` : ''}${l.t !== 'auto' && l.dn >= 10 ? ` ↘ ${Math.round(l.dn)} m` : ''}`).join('<br>') + '<br>Totale: ' : ''}<b>${(r.km).toFixed(1).replace('.', ',')} km</b>${r.min ? ` · circa ${geoMin(r.min)}` : ''}${r.legs && r.legs.length > 1 ? '' : r.up ? ` · ↗ ${Math.round(r.up)} m` : ''} · ${esc((GPROF.find(x => x[0] === r.prof) || [, ''])[1])}${r.bars && r.bars.length ? `<br>🚧 ${r.bars.length === 1 ? '1 sbarra o cancello' : r.bars.length + ' sbarre o cancelli'} sul percorso in auto: considerati transitabili per i mezzi di soccorso.` : ''}${r.aq === 2 ? '<br><b style="color:#e65100">⚠️ L\'ultimo tratto senza sentiero fino al punto attraversa un corso d\'acqua: controlla sulla mappa di arrivare dalla riva giusta.</b>' : r.aq === 1 ? '<br>⚠️ L\'ultimo tratto fino al punto attraversa un ruscello.' : ''}${r.n > 1 ? `<br><span style="font-size:.85em">Scelto l'accesso più rapido tra ${r.n} possibili (conta anche il dislivello a piedi${r.prof === 'mix' ? ' ed evita la riva sbagliata dei corsi d\'acqua' : ''}).${r.prof === 'mix' && r.soc === false ? ' Profilo dei mezzi di soccorso non disponibile: usate solo le strade aperte al traffico.' : ''}</span>` : ''}${r.kt ? '<br>' + Object.keys(GTER).filter(k => r.kt[k] >= .05).map(k => `<span class="geolg" style="--c:${GTER[k][1]}"></span>${GTER[k][0]} ${r.kt[k].toFixed(1).replace('.', ',')} km`).join(' · ') : ''}` : ''}</p></div>`;
 }
 /* un tratto calcolato da BRouter tra due punti con un profilo */
@@ -15067,9 +15117,14 @@ function geoRouteBox() {
    (derivato da car-vario di BRouter). Si carica sul server alla prima richiesta; se non riesce si usa car-fast. */
 const BRF_SOCCORSO = "#\n# SAFe – mezzi di soccorso VVF (derivato da car-vario di BRouter, MIT)\n# - strade sterrate e piste forestali percorribili\n# - divieti di accesso ignorati (mezzi di soccorso)\n# - sbarre, cancelli e catene non bloccano il transito (l'app li segnala)\n#\n# Car-Routing based on a kinematic model\n#\n# Depending on the vmax-parameter (target-speed)\n# and can handle the costfactor\n# this can be anything from least-time routing to eco-routing\n#\n#\n---model:btools.router.KinematicModel\n\n---context:global\n\n# Car profile\nassign validForCars        = true\n\n# Use the following switches to change behaviour\nassign avoid_toll          = false  # %avoid_toll% | Avoid paid roads | boolean\nassign avoid_unpaved       = false  # %avoid_unpaved% | Avoid unpaved roads, if possible | boolean\nassign avoid_motorways     = false  # %avoid_motorways% | Avoid motorways | boolean\n\nassign add_beeline         = false  # %add_beeline% | Enable beeline on distant start/end points | boolean\nassign use_offroad         = false  # %use_offroad% | Enable additional roads | boolean\n\nassign consider_river      = false  # %consider_river% | Activate to prefer a route along rivers, lakes, etc. | boolean\nassign consider_forest     = false  # %consider_forest% | Activate to prefer a route in forest or parks | boolean\nassign consider_town       = false  # %consider_town% | Activate to bypass cities / big towns as far as possible | boolean\n\n# Kinematic model parameters\nassign vmax             = 90     # %vmax% | Target speed (in km/h) | number\nassign recup_efficiency = 0.7    # %recup_efficiency% | (ratio) | number\nassign totalweight      = 1640   # %totalweight% | Total weight of the car (in kg) | number\nassign f_roll           = 232    # %f_roll% | Rolling friction (in Newton) | number\nassign f_air            = 0.4    # %f_air% | Drag force (in Newton / (m/s)^2), 0.5*cw*A*rho | number\nassign f_recup          = 400    # %f_recup% | Newton | number\nassign p_standby        = 250    # %p_standby% | Watt | number\n\n# Turn instructions settings\nassign turnInstructionMode          = 1     # %turnInstructionMode% | Mode for the generated turn instructions | [0=none, 1=auto-choose, 2=locus-style, 3=osmand-style, 4=comment-style, 5=gpsies-style, 6=orux-style, 7=locus-old-style]\n\n# Technical parameters\nassign pass1coefficient    = 1.3\n\n\n---context:way   # following code refers to way-tags\n\n# classifier constants\nassign classifier_none        = 1\nassign classifier_ferry       = 2\n\nassign is_avoided_toll_road and  avoid_toll toll=yes\nassign is_avoided_motorway and avoid_motorways highway=motorway|motorway_link\n\n\n#\n# calculate logical car access\n#\nassign isresidentialorliving = or highway=residential|living_street living_street=yes\n\nassign caraccess\n       switch highway=motorway|motorway_link       1\n       switch highway=trunk|trunk_link             1\n       switch highway=primary|primary_link         1\n       switch highway=secondary|secondary_link     1\n       switch highway=tertiary|tertiary_link       1\n       switch highway=unclassified                 1\n       switch highway=track|road                   1\n       switch route=ferry                          1\n       switch isresidentialorliving                1\n       switch highway=service                      1\n       0\n\nassign caraccess_destination\n       switch motorcar=\n              switch motor_vehicle=\n                     switch vehicle=\n                            access=destination\n                            vehicle=destination\n                     motor_vehicle=destination\n              motorcar=destination\n\n#\n# for any change in initialclassifier, initialcost is added once\n#\nassign initialclassifier =\n     if route=ferry then classifier_ferry\n     else classifier_none\n\n\n#\n# calculate the initial cost\n# this is added to the total cost each time the costfactor\n# changed\n#\nassign initialcost =\n     if      ( and highway= not route=ferry ) then 10000\n     else if ( equal initialclassifier classifier_ferry ) then 10000\n     else 0\n\nassign accessspeedlimit = if caraccess then 999 else 0\n\nassign isbadoneway = if reversedirection=yes then ( if oneway= then junction=roundabout else oneway=yes|true|1 ) else oneway=-1\nassign onewayspeedlimit = if isbadoneway then 0 else 999\n\nassign islinktype = highway=motorway_link|trunk_link|primary_link|secondary_link|tertiary_link\n\nassign maxspeed_surface =\n  switch or surface= surface=paved|asphalt|concrete 999\n  switch surface=paving_stones|cobblestone|sett 30\n  switch surface=fine_gravel|compacted 30\n  switch surface=gravel|unpaved 25\n  15\n\nassign maxspeed_tracktype =\n  switch tracktype= 999\n  switch tracktype=grade1 40\n  switch tracktype=grade2 25\n  switch tracktype=grade3 15\n  10\n\nassign maxspeed_implicit =\n  switch highway=motorway                  999\n  switch highway=motorway_link             130\n  switch highway=trunk                     250\n  switch highway=trunk_link                100\n  switch highway=primary|primary_link      100\n  switch highway=secondary|secondary_link   90\n  switch highway=tertiary|tertiary_link     80\n  switch highway=unclassified               50\n  switch route=ferry                        10\n  switch highway=bridleway                  10\n  switch isresidentialorliving              30\n  switch highway=service                    30\n  switch highway=track|road switch tracktype=grade1 30 20\n  0\n\nassign maxspeed_forward =\n  switch maxspeed:forward=50 50\n  switch maxspeed:forward=30 30\n  switch maxspeed:forward=10 10\n  switch maxspeed:forward=20 20\n  switch maxspeed:forward=40 40\n  switch maxspeed:forward=60 60\n  switch maxspeed:forward=70 70\n  switch maxspeed:forward=80 80\n  switch maxspeed:forward=90 90\n  switch maxspeed:forward=100 100\n  switch maxspeed:forward=110 110\n  switch maxspeed:forward=120 120\n  switch maxspeed:forward=130 130\n  switch maxspeed:forward=urban 50\n  switch maxspeed:forward=rural 100\n  999\n\nassign maxspeed_backward =\n  switch maxspeed:backward=50 50\n  switch maxspeed:backward=30 30\n  switch maxspeed:backward=10 10\n  switch maxspeed:backward=20 20\n  switch maxspeed:backward=40 40\n  switch maxspeed:backward=60 60\n  switch maxspeed:backward=70 70\n  switch maxspeed:backward=80 80\n  switch maxspeed:backward=90 90\n  switch maxspeed:backward=100 100\n  switch maxspeed:backward=110 110\n  switch maxspeed:backward=120 120\n  switch maxspeed:backward=130 130\n  switch maxspeed:backward=urban 50\n  switch maxspeed:backward=rural 100\n  999\n\nassign maxspeed_explicit =\n  switch maxspeed=50 50\n  switch maxspeed=30 30\n  switch maxspeed=10 10\n  switch maxspeed=20 20\n  switch maxspeed=40 40\n  switch maxspeed=60 60\n  switch maxspeed=70 70\n  switch maxspeed=80 80\n  switch maxspeed=90 90\n  switch maxspeed=100 100\n  switch maxspeed=110 110\n  switch maxspeed=120 120\n  switch maxspeed=130 130\n  switch maxspeed=urban 50\n  switch maxspeed=rural 100\n  if reversedirection=yes then maxspeed_backward else maxspeed_forward\n\nassign maxspeed =\n  min onewayspeedlimit\n  min accessspeedlimit\n  min maxspeed_explicit\n  min maxspeed_implicit\n  min maxspeed_surface maxspeed_tracktype\n\nassign no_river_penalty\n   switch consider_river\n     switch estimated_river_class=  10\n     switch estimated_river_class=1  1.3\n     switch estimated_river_class=2  1\n     switch estimated_river_class=3  0.7\n     switch estimated_river_class=4  0.4\n     switch estimated_river_class=5  0.1\n     switch estimated_river_class=6  0 99 0\n\nassign no_forest_penalty\n   switch consider_forest\n     switch estimated_forest_class=  10\n     switch estimated_forest_class=1  0.5\n     switch estimated_forest_class=2  0.4\n     switch estimated_forest_class=3  0.25\n     switch estimated_forest_class=4  0.15\n     switch estimated_forest_class=5  0.1\n     switch estimated_forest_class=6  0 99 0\n\nassign town_penalty\n   switch consider_town\n     switch estimated_town_class=  0\n     switch estimated_town_class=1  5\n     switch estimated_town_class=2  9\n     switch estimated_town_class=3  12\n     switch estimated_town_class=4  13\n     switch estimated_town_class=5  14\n     switch estimated_town_class=6  16 99 0\n\nassign costfactor =\n  if ( equal maxspeed 0 ) then 10000\n  else if is_avoided_toll_road then 10000\n  else if is_avoided_motorway then 10\n  else min 9999\n  add town_penalty\n  add no_forest_penalty\n  add no_river_penalty\n  0\n\nassign minspeed =\n    switch highway=motorway|motorway_link|trunk  75 0\n\n# way priorities used for voice hint generation\n\nassign priorityclassifier =\n\n  if      ( highway=motorway                  ) then  30\n  else if ( highway=motorway_link             ) then  29\n  else if ( highway=trunk                     ) then  28\n  else if ( highway=trunk_link                ) then  27\n  else if ( highway=primary                   ) then  26\n  else if ( highway=primary_link              ) then  25\n  else if ( highway=secondary                 ) then  24\n  else if ( highway=secondary_link            ) then  23\n  else if ( highway=tertiary                  ) then  22\n  else if ( highway=tertiary_link             ) then  21\n  else if ( highway=unclassified              ) then  20\n  else if ( isresidentialorliving             ) then  6\n  else if ( highway=service                   ) then  6\n  else if ( highway=track                     ) then if tracktype=grade1 then 4 else 2\n  else if ( highway=bridleway|road            ) then  2\n  else 0\n\n# some more classifying bits used for voice hint generation...\n\nassign isgoodoneway = if reversedirection=yes then oneway=-1\n                      else if oneway= then junction=roundabout else oneway=yes|true|1\nassign isroundabout = junction=roundabout\nassign isgoodforcars = if greater priorityclassifier 6 then true\n                  else if or isresidentialorliving highway=service then true\n                  else if ( and highway=track tracktype=grade1 ) then true\n                  else false\n\n# ... encoded into a bitmask\n\nassign classifiermask add          isbadoneway\n                      add multiply isgoodoneway   2\n                      add multiply isroundabout   4\n                      add multiply islinktype     8\n                      add multiply isgoodforcars 16\n                      add multiply isresidentialorliving 32\n                          multiply caraccess_destination 64\n\n---context:node  # following code refers to node tags\n\n#\n# calculate logical car access to nodes\n#\nassign caraccess\n       not barrier=bollard|block|jersey_barrier|log|cycle_barrier|kissing_gate|stile|turnstile|full-height_turnstile|height_restrictor\n\nassign initialcost =\n       switch and avoid_toll barrier=toll_booth 1000000\n       switch caraccess\n              0\n              1000000\n\nassign maxspeed =\n\n       if or crossing=traffic_signals highway=traffic_signals\n       then\n         switch greater way:priorityclassifier 24 5\n         switch greater way:priorityclassifier 22 3\n         switch greater way:priorityclassifier 20 1\n         0\n       else if railway=level_crossing then 0\n       else 999\n";
 let GSOC = null;
+/* fetch con tempo massimo: un servizio che non risponde non deve bloccare il calcolo */
+function geoFetch(u, o, ms) {
+  const c = window.AbortController ? new AbortController() : null, t = setTimeout(() => c && c.abort(), ms || 20000);
+  return fetch(u, Object.assign({}, o || {}, c ? {signal: c.signal} : {})).finally(() => clearTimeout(t));
+}
 function geoSoc(nuovo) {
   if (GSOC && !nuovo) return GSOC;
-  return GSOC = fetch('https://brouter.de/brouter/profile', {method: 'POST', body: BRF_SOCCORSO}).then(r => r.json()).then(j => { if (!j.profileid) throw new Error(j.error || 'profilo'); return j.profileid; }).catch(e => { GSOC = null; return 'car-fast'; });
+  return GSOC = geoFetch('https://brouter.de/brouter/profile', {method: 'POST', body: BRF_SOCCORSO}, 12000).then(r => r.json()).then(j => { if (!j.profileid) throw new Error(j.error || 'profilo'); return j.profileid; }).catch(e => { GSOC = null; return 'car-fast'; });
 }
 const GBAR = {gate: 'Cancello', lift_gate: 'Sbarra', swing_gate: 'Sbarra girevole', sliding_gate: 'Cancello scorrevole', chain: 'Catena', bump_gate: 'Cancello', hampshire_gate: 'Cancello', bar: 'Sbarra', rope: 'Corda', entrance: 'Varco', checkpoint: 'Posto di controllo', yes: 'Barriera'};
 /* un tratto calcolato da BRouter tra due punti con un profilo ('soccorso' = profilo dei mezzi di soccorso) */
@@ -15078,7 +15133,7 @@ async function geoBR(a, b, prof, rip) {
   const u = `https://brouter.de/brouter?lonlats=${a[1].toFixed(6)},${a[0].toFixed(6)}|${b[1].toFixed(6)},${b[0].toFixed(6)}&profile=${pid}&alternativeidx=0&format=geojson`;
   let r = null, t = '';
   for (let k = 0; k < 4; k++) {
-    try { r = await fetch(u, {cache: 'no-store'}); } catch (e) { r = null; }
+    try { r = await geoFetch(u, {cache: 'no-store'}, 20000); } catch (e) { r = null; }
     if (r && r.ok) break;
     t = r ? await r.text().catch(() => '') : '';
     if (r && /position|island|not mapped|no route|profile|custom/i.test(t)) break;
@@ -15101,7 +15156,7 @@ function geoWater(to) {
   const k = to[0].toFixed(4) + ',' + to[1].toFixed(4); if (GWAT[k]) return GWAT[k];
   const a = `(around:900,${to[0].toFixed(6)},${to[1].toFixed(6)})`;
   const q = `[out:json][timeout:20];(way${a}[waterway~"^(river|canal|stream|riverbank)$"];way${a}[natural=water];relation${a}[natural=water];relation${a}[waterway=riverbank];);out geom;`;
-  const get = u => fetch(u, {method: 'POST', body: 'data=' + encodeURIComponent(q), headers: {'Content-Type': 'application/x-www-form-urlencoded'}}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const get = u => geoFetch(u, {method: 'POST', body: 'data=' + encodeURIComponent(q), headers: {'Content-Type': 'application/x-www-form-urlencoded'}}, 15000).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
   return GWAT[k] = get('https://overpass-api.de/api/interpreter').catch(() => get('https://overpass.kumi.systems/api/interpreter')).then(j => {
     const W = {hard: [], soft: [], area: []}, g = x => (x || []).map(p => [p.lat, p.lon]);
     (j.elements || []).forEach(e => {
@@ -15166,13 +15221,16 @@ async function geoMix(sp, to, say) {
 function geoRouteCalc() {
   const m = document.getElementById('geo-rm'), btn = document.getElementById('geo-route');
   if (btn && btn.disabled) return;
-  const busy = on => { const b = document.getElementById('geo-route'); if (b) { b.disabled = on; b.innerHTML = on ? '<span class="geospin"></span> Calcolo in corso…' : 'Calcola il percorso'; } };
+  const busy = (on, ko) => { const b = document.getElementById('geo-route'); if (b) { b.disabled = on; b.innerHTML = on ? '<span class="geospin"></span> Calcolo in corso…' : ko ? '↻ Riprova' : 'Calcola il percorso'; } };
   const go = sp => {
     busy(true);
+    const job = GEOR.job = (GEOR.job || 0) + 1, vivo = () => GEOR.job === job;
     m.innerHTML = '<b>⏳ Attendi: calcolo del percorso in corso…</b><br>Può richiedere 10–30 secondi.';
     const to = [GEOS.lat, GEOS.lon], prof = GEOR.prof;
-    const say = t => { const e = document.getElementById('geo-rm'); if (e) e.innerHTML = '<b>⏳ Attendi: calcolo in corso…</b><br>' + esc(t); };
-    (prof === 'mix' ? geoMix(sp, to, say).catch(e => { if (/not mapped|from-position|to-position|target island/i.test(String(e.message))) return geoBR(sp, to, 'hiking-mountain').then(x => [['piedi', geoFoot(x)]]); throw e; }) : Promise.all([geoBR(sp, to, prof), geoWater(to)]).then(([x, W]) => { const l = [['piedi', geoFoot(x)]]; l.aq = geoAcqua(W, x.pts[x.pts.length - 1], to); return l; })).then(legs => {
+    const say = t => { const e = document.getElementById('geo-rm'); if (e && vivo()) e.innerHTML = '<b>⏳ Attendi: calcolo in corso…</b><br>' + esc(t); };
+    const limite = new Promise((ok, ko) => setTimeout(() => ko(new Error('tempo')), 75000));
+    Promise.race([limite, prof === 'mix' ? geoMix(sp, to, say).catch(e => { if (/not mapped|from-position|to-position|target island/i.test(String(e.message))) return geoBR(sp, to, 'hiking-mountain').then(x => [['piedi', geoFoot(x)]]); throw e; }) : Promise.all([geoBR(sp, to, prof), geoWater(to)]).then(([x, W]) => { const l = [['piedi', geoFoot(x)]]; l.aq = geoAcqua(W, x.pts[x.pts.length - 1], to); return l; })]).then(legs => {
+      if (!vivo()) return;
       const r = {prof, from: sp, pts: [], segs: [], kt: {a: 0, s: 0, p: 0}, km: 0, min: 0, up: 0, legs: legs.map(([t, x]) => ({t, km: x.km, min: x.min, up: x.up, dn: x.dn || 0, a: x.pts[0], b: x.pts[x.pts.length - 1], pts: x.pts}))};
       legs.forEach(([, x]) => { r.pts.push(...x.pts); r.segs.push(...x.segs); r.km += x.km; r.min += x.min; r.up += x.up; if (x.kt) Object.keys(x.kt).forEach(k => r.kt[k] += x.kt[k]); else r.kt[x.segs[0].c] += x.km; });
       const car = r.legs.find(l => l.t === 'auto'); if (car && r.legs.length > 1) r.via = car.b;
@@ -15180,7 +15238,7 @@ function geoRouteCalc() {
       r.bars = legs.flatMap(([, x]) => x.bars || []); r.soc = legs.some(([, x]) => x.soc);
       const fin = r.pts[r.pts.length - 1]; r.gap = sdDist(fin, to) > .02 ? [fin, to] : null;
       GEOR.r = r; GEOMAP = true; geoRender(); bindGeoOut();
-    }).catch(e => { busy(false); m.textContent = /target island|not mapped|no route|from-position|to-position/i.test(String(e.message)) ? 'Nessun percorso trovato: prova a spostare la partenza o a scegliere "Tutto a piedi".' : 'Calcolo non riuscito: serve la connessione a internet. Riprova tra poco.'; });
+    }).catch(e => { if (!vivo()) return; GEOR.job++; busy(false, true); const m = document.getElementById('geo-rm'); if (!m) return; if (e && e.message === 'tempo') { m.textContent = 'Il servizio dei percorsi non ha risposto in tempo (può essere molto carico o la connessione è debole). Tocca Riprova.'; return; } m.textContent = /target island|not mapped|no route|from-position|to-position/i.test(String(e.message)) ? 'Nessun percorso trovato: prova a spostare la partenza o a scegliere "Tutto a piedi".' : 'Calcolo non riuscito: serve la connessione a internet. Riprova tra poco.'; });
   };
   if (GEOR.start === 'map') { if (!GEOR.sp) { m.textContent = 'Prima scegli la partenza col mirino sulla mappa.'; GEOR.pick = true; GEOMAP = true; geoRedraw(); return; } go(GEOR.sp); return; }
   if (!navigator.geolocation) { m.textContent = 'Posizione non disponibile su questo dispositivo: scegli la partenza sulla mappa.'; return; }
@@ -15219,20 +15277,315 @@ function geoPickOpen() {
   bx.scrollIntoView({behavior: 'smooth', block: 'center'});
 }
 function geoRedraw() { const y = window.scrollY; geoRender(); bindGeoOut(); window.scrollTo(0, y); }
+/* SAFe – salvataggio dei file nella cartella SAFe_App del telefono, divisa per tipo (Manuali, Circolari, Bugiardini,
+   Percorsi calcolati, Tracciati GPS). Dove il browser lo permette (Chrome per Android 132+, Chrome/Edge su computer)
+   si sceglie una volta la cartella (consigliata Download) e l'app la ricorda; altrimenti il file va nei Download
+   con il nome "SAFe_App - <tipo> - <file>". */
+const SAFDIR = {
+  db() { return new Promise((ok, ko) => { const r = indexedDB.open('safe-fs', 1); r.onupgradeneeded = () => r.result.createObjectStore('h'); r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error); }); },
+  async get() { try { const d = await this.db(); return await new Promise(ok => { const q = d.transaction('h').objectStore('h').get('root'); q.onsuccess = () => ok(q.result || null); q.onerror = () => ok(null); }); } catch (e) { return null; } },
+  async put(h) { try { const d = await this.db(); await new Promise(ok => { const t = d.transaction('h', 'readwrite'); t.objectStore('h').put(h, 'root'); t.oncomplete = ok; t.onerror = ok; }); } catch (e) {} },
+  async del() { try { const d = await this.db(); await new Promise(ok => { const t = d.transaction('h', 'readwrite'); t.objectStore('h').delete('root'); t.oncomplete = ok; t.onerror = ok; }); } catch (e) {} }
+};
+async function safSave(blob, name, sub) {
+  if (window.showDirectoryPicker && window.indexedDB) {
+    try {
+      let root = await SAFDIR.get();
+      if (root) { let p = await root.queryPermission({mode: 'readwrite'}); if (p !== 'granted') p = await root.requestPermission({mode: 'readwrite'}); if (p !== 'granted') root = null; }
+      if (!root) {
+        const h = await window.showDirectoryPicker({id: 'safe-app', mode: 'readwrite', startIn: 'downloads'});
+        /* la cartella scelta diventa la cartella dell'app, qualunque nome abbia; se però è una cartella generale
+           (Download, Documenti…) o contiene già SAFe_App, si usa la sottocartella SAFe_App */
+        let sub0 = null; try { sub0 = await h.getDirectoryHandle('SAFe_App'); } catch (e) {}
+        root = sub0 || (/^(download|downloads|documents|documenti|0|emulated|sdcard|storage|home)$/i.test(h.name) ? await h.getDirectoryHandle('SAFe_App', {create: true}) : h);
+        await SAFDIR.put(root);
+      }
+      const dir = await root.getDirectoryHandle(sub, {create: true});
+      const fh = await dir.getFileHandle(name, {create: true}), w = await fh.createWritable();
+      await w.write(blob); await w.close();
+      return {ok: true, where: root.name + ' › ' + sub + ' › ' + name, dir: true};
+    } catch (e) {
+      if (e && e.name === 'AbortError') return {abort: true};
+      await SAFDIR.del();
+    }
+  }
+  const n = 'SAFe_App - ' + sub + ' - ' + name, a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = n; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  return {ok: true, dl: true, where: 'Download › ' + n};
+}
+/* la prima volta (se il browser permette di scegliere la cartella) si spiega cosa fare prima di aprire la scelta */
+async function safGo(box, save) {
+  if (window.showDirectoryPicker && window.indexedDB && !(await SAFDIR.get()) && box) {
+    box.innerHTML = '<div class="safhint">📁 <b>Scegli dove salvare i file dell\'app.</b><br>Nella finestra che si apre entra in <b>Download</b>, crea una cartella (consigliato il nome <b>SAFe_App</b>) e selezionala con <b>Usa questa cartella</b> → <b>Consenti</b>. L\'app la ricorderà e ci creerà dentro le sottocartelle.<br><button type="button" class="safgo">Continua</button></div>';
+    box.querySelector('.safgo').onclick = () => save();
+    return;
+  }
+  save();
+}
+/* dopo il salvataggio: dove è finito il file e, se si è scelta una cartella, la possibilità di cambiarla */
+function safDone(box, r, cosa, ok) {
+  box.innerHTML = '✓ ' + cosa + ' salvat' + (/a$/.test(cosa) ? 'a' : 'o') + ' in <b>' + String(r.where).replace(/[<>&]/g, '') + '</b><br><button type="button" class="safgo" data-ok>OK</button>' + (r.dir ? ' <button type="button" class="safgo safch" data-ch>📁 Cambia cartella</button>' : '');
+  box.querySelector('[data-ok]').onclick = () => { box.hidden = true; if (ok) ok(); };
+  const ch = box.querySelector('[data-ch]'); if (ch) ch.onclick = async () => { await SAFDIR.del(); box.innerHTML = 'Al prossimo salvataggio potrai scegliere un\'altra cartella. <button type="button" class="safgo" data-ok>OK</button>'; box.querySelector('[data-ok]').onclick = () => { box.hidden = true; }; };
+}
+
+/* ================= GUIDA FINO AL PUNTO =================
+   mappa a tutto schermo con percorso, propria posizione e direzione (bussola o GPS), distanza dal punto, distanza sul
+   percorso, dislivello mancante (quote dal modello del terreno Open-Meteo/Copernicus, altrimenti GPS), registrazione
+   della traccia con sospensione, termine e salvataggio GPX. La traccia resta salvata nel telefono finché non la si scarta. */
+const GG = {map: null, watch: null, me: null, head: null, hsrc: '', follow: true, rec: 0, segs: [], tAcc: 0, tSt: 0, wl: null, zTo: null, zMe: null, zMeAt: null, zT: 0, ly: {}, cum: null, t: 0, saved: false, oriOn: false};
+const ggDist = (a, b) => sdDist(a, b) * 1000;
+function ggBear(a, b) { const r = Math.PI / 180, y = Math.sin((b[1] - a[1]) * r) * Math.cos(b[0] * r), x = Math.cos(a[0] * r) * Math.sin(b[0] * r) - Math.sin(a[0] * r) * Math.cos(b[0] * r) * Math.cos((b[1] - a[1]) * r); return (Math.atan2(y, x) / r + 360) % 360; }
+const ggCard = d => ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'][Math.round(d / 45) % 8];
+const ggKm = m => m < 1000 ? Math.round(m) + ' m' : (m / 1000).toFixed(m < 10000 ? 2 : 1).replace('.', ',') + ' km';
+function ggLoad() {
+  GG.segs = []; GG.tAcc = 0; GG.rec = 0; GG.saved = false;
+  try { const j = JSON.parse(localStorage.getItem('saf-gg-trk') || 'null'); if (j && j.segs && j.segs.length) { if (j.fine && j.saved) { localStorage.removeItem('saf-gg-trk'); return; } GG.segs = j.segs; GG.tAcc = j.tAcc || 0; GG.rec = j.fine ? 3 : 2; } } catch (e) {}
+}
+function ggStore() { try { if (!GG.segs.length) localStorage.removeItem('saf-gg-trk'); else localStorage.setItem('saf-gg-trk', JSON.stringify({segs: GG.segs, tAcc: GG.tAcc + (GG.rec === 1 ? Date.now() - GG.tSt : 0), fine: GG.rec === 3, saved: GG.saved})); } catch (e) {} }
+function ggCompass() {
+  if (GG.oriOn) return; GG.oriOn = true;
+  const h = e => {
+    let a = null;
+    if (e.webkitCompassHeading != null && !isNaN(e.webkitCompassHeading)) a = e.webkitCompassHeading;
+    else if ((e.absolute || e.type === 'deviceorientationabsolute') && e.alpha != null) a = (360 - e.alpha) % 360;
+    if (a == null) return;
+    const so = (screen.orientation && screen.orientation.angle) || window.orientation || 0;
+    GG.hc = (a + so + 360) % 360; ggUpd();
+  };
+  GG.ori = h; GG.hcT = Date.now();
+  /* riserva per i browser che non inviano deviceorientationabsolute: sensore di orientamento assoluto (Chrome/Samsung) */
+  setTimeout(() => {
+    if (GG.hc != null || !GG.oriOn || !('AbsoluteOrientationSensor' in window)) return;
+    try {
+      const so = new AbsoluteOrientationSensor({frequency: 15, referenceFrame: 'screen'});
+      so.addEventListener('reading', () => { const [x, y, z, w] = so.quaternion, a = Math.atan2(2 * (w * z + x * y), 1 - 2 * (y * y + z * z)) * 180 / Math.PI; GG.hc = (360 - a + 360) % 360; ggUpd(); });
+      so.addEventListener('error', () => {});
+      so.start(); GG.aos = so;
+    } catch (e) {}
+  }, 2000);
+  try {
+    if (typeof DeviceOrientationEvent !== 'undefined' && typeof DeviceOrientationEvent.requestPermission === 'function') DeviceOrientationEvent.requestPermission().then(r => { if (r === 'granted') window.addEventListener('deviceorientation', h, true); }).catch(() => {});
+    else { window.addEventListener('deviceorientationabsolute', h, true); window.addEventListener('deviceorientation', h, true); }
+  } catch (e) {}
+}
+function ggDem(pts) {
+  const u = `https://api.open-meteo.com/v1/elevation?latitude=${pts.map(p => p[0].toFixed(5)).join(',')}&longitude=${pts.map(p => p[1].toFixed(5)).join(',')}`;
+  return geoFetch(u, {}, 10000).then(r => r.ok ? r.json() : Promise.reject()).then(j => j.elevation);
+}
+function ggOpen() {
+  if (!GEOS || document.getElementById('geoguide') || document.getElementById('ggask')) return;
+  ggCompass();
+  ggLoad();
+  if (GG.segs.length) return ggAsk();
+  ggStart(true);
+}
+/* c'è una traccia in memoria non salvata: si chiede cosa farne prima di aprire la guida */
+function ggAsk() {
+  const s = ggStats(), w = document.createElement('div'); w.id = 'ggask';
+  w.innerHTML = `<div class="nv"><p style="margin:0 0 4px;font-size:1.1rem;font-weight:700">Traccia non ancora salvata</p>
+    <p class="note" style="margin:0 0 10px">In memoria c'è una traccia ${GG.rec === 3 ? 'terminata' : 'in pausa'} di <b>${ggKm(s.d)}</b>${GG.segs[0] && GG.segs[0][0] ? ' del ' + new Date(GG.segs[0][0][3]).toLocaleString('it-IT', {day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit'}) : ''}. Cosa vuoi fare prima di avviare la guida?</p>
+    <div id="ggask-sv"></div>
+    <div class="ggaskb"><button class="btn" id="ggask-s">💾 Salva e avvia una nuova traccia</button>${GG.rec === 2 ? '<button class="btn ghost geopaste" id="ggask-c">▶ Continua questa traccia</button>' : ''}<button class="btn ghost geopaste" id="ggask-d">🗑️ Scartala e avvia una nuova traccia</button><button class="btn ghost" id="ggask-x">Annulla</button></div></div>`;
+  document.body.appendChild(w);
+  const fine = nuova => { w.remove(); if (nuova) { GG.segs = []; GG.tAcc = 0; GG.rec = 0; GG.saved = false; ggStore(); } ggStart(nuova); };
+  w.querySelector('#ggask-x').onclick = () => { w.remove(); if (GG.ori) { window.removeEventListener('deviceorientationabsolute', GG.ori, true); window.removeEventListener('deviceorientation', GG.ori, true); GG.oriOn = false; } };
+  w.querySelector('#ggask-d').onclick = () => fine(true);
+  const c = w.querySelector('#ggask-c'); if (c) c.onclick = () => { GG.segs.push([]); GG.tSt = Date.now(); GG.rec = 1; fine(false); };
+  w.querySelector('#ggask-s').onclick = () => {
+    if (GG.rec !== 3) { if (GG.rec === 1) GG.tAcc += Date.now() - GG.tSt; GG.rec = 3; GG.segs = GG.segs.filter(x => x.length); }
+    ggSaveGpx(document.getElementById('ggask-sv'), r => { if (r && !r.abort) fine(true); });
+  };
+}
+function ggStart(nuova) {
+  try { if (navigator.wakeLock) navigator.wakeLock.request('screen').then(w => { GG.wl = w; }).catch(() => {}); } catch (e) {}
+  if (nuova) { GG.segs = [[]]; GG.tAcc = 0; GG.tSt = Date.now(); GG.rec = 1; GG.saved = false; ggStore(); }
+  GG.follow = true; GG.t = 0; GG.hg = null; GG.hgFrom = null;
+  const to = [GEOS.lat, GEOS.lon], r = GEOR.r;
+  GG.cum = null;
+  if (r && r.pts && r.pts.length > 1) { GG.cum = [0]; for (let i = 1; i < r.pts.length; i++) GG.cum.push(GG.cum[i - 1] + ggDist(r.pts[i - 1], r.pts[i])); }
+  GG.zTo = r && r.pts && r.pts.length && r.pts[r.pts.length - 1][2] != null && sdDist(r.pts[r.pts.length - 1], to) < .05 ? r.pts[r.pts.length - 1][2] : null; GG.zMe = null; GG.zMeAt = null; GG.zT = 0;
+  ggDem([to]).then(e => { if (e && e[0] != null) { GG.zTo = e[0]; ggUpd(); } }).catch(() => {});
+  const w = document.createElement('div'); w.id = 'geoguide';
+  w.innerHTML = `<div class="ggtop">
+    <div class="ggdir"><svg id="gg-arr" viewBox="0 0 40 40" width="44" height="44"><path d="M20 3 L33 35 L20 27 L7 35 Z" fill="#fdeb05" stroke="#111" stroke-width="2" stroke-linejoin="round"/></svg><small id="gg-brg">—</small></div>
+    <div class="ggt"><small>Al punto</small><b id="gg-d">—</b><i>in linea d'aria</i></div>
+    <div class="ggt"><small>Sul percorso</small><b id="gg-r">—</b><i id="gg-ri">${r ? 'da percorrere' : 'non calcolato'}</i></div>
+    <div class="ggt"><small>Dislivello</small><b id="gg-z">—</b><i id="gg-zi">mancante</i></div></div>
+    <div class="ggmap"></div>
+    <div class="ggmsg" id="gg-m">⏳ Cerco la tua posizione…</div>
+    <div class="ggbar"><div class="ggst" id="gg-st" hidden></div><div class="ggsv" id="gg-sv" hidden></div><span id="gg-recb"></span><span class="ggsp"></span><button type="button" class="ggb ggic" id="gg-ctr" title="Centra sulla mia posizione" aria-label="Centra sulla mia posizione"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.6" fill="currentColor" stroke="none"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/></svg></button><button type="button" class="ggb ggx" id="gg-x">✕ Esci</button></div>`;
+  document.body.appendChild(w); document.body.classList.add('sdnoscroll');
+  try { history.pushState({gguide: 1}, '', location.href); } catch (e) {}
+  w.querySelector('#gg-x').onclick = () => ggEsci(false);
+
+  w.querySelector('#gg-ctr').onclick = () => { GG.follow = true; w.querySelector('#gg-ctr').classList.add('on'); if (GG.me && GG.map) GG.map.setView([GG.me[0], GG.me[1]], Math.max(GG.map.getZoom(), 16)); };
+  w.querySelector('#gg-ctr').classList.add('on');
+  ggBtns();
+  sdLeaflet().then(L => {
+    if (!document.getElementById('geoguide')) return;
+    const at = '© OpenStreetMap';
+    const base = {'Stradale': L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: at}), 'Satellitare': L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {maxZoom: 19, attribution: 'Esri, Maxar, Earthstar'}), 'Topografica': L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {maxZoom: 17, attribution: at + ', SRTM, OpenTopoMap'})};
+    const m = GG.map = L.map(w.querySelector('.ggmap'), {layers: [base.Topografica], zoomControl: true});
+    L.control.layers(base, null, {position: 'topright'}).addTo(m);
+    if (r && r.segs) { L.polyline(r.pts.map(q => [q[0], q[1]]), {color: '#fff', weight: 9, opacity: .9}).addTo(m); r.segs.forEach(x => L.polyline(x.pts.map(q => [q[0], q[1]]), {color: GTER[x.c][1], weight: 5, opacity: .95}).addTo(m)); }
+    if (r && r.from) L.marker(r.from, {icon: L.divIcon({className: 'geodrop', html: FLAGSVG, iconSize: [28, 34], iconAnchor: [5, 33]})}).addTo(m);
+    (r && r.bars || []).forEach(q => L.marker([q[0], q[1]], {icon: L.divIcon({className: 'geovia geobar', html: '<span>🚧</span>', iconSize: [24, 24], iconAnchor: [12, 12]})}).addTo(m).bindPopup(q[2]));
+    L.marker(to, {icon: L.divIcon({className: 'geodrop', html: PINSVG, iconSize: [26, 35], iconAnchor: [13, 35]})}).addTo(m).bindPopup('Punto da raggiungere');
+    GG.ly = {trk: L.layerGroup().addTo(m), acc: null, me: null, line: null};
+    ggDrawTrk();
+    if (r && r.pts) m.fitBounds(r.pts.map(q => [q[0], q[1]]), {padding: [30, 30]}); else m.setView(to, 15);
+    m.on('zoomend moveend', ggLab);
+    m.on('dragstart', () => { GG.follow = false; const c = document.getElementById('gg-ctr'); if (c) c.classList.remove('on'); });
+    setTimeout(() => m.invalidateSize(), 200);
+    ggUpd();
+  }).catch(() => { const e = document.getElementById('gg-m'); if (e) e.textContent = 'Mappa non disponibile: servono la connessione e la libreria delle mappe. I dati qui sopra funzionano comunque.'; });
+  if (navigator.geolocation) GG.watch = navigator.geolocation.watchPosition(ggPos, er => { const e = document.getElementById('gg-m'); if (e) e.textContent = er.code === 1 ? '⚠️ Posizione non consentita: abilita la localizzazione per l\'app.' : '⚠️ Posizione GPS non disponibile: spostati all\'aperto.'; }, {enableHighAccuracy: true, maximumAge: 0, timeout: 30000});
+  document.addEventListener('visibilitychange', ggVis);
+}
+function ggVis() { if (document.visibilityState === 'visible' && document.getElementById('geoguide')) { try { if (navigator.wakeLock && (!GG.wl || GG.wl.released)) navigator.wakeLock.request('screen').then(w => { GG.wl = w; }).catch(() => {}); } catch (e) {} } }
+function ggClose() {
+  const w = document.getElementById('geoguide'); if (!w) return;
+  if (GG.rec === 1) { GG.tAcc += Date.now() - GG.tSt; GG.rec = 2; }
+  ggStore();
+  if (GG.watch != null) navigator.geolocation.clearWatch(GG.watch); GG.watch = null;
+  if (GG.ori) { window.removeEventListener('deviceorientationabsolute', GG.ori, true); window.removeEventListener('deviceorientation', GG.ori, true); GG.oriOn = false; GG.hc = null; }
+  try { if (GG.aos) GG.aos.stop(); } catch (e) {} GG.aos = null;
+  try { if (GG.wl) GG.wl.release(); } catch (e) {} GG.wl = null;
+  document.removeEventListener('visibilitychange', ggVis);
+  try { if (GG.map) GG.map.remove(); } catch (e) {} GG.map = null;
+  w.remove(); document.body.classList.remove('sdnoscroll');
+}
+/* uscita dalla guida (✕ o Indietro): si chiede conferma */
+function ggEsci(daIndietro) {
+  const b = document.getElementById('gg-sv'); if (!b) return;
+  if (daIndietro && b.dataset.esci) { ggClose(); return; }
+  const esci = () => { delete b.dataset.esci; if (history.state && history.state.gguide) history.back(); else ggClose(); };
+  const resta = () => { delete b.dataset.esci; b.hidden = true; if (!(history.state && history.state.gguide)) try { history.pushState({gguide: 1}, '', location.href); } catch (e) {} };
+  const nonSalvata = GG.rec === 3 && !GG.saved;
+  b.dataset.esci = 1; b.hidden = false;
+  b.innerHTML = `<b>Uscire dalla guida?</b><br>${nonSalvata ? '⚠️ La traccia non è ancora stata salvata: resterà nel telefono e la ritroverai riaprendo la guida.' : GG.rec === 1 || GG.rec === 2 ? 'La registrazione della traccia verrà messa in pausa: la ritroverai riaprendo la guida.' : ''}<br>${nonSalvata ? '<button type="button" class="safgo" id="gg-e3">💾 Salva GPX</button> ' : ''}<button type="button" class="safgo" id="gg-e1" style="background:#fff">Resta</button> <button type="button" class="safgo" id="gg-e2">Esci</button>`;
+  b.querySelector('#gg-e1').onclick = resta;
+  b.querySelector('#gg-e2').onclick = esci;
+  const sv = b.querySelector('#gg-e3'); if (sv) sv.onclick = () => { delete b.dataset.esci; if (!(history.state && history.state.gguide)) try { history.pushState({gguide: 1}, '', location.href); } catch (e) {} ggSaveGpx(); };
+}
+window.addEventListener('popstate', e => { if (document.getElementById('geoguide') && !(e.state && e.state.gguide)) ggEsci(true); });
+function ggPos(p) {
+  const c = p.coords, me = [c.latitude, c.longitude, c.accuracy, c.altitude, c.altitudeAccuracy, p.timestamp];
+  const prev = GG.me; GG.me = me;
+  /* direzione di marcia dal GPS: quella fornita dal telefono o, se manca, quella tra due posizioni distanti almeno 8 m */
+  if (c.heading != null && !isNaN(c.heading) && (c.speed || 0) > .7) GG.hg = c.heading;
+  else if (GG.hgFrom && ggDist(GG.hgFrom, me) >= Math.max(8, c.accuracy * .6)) GG.hg = ggBear(GG.hgFrom, me);
+  if (!GG.hgFrom || ggDist(GG.hgFrom, me) >= Math.max(8, c.accuracy * .6)) GG.hgFrom = [me[0], me[1]];
+  if (GG.rec === 1 && c.accuracy <= 40) {
+    const sg = GG.segs[GG.segs.length - 1], last = sg && sg[sg.length - 1];
+    if (!last || ggDist(last, me) >= Math.max(5, c.accuracy / 3)) { sg.push([+c.latitude.toFixed(6), +c.longitude.toFixed(6), c.altitude != null ? Math.round(c.altitude) : null, Date.now()]); ggDrawTrk(); if (!GG.lastSave || Date.now() - GG.lastSave > 10000) { GG.lastSave = Date.now(); ggStore(); } }
+  }
+  /* quota del terreno nella mia posizione: al massimo ogni 20 s e solo se mi sono spostato di almeno 30 m */
+  if (!GG.zMeAt || (ggDist(GG.zMeAt, me) > 30 && Date.now() - GG.zT > 20000)) { GG.zT = Date.now(); const at = [me[0], me[1]]; ggDem([at]).then(e => { if (e && e[0] != null) { GG.zMe = e[0]; GG.zMeAt = at; ggUpd(); } }).catch(() => { GG.zMeAt = at; }); }
+  if (GG.map) {
+    const L = window.L, ll = [me[0], me[1]];
+    if (!GG.ly.me) {
+      GG.ly.acc = L.circle(ll, {radius: me[2], color: '#1a73e8', weight: 1, fillOpacity: .12, interactive: false}).addTo(GG.map);
+      GG.ly.me = L.marker(ll, {icon: L.divIcon({className: 'ggme', html: '<div class="ggme-c"><svg class="ggme-cone" viewBox="0 0 120 120" width="120" height="120"><defs><radialGradient id="ggcg" cx="60" cy="60" r="58" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1a73e8" stop-opacity=".9"/><stop offset=".7" stop-color="#1a73e8" stop-opacity=".55"/><stop offset="1" stop-color="#1a73e8" stop-opacity=".25"/></radialGradient></defs><path d="M60 60 L34 4 A58 58 0 0 1 86 4 Z" fill="url(#ggcg)"/></svg><div class="ggme-ray"></div><svg class="ggme-arr" viewBox="0 0 30 30" width="30" height="30"><path d="M15 2 L26 27 L15 21 L4 27 Z" fill="#1a73e8" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></svg><div class="ggme-d"></div></div>', iconSize: [120, 120], iconAnchor: [60, 60]}), zIndexOffset: 1000}).addTo(GG.map);
+      GG.ly.line = L.polyline([ll, [GEOS.lat, GEOS.lon]], {color: '#e00000', weight: 4, opacity: .9, dashArray: '10 8', interactive: false}).addTo(GG.map);
+      GG.ly.lab = L.marker(ll, {icon: L.divIcon({className: 'gglab', html: '<span></span>', iconSize: [0, 0]}), interactive: false, keyboard: false}).addTo(GG.map);
+      if (GG.follow) GG.map.setView(ll, Math.max(GG.map.getZoom(), 16));
+    } else { GG.ly.acc.setLatLng(ll).setRadius(me[2]); GG.ly.me.setLatLng(ll); GG.ly.line.setLatLngs([ll, [GEOS.lat, GEOS.lon]]); if (GG.follow && (!prev || ggDist(prev, me) > 2)) GG.map.panTo(ll, {animate: true}); }
+  }
+  ggUpd(true);
+}
+/* etichetta della distanza sulla linea rossa: a metà se la linea è corta sullo schermo, altrimenti vicino a me */
+function ggLab() {
+  const m = GG.map, me = GG.me; if (!m || !me || !GG.ly.lab) return;
+  const a = m.latLngToLayerPoint([me[0], me[1]]), b = m.latLngToLayerPoint([GEOS.lat, GEOS.lon]), dx = b.x - a.x, dy = b.y - a.y, l = Math.hypot(dx, dy);
+  const k = l > 220 ? 110 / l : .5;
+  GG.ly.lab.setLatLng(m.layerPointToLatLng(L.point(a.x + dx * k, a.y + dy * k)));
+}
+function ggDrawTrk() {
+  if (!GG.map || !GG.ly.trk) return; GG.ly.trk.clearLayers();
+  GG.segs.forEach(sg => { if (sg.length > 1) { L.polyline(sg.map(q => [q[0], q[1]]), {color: '#111', weight: 7, opacity: .55}).addTo(GG.ly.trk); L.polyline(sg.map(q => [q[0], q[1]]), {color: '#fdeb05', weight: 4, opacity: 1}).addTo(GG.ly.trk); } });
+}
+function ggStats() {
+  let d = 0, up = 0;
+  GG.segs.forEach(sg => { let ref = null; for (let i = 1; i < sg.length; i++) d += ggDist(sg[i - 1], sg[i]); sg.forEach(q => { if (q[2] == null) return; if (ref == null) ref = q[2]; else if (q[2] - ref >= 5) { up += q[2] - ref; ref = q[2]; } else if (ref - q[2] >= 5) ref = q[2]; }); });
+  const t = GG.tAcc + (GG.rec === 1 ? Date.now() - GG.tSt : 0);
+  return {d, up, t};
+}
+function ggUpd(force) {
+  const now = Date.now(); if (!force && now - GG.t < 150) return; GG.t = now;
+  const me = GG.me, to = [GEOS.lat, GEOS.lon], $ = id => document.getElementById(id);
+  if (!$('geoguide')) return;
+  const arr = $('gg-arr'), mk = GG.ly.me && GG.ly.me.getElement && GG.ly.me.getElement();
+  if (mk) {
+    const cn = mk.querySelector('.ggme-cone'), ar = mk.querySelector('.ggme-arr'), dt = mk.querySelector('.ggme-d');
+    if (cn) { cn.style.display = GG.hc == null ? 'none' : ''; cn.style.transform = `rotate(${GG.hc || 0}deg)`; }
+    const ry = mk.querySelector('.ggme-ray'); if (ry) { ry.style.display = GG.hc == null ? 'none' : ''; ry.style.transform = `rotate(${GG.hc || 0}deg)`; }
+    if (ar) { ar.style.display = GG.hg == null ? 'none' : ''; ar.style.transform = `rotate(${GG.hg || 0}deg)`; }
+    if (dt) dt.style.display = GG.hg == null ? '' : 'none';
+  }
+  if (!me) return;
+  GG.head = GG.hc != null ? GG.hc : GG.hg; GG.hsrc = GG.hc != null ? 'bussola' : GG.hg != null ? 'GPS' : '';
+  const d = ggDist(me, to), b = ggBear(me, to), rel = GG.head == null ? b : (b - GG.head + 360) % 360;
+  if (GG.ly.lab) { ggLab(); const e = GG.ly.lab.getElement && GG.ly.lab.getElement(); if (e) e.firstChild.textContent = ggKm(d); }
+  arr.style.transform = `rotate(${rel}deg)`;
+  $('gg-brg').textContent = GG.head == null ? `${ggCard(b)} ${Math.round(b)}° (nord in alto)` : `${ggCard(b)} ${Math.round(b)}°`;
+  $('gg-d').textContent = ggKm(d);
+  const msg = $('gg-m');
+  if (d <= Math.max(15, Math.min(me[2], 40))) msg.innerHTML = '🎯 <b>Sei arrivato al punto</b>';
+  else msg.textContent = `GPS ±${Math.round(me[2])} m · ${GG.hc != null ? 'bussola attiva' : Date.now() - (GG.hcT || 0) > 4000 ? 'bussola non disponibile' : 'bussola in avvio…'}`;
+  if (GEOR.r && GG.cum) {
+    const P = GEOR.r.pts; let bi = 0, bd = 1e12;
+    for (let i = 0; i < P.length; i++) { const x = ggDist(me, P[i]); if (x < bd) { bd = x; bi = i; } }
+    const rest = GG.cum[GG.cum.length - 1] - GG.cum[bi] + bd;
+    $('gg-r').innerHTML = bd > 150 ? `<span style="color:#ff9800">${ggKm(bd)}</span>` : ggKm(rest); $('gg-ri').innerHTML = bd > 150 ? '<span style="color:#ff9800">fuori percorso</span>' : 'da percorrere';
+    if (bd <= 150 && P[bi][2] != null) GG.zRt = P[bi][2]; else GG.zRt = null;
+  }
+  const zMe = GG.zMe != null ? GG.zMe : GG.zRt != null ? GG.zRt : me[3];
+  if (GG.zTo != null && zMe != null) { const dz = Math.round(GG.zTo - zMe); $('gg-z').textContent = (dz > 0 ? '↗ +' : dz < 0 ? '↘ ' : '') + dz + ' m'; $('gg-z').title = GG.zMe != null ? 'Quote dal modello del terreno' : 'Quota attuale dal GPS'; } else { $('gg-z').textContent = '—'; $('gg-zi').textContent = 'non disponibile'; }
+  if (GG.segs.length) { const s = ggStats(), st = $('gg-st'); st.hidden = false; st.innerHTML = `${GG.rec === 1 ? '<span class="ggdot"></span> Registrazione' : GG.rec === 2 ? '⏸ In pausa' : '⏹ Traccia terminata'} · ${ggKm(s.d)} · ${Math.floor(s.t / 3600000) ? Math.floor(s.t / 3600000) + ' h ' : ''}${Math.round(s.t / 60000) % 60} min${s.up >= 5 ? ' · ↗ ' + Math.round(s.up) + ' m' : ''}`; }
+}
+function ggBtns() {
+  const b = document.getElementById('gg-recb'); if (!b) return;
+  const B = (id, t, cls) => `<button type="button" class="ggb${cls ? ' ' + cls : ''}" id="${id}">${t}</button>`;
+  b.innerHTML = GG.rec === 0 ? B('gg-rec', '⏺ Registra traccia', 'red')
+    : GG.rec === 1 ? B('gg-pau', '⏸ Sospendi') + B('gg-stop', '⏹ Termina')
+    : GG.rec === 2 ? B('gg-res', '▶ Riprendi', 'red') + B('gg-stop', '⏹ Termina')
+    : B('gg-save', GG.saved ? '✓ Salva ancora' : '💾 Salva GPX', 'yel') + B('gg-del', '🗑️ Scarta');
+  const on = (id, f) => { const e = document.getElementById(id); if (e) e.onclick = () => { f(); ggStore(); ggBtns(); ggUpd(true); }; };
+  on('gg-rec', () => { GG.segs = [[]]; GG.tAcc = 0; GG.tSt = Date.now(); GG.rec = 1; GG.saved = false; });
+  on('gg-pau', () => { GG.tAcc += Date.now() - GG.tSt; GG.rec = 2; });
+  on('gg-res', () => { GG.segs.push([]); GG.tSt = Date.now(); GG.rec = 1; });
+  on('gg-stop', () => { if (GG.rec === 1) GG.tAcc += Date.now() - GG.tSt; GG.rec = 3; GG.segs = GG.segs.filter(s => s.length); if (!GG.segs.length) GG.rec = 0; });
+  on('gg-save', () => ggSaveGpx());
+  const del = document.getElementById('gg-del');
+  if (del) del.onclick = () => { if (!del.dataset.ok) { del.dataset.ok = 1; del.textContent = '⚠️ Tocca ancora per scartare'; setTimeout(() => { if (document.body.contains(del)) { delete del.dataset.ok; del.textContent = '🗑️ Scarta'; } }, 4000); return; } GG.segs = []; GG.rec = 0; GG.tAcc = 0; ggStore(); ggDrawTrk(); const st = document.getElementById('gg-st'); if (st) st.hidden = true; ggBtns(); };
+}
+function ggSaveGpx(box0, cb) {
+  const x = v => v.toFixed(6), dt = new Date(), nm = 'Traccia SAFe ' + dt.toLocaleDateString('it-IT') + ' ' + dt.toLocaleTimeString('it-IT', {hour: '2-digit', minute: '2-digit'});
+  const g = `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="SAFe – Supporto Operatore SAF" xmlns="http://www.topografix.com/GPX/1/1">\n<metadata><name>${nm}</name><time>${dt.toISOString()}</time></metadata>\n<wpt lat="${x(GEOS.lat)}" lon="${x(GEOS.lon)}"><name>Punto da raggiungere</name></wpt>\n<trk><name>${nm}</name>\n${GG.segs.map(sg => '<trkseg>\n' + sg.map(q => `<trkpt lat="${x(q[0])}" lon="${x(q[1])}">${q[2] != null ? `<ele>${q[2]}</ele>` : ''}<time>${new Date(q[3]).toISOString()}</time></trkpt>`).join('\n') + '\n</trkseg>').join('\n')}\n</trk>\n</gpx>\n`;
+  const name = 'traccia-' + dt.toISOString().slice(0, 16).replace(/[-:T]/g, '') + '.gpx', box = box0 && box0.nodeType ? box0 : document.getElementById('gg-sv');
+  if (typeof cb !== 'function') cb = null;
+  box.hidden = false;
+  safGo(box, async () => {
+    const r = await safSave(new Blob([g], {type: 'application/gpx+xml'}), name, 'Tracciati GPS');
+    if (r.abort) { box.hidden = true; if (cb) cb(r); return; }
+    GG.saved = true; ggStore(); ggBtns();
+    if (cb) return cb(r);
+    safDone(box, r, 'Traccia');
+  });
+}
 function geoGpx() {
   const r = GEOR.r; if (!r) return;
   const x = v => v.toFixed(6), nm = 'Percorso SAFe ' + new Date().toLocaleDateString('it-IT');
   const g = `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="SAFe – Supporto Operatore SAF" xmlns="http://www.topografix.com/GPX/1/1">\n<metadata><name>${nm}</name></metadata>\n<wpt lat="${x(r.from[0])}" lon="${x(r.from[1])}"><name>Partenza</name></wpt>\n${r.via ? `<wpt lat="${x(r.via[0])}" lon="${x(r.via[1])}"><name>Fine tratto in auto</name></wpt>\n` : ''}${(r.bars || []).map(q => `<wpt lat="${x(q[0])}" lon="${x(q[1])}"><name>${q[2]}</name></wpt>\n`).join('')}<wpt lat="${x(GEOS.lat)}" lon="${x(GEOS.lon)}"><name>Arrivo</name></wpt>\n<trk><name>${nm}</name><trkseg>\n${r.pts.map(p => `<trkpt lat="${x(p[0])}" lon="${x(p[1])}">${p[2] != null && !isNaN(p[2]) ? `<ele>${Math.round(p[2])}</ele>` : ''}</trkpt>`).join('\n')}\n</trkseg></trk>\n</gpx>\n`;
-  const name = 'percorso-safe.gpx', m = document.getElementById('geo-rm');
-  const msg = t => { if (!m) return; m.querySelector('.gpxm')?.remove(); m.insertAdjacentHTML('beforeend', `<span class="gpxm"><br>${t}</span>`); };
-  const scarica = () => {
-    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([g], {type: 'application/gpx+xml'})); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
-    msg('✓ File <b>' + name + '</b> salvato nei <b>Download</b> del telefono: aprilo da lì con l\'app di mappe o condividilo.');
-  };
-  /* Android non permette di condividere file .gpx dalle app web: si prova, altrimenti si salva il file */
-  let f = null; try { f = new File([g], name, {type: 'application/gpx+xml'}); } catch (e) {}
-  if (f && navigator.canShare && navigator.canShare({files: [f]})) { navigator.share({files: [f], title: nm}).catch(e => { if (e.name !== 'AbortError') scarica(); }); return; }
-  scarica();
+  const dt = new Date(), name = 'percorso-' + dt.toISOString().slice(0, 16).replace(/[-:T]/g, '') + '.gpx';
+  const box = document.getElementById('geo-gpxm');
+  safGo(box, async () => {
+    const r = await safSave(new Blob([g], {type: 'application/gpx+xml'}), name, 'Percorsi calcolati');
+    if (box && !r.abort) { box.hidden = false; safDone(box, r, 'Percorso'); }
+  });
 }
 const geoUri = () => /Android/i.test(navigator.userAgent) ? `geo:${GEOS.lat.toFixed(6)},${GEOS.lon.toFixed(6)}?q=${GEOS.lat.toFixed(6)},${GEOS.lon.toFixed(6)}(Posizione)` : `https://maps.google.com/?q=${GEOS.lat.toFixed(6)},${GEOS.lon.toFixed(6)}`;
 function geoText(id) {
@@ -15249,7 +15602,7 @@ async function geoShare(id, copyOnly) {
   try { await navigator.clipboard.writeText(t); if (m) m.textContent = '✓ Copiato negli appunti.'; } catch (e) { if (m) m.textContent = 'Copia non riuscita: tieni premuto sul valore per selezionarlo.'; }
 }
 function geoSet(p) { GEOS = p; try { localStorage.setItem('saf-geo-last', JSON.stringify(p)); } catch (e) {} geoRender(); bindGeoOut(); }
-function geoStop(msg) { if (geoWatch != null) navigator.geolocation.clearWatch(geoWatch); geoWatch = null; clearTimeout(geoT); const b = document.getElementById('geo-find'); if (b) b.textContent = '📍 Trova la mia posizione'; if (msg != null) { const s = document.getElementById('geo-st'); if (s) s.textContent = msg; } }
+function geoStop(msg) { if (geoWatch != null) navigator.geolocation.clearWatch(geoWatch); geoWatch = null; clearTimeout(geoT); const b = document.getElementById('geo-find'); if (b) b.textContent = '📍 La mia posizione'; if (msg != null) { const s = document.getElementById('geo-st'); if (s) s.textContent = msg; } }
 function geoFind() {
   const st = document.getElementById('geo-st');
   if (geoWatch != null) { geoStop(GEOS && GEOS.src === 'gps' ? 'Ricerca fermata: resta l\'ultima posizione trovata.' : 'Ricerca fermata.'); return; }
@@ -15305,6 +15658,7 @@ function geoMapDraw() {
 }
 function bindGeoOut() {
   if (!document.getElementById('geo-share')) return;
+  const gg = document.getElementById('geo-guide'); if (gg) gg.onclick = ggOpen;
   const sel = {get value() { const c = document.querySelector('input[name=geo-f]:checked'); return c ? c.value : 'dd'; }};
   document.querySelectorAll('input[name=geo-f]').forEach(r => r.onchange = () => { try { localStorage.setItem('saf-geo-fmt', r.value); } catch (e) {} const n = r.closest('label').querySelector('b'), t = document.getElementById('geo-fsel'); if (n && t) t.textContent = n.textContent; const d = document.getElementById('geo-shf'); if (d) { d.open = false; GEOSHO = false; } });
   const shf = document.getElementById('geo-shf'); if (shf) shf.ontoggle = () => { GEOSHO = shf.open; };
@@ -15387,7 +15741,7 @@ function bindInst() { iosBar();
 /* --- condivisione dei documenti senza aprire il visualizzatore --- */
 const SHPREP = {};
 async function shareDoc(btn) {
-  const url = btn.dataset.doc, tit = btn.dataset.tit || url, name = url.split('/').pop(), link = PUB + 'viewer.html?file=' + encodeURIComponent(url);
+  const url = btn.dataset.doc, tit = btn.dataset.tit || url, dn = docNome(url), name = dn ? dn.replace(/[\\/:*?"<>|]+/g, '-').replace(/\s+/g, ' ').trim().slice(0, 120) + '.pdf' : url.split('/').pop(), link = PUB + 'viewer.html?file=' + encodeURIComponent(url);
   const old = btn.dataset.lbl || btn.innerHTML; btn.dataset.lbl = old;
   const say = (t, k) => { btn.innerHTML = t; clearTimeout(btn._t); if (!k) btn._t = setTimeout(() => btn.innerHTML = old, 2500); };
   try {
@@ -15546,6 +15900,22 @@ function sdLeaflet() {
 const FS_IN = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3H3v6M3 3l7 7M15 3h6v6M21 3l-7 7M9 21H3v-6M3 21l7-7M15 21h6v-6M21 21l-7-7"/></svg>';
 const FS_OUT = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h6V4M10 10L3 3M20 10h-6V4M14 10l7-7M4 14h6v6M10 14l-7 7M20 14h-6v6M14 14l7 7"/></svg>';
 const FLAGSVG = '<svg viewBox="0 0 28 34" width="28" height="34" xmlns="http://www.w3.org/2000/svg"><path d="M5 2v31" stroke="#333" stroke-width="2.6" stroke-linecap="round"/><path d="M6.2 3.5C11 1.5 14 6 18.5 4.5S25 3 26 3.5V16c-2-.6-4.5-.8-7.5.6S11 17.5 6.2 16.5Z" fill="#2e7d32" stroke="#1b5e20" stroke-width="1"/><circle cx="5" cy="32.4" r="1.8" fill="#333"/></svg>';
+const LOCSVG = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.6" fill="currentColor" stroke="none"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/></svg>';
+/* pulsante "centra sulla mia posizione" su tutte le mappe */
+function geoLocBtn(m, box) {
+  if (!navigator.geolocation || box.querySelector('.sdloc')) return;
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'sdloc'; b.title = b.ariaLabel = 'Centra sulla mia posizione'; b.innerHTML = LOCSVG;
+  b.onclick = ev => {
+    ev.stopPropagation(); b.classList.add('wait');
+    navigator.geolocation.getCurrentPosition(p => {
+      b.classList.remove('wait'); if (SDmap !== m) return;
+      MEPOS = [p.coords.latitude, p.coords.longitude, p.coords.accuracy, Date.now()];
+      if (typeof geoMe === 'function') geoMe(m);
+      m.setView([MEPOS[0], MEPOS[1]], Math.max(m.getZoom(), 15));
+    }, () => { b.classList.remove('wait'); b.classList.add('ko'); setTimeout(() => b.classList.remove('ko'), 2000); }, {enableHighAccuracy: true, timeout: 20000, maximumAge: 15000});
+  };
+  box.appendChild(b);
+}
 const PINSVG = '<svg viewBox="0 0 34 46" width="26" height="35" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b7a"/><stop offset=".55" stop-color="#f22d45"/><stop offset="1" stop-color="#c3102a"/></linearGradient></defs><path d="M17 45.5C15.2 41 2 27.5 2 17A15 15 0 0 1 32 17C32 27.5 18.8 41 17 45.5Z" fill="url(#pg)" stroke="#9e0d22" stroke-width="1"/><circle cx="17" cy="17" r="6.3" fill="#fff" stroke="#b0102a" stroke-width="1.4"/><ellipse cx="10.5" cy="11" rx="3" ry="4.5" fill="#fff" opacity=".35" transform="rotate(30 10.5 11)"/></svg>';
 function mapShow(box, o) {
   if (!box) return;
@@ -15580,6 +15950,7 @@ function mapShow(box, o) {
     else if (o.start) m.fitBounds([all[0], o.start], {padding: [50, 50], maxZoom: 15});
     else if (all.length > 1 && sdDist(all[0], all[1]) < 300) m.fitBounds(all, {padding: [40, 40], maxZoom: 15}); else m.setView(all[0], o.zoom || 13);
     box.querySelector('.sdfs').onclick = () => { const fs = box.classList.toggle('full'); const bt = box.querySelector('.sdfs'); bt.innerHTML = fs ? FS_OUT : FS_IN; bt.title = bt.ariaLabel = fs ? 'Torna alla mappa nella pagina' : 'Schermo intero'; document.body.classList.toggle('sdnoscroll', fs); setTimeout(() => m.invalidateSize(), 60); };
+    geoLocBtn(m, box);
     if (o.done) o.done(m, box);
   }).catch(() => { box.innerHTML = '<p class="note" style="padding:10px">La mappa richiede la connessione a internet.</p>'; });
 }

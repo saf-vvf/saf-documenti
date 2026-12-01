@@ -29,11 +29,14 @@ header a{font-size:.8rem}
 #barbtn{display:none;position:fixed;top:8px;right:8px;z-index:4;width:42px;height:42px;border-radius:50%;background:#000b;color:#fff;border:1px solid #fff4;font-size:1.2rem;align-items:center;justify-content:center;cursor:pointer}
 #pgl:empty{visibility:hidden}#pgl{display:none;position:fixed;left:10px;bottom:10px;z-index:4;background:#000a;color:#fff;font-size:.75rem;padding:4px 9px;border-radius:999px;pointer-events:none;font-variant-numeric:tabular-nums}
 @media (pointer:coarse), (orientation:landscape) and (max-height:560px){header{transform:translateY(-100%);transition:transform .2s;box-shadow:0 2px 10px #0008}body.bar header{transform:none}#sc{top:0}#barbtn,#pgl{display:flex}body.bar #barbtn{top:calc(var(--hb) + 8px)}}
-@media (max-width:420px){#dl{display:none}header{gap:4px;padding:6px 4px}header button{min-width:40px;padding:0 6px}#count{font-size:.72rem}}
+@media (max-width:420px){header{gap:4px;padding:6px 4px}header button{min-width:40px;padding:0 6px}#count{font-size:.72rem}}
+#svbox{position:fixed;left:10px;right:10px;top:calc(var(--hb) + 10px);z-index:60;background:#fff;color:#111;border-radius:12px;padding:10px 12px;box-shadow:0 2px 14px #0008;font-size:.88rem;line-height:1.4}
+.safhint{background:#fffbd6;border:1px solid #fdeb05;border-radius:10px;padding:8px 10px}
+.safgo{margin-top:6px;border:2px solid #fdeb05;background:#fdeb05;color:#111;font:inherit;font-weight:700;padding:6px 14px;border-radius:8px;cursor:pointer}
 </style>
 </head>
 <body>
-<header><button id="back" aria-label="Indietro">&#8592;</button><b id="title">Caricamento…</b><span id="count"></span><button id="zoomout" aria-label="Riduci">−</button><button id="fit" aria-label="Adatta alla larghezza" title="Adatta alla larghezza">&#8596;</button><button id="zoomin" aria-label="Ingrandisci">+</button><button id="share" aria-label="Condividi" title="Condividi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button><a id="dl" href="#">Scarica</a></header><button id="barbtn" aria-label="Mostra la barra">☰</button><span id="pgl"></span>
+<header><button id="back" aria-label="Indietro">&#8592;</button><b id="title">Caricamento…</b><span id="count"></span><button id="zoomout" aria-label="Riduci">−</button><button id="fit" aria-label="Adatta alla larghezza" title="Adatta alla larghezza">&#8596;</button><button id="zoomin" aria-label="Ingrandisci">+</button><button id="share" aria-label="Condividi" title="Condividi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button><button id="dl" aria-label="Salva nel telefono" title="Salva nel telefono"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg></button></header><div id="svbox" hidden></div><button id="barbtn" aria-label="Mostra la barra">☰</button><span id="pgl"></span>
 <div id="msg"></div>
 <div id="sc"><div id="pages"></div></div>
 <div id="zl"></div>
@@ -64,19 +67,22 @@ function pdfLib(srcs) {
 <script>
 const params = new URLSearchParams(location.search);
 const file = params.get('file') || '';
+/* nome leggibile passato dall'app (per il titolo e per il file salvato o condiviso) */
+const nome = (params.get('n') || '').replace(/[\\/:*?"<>|]+/g, '-').replace(/\s+/g, ' ').trim().slice(0, 120);
+const fname = nome ? nome + '.pdf' : decodeURIComponent(file.split('/').pop());
+const fileUrl = new URL(file, document.baseURI).href;
 const start = parseInt((location.hash.match(/page=(\d+)/) || [])[1] || '1', 10);
 const sc = document.getElementById('sc'), box = document.getElementById('pages');
 const ZMIN = 0.5, ZMAX = 8, MAXPX = 12e6;
 let doc, zoom = 1, rendered = new Map(), io;
-document.getElementById('dl').href = file;
-document.getElementById('title').textContent = decodeURIComponent(file.split('/').pop());
+document.getElementById('title').textContent = nome || decodeURIComponent(file.split('/').pop());
 
 if (!/^(pdf\/)?[\w.\-]+\.pdf$/.test(file)) {
   document.getElementById('msg').textContent = 'Documento non valido.';
 } else pdfLib([['pdfjs/pdf.min.js', 'pdfjs/pdf.worker.min.js'], ['https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js', 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js']]).then(() => {
   document.getElementById('msg').textContent = 'Apertura del documento…';
   const lento = setTimeout(() => { if (!document.querySelector('.pg canvas')) pdfFail('Il documento non si è ancora aperto.'); }, 25000);
-  pdfjsLib.getDocument({url: file, disableRange: true, disableAutoFetch: true}).promise.then(async d => {
+  pdfjsLib.getDocument({url: fileUrl, disableRange: true, disableAutoFetch: true}).promise.then(async d => {
     doc = d; document.getElementById('msg').textContent = '';
     const v = (await d.getPage(1)).getViewport({scale: 1}), ratio = v.height / v.width;
     for (let i = 1; i <= d.numPages; i++) {
@@ -235,10 +241,79 @@ document.getElementById('back').onclick = () => { if (history.length > 1) histor
 document.getElementById('zoomin').onclick = () => setZoom(zoom * 1.4);
 document.getElementById('zoomout').onclick = () => setZoom(zoom / 1.4);
 document.getElementById('fit').onclick = () => setZoom(1);
+/* SAFe – salvataggio dei file nella cartella SAFe_App del telefono, divisa per tipo (Manuali, Circolari, Bugiardini,
+   Percorsi calcolati, Tracciati GPS). Dove il browser lo permette (Chrome per Android 132+, Chrome/Edge su computer)
+   si sceglie una volta la cartella (consigliata Download) e l'app la ricorda; altrimenti il file va nei Download
+   con il nome "SAFe_App - <tipo> - <file>". */
+const SAFDIR = {
+  db() { return new Promise((ok, ko) => { const r = indexedDB.open('safe-fs', 1); r.onupgradeneeded = () => r.result.createObjectStore('h'); r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error); }); },
+  async get() { try { const d = await this.db(); return await new Promise(ok => { const q = d.transaction('h').objectStore('h').get('root'); q.onsuccess = () => ok(q.result || null); q.onerror = () => ok(null); }); } catch (e) { return null; } },
+  async put(h) { try { const d = await this.db(); await new Promise(ok => { const t = d.transaction('h', 'readwrite'); t.objectStore('h').put(h, 'root'); t.oncomplete = ok; t.onerror = ok; }); } catch (e) {} },
+  async del() { try { const d = await this.db(); await new Promise(ok => { const t = d.transaction('h', 'readwrite'); t.objectStore('h').delete('root'); t.oncomplete = ok; t.onerror = ok; }); } catch (e) {} }
+};
+async function safSave(blob, name, sub) {
+  if (window.showDirectoryPicker && window.indexedDB) {
+    try {
+      let root = await SAFDIR.get();
+      if (root) { let p = await root.queryPermission({mode: 'readwrite'}); if (p !== 'granted') p = await root.requestPermission({mode: 'readwrite'}); if (p !== 'granted') root = null; }
+      if (!root) {
+        const h = await window.showDirectoryPicker({id: 'safe-app', mode: 'readwrite', startIn: 'downloads'});
+        /* la cartella scelta diventa la cartella dell'app, qualunque nome abbia; se però è una cartella generale
+           (Download, Documenti…) o contiene già SAFe_App, si usa la sottocartella SAFe_App */
+        let sub0 = null; try { sub0 = await h.getDirectoryHandle('SAFe_App'); } catch (e) {}
+        root = sub0 || (/^(download|downloads|documents|documenti|0|emulated|sdcard|storage|home)$/i.test(h.name) ? await h.getDirectoryHandle('SAFe_App', {create: true}) : h);
+        await SAFDIR.put(root);
+      }
+      const dir = await root.getDirectoryHandle(sub, {create: true});
+      const fh = await dir.getFileHandle(name, {create: true}), w = await fh.createWritable();
+      await w.write(blob); await w.close();
+      return {ok: true, where: root.name + ' › ' + sub + ' › ' + name, dir: true};
+    } catch (e) {
+      if (e && e.name === 'AbortError') return {abort: true};
+      await SAFDIR.del();
+    }
+  }
+  const n = 'SAFe_App - ' + sub + ' - ' + name, a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = n; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  return {ok: true, dl: true, where: 'Download › ' + n};
+}
+/* la prima volta (se il browser permette di scegliere la cartella) si spiega cosa fare prima di aprire la scelta */
+async function safGo(box, save) {
+  if (window.showDirectoryPicker && window.indexedDB && !(await SAFDIR.get()) && box) {
+    box.innerHTML = '<div class="safhint">📁 <b>Scegli dove salvare i file dell\'app.</b><br>Nella finestra che si apre entra in <b>Download</b>, crea una cartella (consigliato il nome <b>SAFe_App</b>) e selezionala con <b>Usa questa cartella</b> → <b>Consenti</b>. L\'app la ricorderà e ci creerà dentro le sottocartelle.<br><button type="button" class="safgo">Continua</button></div>';
+    box.querySelector('.safgo').onclick = () => save();
+    return;
+  }
+  save();
+}
+/* dopo il salvataggio: dove è finito il file e, se si è scelta una cartella, la possibilità di cambiarla */
+function safDone(box, r, cosa, ok) {
+  box.innerHTML = '✓ ' + cosa + ' salvat' + (/a$/.test(cosa) ? 'a' : 'o') + ' in <b>' + String(r.where).replace(/[<>&]/g, '') + '</b><br><button type="button" class="safgo" data-ok>OK</button>' + (r.dir ? ' <button type="button" class="safgo safch" data-ch>📁 Cambia cartella</button>' : '');
+  box.querySelector('[data-ok]').onclick = () => { box.hidden = true; if (ok) ok(); };
+  const ch = box.querySelector('[data-ch]'); if (ch) ch.onclick = async () => { await SAFDIR.del(); box.innerHTML = 'Al prossimo salvataggio potrai scegliere un\'altra cartella. <button type="button" class="safgo" data-ok>OK</button>'; box.querySelector('[data-ok]').onclick = () => { box.hidden = true; }; };
+}
+
+/* salva il PDF nella cartella SAFe_App, nella sottocartella del suo tipo */
+document.getElementById('dl').onclick = () => {
+  const base = decodeURIComponent(file.split('/').pop()), name = fname, box = document.getElementById('svbox');
+  const sub = /^bug-/.test(base) ? 'Bugiardini' : /^(circ-|lc-)/.test(base) ? 'Circolari' : 'Manuali';
+  box.hidden = false; box.innerHTML = '';
+  safGo(box, async () => {
+    box.innerHTML = 'Salvataggio…';
+    try {
+      const data = doc ? await doc.getData() : await (await fetch(file)).arrayBuffer();
+      const r = await safSave(new Blob([data], {type: 'application/pdf'}), name, sub);
+      if (r.abort) { box.hidden = true; return; }
+      safDone(box, r, 'Documento'); return;
+    } catch (e) { box.innerHTML = 'Salvataggio non riuscito. <button type="button" class="safgo" id="svok">OK</button>'; }
+    const ok = document.getElementById('svok'); if (ok) ok.onclick = () => { box.hidden = true; };
+  });
+};
 /* condivisione: prima il file PDF, altrimenti il collegamento */
 document.getElementById('share').onclick = async () => {
-  const name = decodeURIComponent(file.split('/').pop());
-  const link = new URL(file, location.href).href;
+  const name = fname;
+  const link = fileUrl;
   const z = document.getElementById('zl');
   const say = t => { z.textContent = t; z.classList.add('on'); clearTimeout(zlT); zlT = setTimeout(() => z.classList.remove('on'), 2200); };
   try {
