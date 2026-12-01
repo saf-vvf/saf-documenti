@@ -244,7 +244,7 @@ button.card.tool{font:inherit;text-align:left;color:inherit;cursor:pointer;width
 .geoinw{position:relative}.geoinw textarea{padding-right:42px;padding-bottom:36px}
 .geoclr{position:absolute;top:12px;right:6px;width:32px;height:32px;border-radius:50%;border:0;background:var(--line);color:var(--ink);font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center}.geoclr[hidden]{display:none}
 .btn.geopaste{border:2px solid #fdeb05}
-.geo3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}.geo3 .btn{margin:0;padding:8px 4px;font-size:.84rem;line-height:1.2;text-align:center;justify-content:center;white-space:normal;min-width:0}
+.geo3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}.geo3b{margin-top:0}.geo3b .btn{min-height:52px}.geo3 .btn{margin:0;padding:8px 4px;font-size:.84rem;line-height:1.2;text-align:center;justify-content:center;white-space:normal;min-width:0}
 .geoopts{display:flex;align-items:center;gap:6px;margin-top:8px}.geoopts .btn{flex:1 1 0;min-width:0;justify-content:center;text-align:center;padding-left:8px;padding-right:8px}.geoopts .note{margin:0;font-size:.8rem}
 .geogo{position:absolute;right:6px;bottom:12px;border:0;border-radius:999px;background:#fdeb05;color:#111;font:inherit;font-size:.82rem;font-weight:700;padding:5px 10px;cursor:pointer}.geogo[hidden]{display:none}
 #geo-pickbox{margin-top:10px}
@@ -14992,13 +14992,11 @@ function viewCoordinate() {
   const F = [['dd', 'Gradi decimali'], ['ddm', 'Gradi e primi decimali'], ['dms', 'Gradi, primi e secondi'], ['utm', 'UTM WGS84'], ['mgrs', 'MGRS'], ['gb', 'Gauss-Boaga Roma40'], ['ed50', 'UTM ED50'], ['all', 'Tutti i formati']];
   return `<h2>Coordinate e posizione</h2>
   <p class="note">Trova la tua posizione con il GPS del telefono (funziona anche senza rete) oppure incolla delle coordinate: l'app riconosce il formato e le converte in tutti gli altri.</p>
-  <div class="card geo lab sdinfo" style="--lc:#e0a800"><h4>📍 La mia posizione</h4>
-    <button class="btn geobig" id="geo-find">📍 Trova la mia posizione</button>
-    <p class="note" id="geo-st" style="margin:8px 0 0"></p>
-  </div>
-  <div class="card geo lab sdinfo" style="--lc:#2457c5"><h4><label for="geo-in">🔎 Incolla, scrivi o scegli un punto</label></h4>
+  <div class="card geo lab sdinfo" style="--lc:#2457c5"><h4><label for="geo-in">📍 Trova un punto</label></h4>
+    <div class="geo3 geo3b"><button class="btn" id="geo-find">📍 La mia posizione</button><button class="btn ghost geopaste" id="geo-paste">📋 Incolla e trova</button><button class="btn ghost geopaste" id="geo-mpick">🗺️ Scegli sulla mappa</button></div>
+    <p class="note" id="geo-st" style="margin:6px 0 0"></p>
+    <p class="note" style="margin:8px 0 4px">oppure scrivi le coordinate:</p>
     <div class="geoinw"><textarea id="geo-in" rows="2" placeholder="Es. 45.9562, 12.66 oppure 33T UH 93628 48750" autocomplete="off" autocapitalize="characters" spellcheck="false"></textarea><button type="button" class="geoclr" id="geo-clr" aria-label="Cancella" hidden>✕</button><button type="button" class="geogo" id="geo-conv" aria-label="Trova" hidden>🔎 Trova</button></div>
-    <div class="geoopts"><button class="btn geopaste" id="geo-paste">📋 Incolla e trova</button><span class="note">oppure</span><button class="btn ghost geopaste" id="geo-mpick">🗺️ Scegli sulla mappa</button></div>
     <div class="sdmapbox" id="geo-pickbox" hidden></div>
     <p class="note" id="geo-pm" style="margin:6px 0 0"></p>
     <details class="geohelp"><summary>Formati riconosciuti</summary><ul>
@@ -15409,11 +15407,8 @@ function ggStart(nuova) {
     <div class="ggbar"><div class="ggst" id="gg-st" hidden></div><div class="ggsv" id="gg-sv" hidden></div><span id="gg-recb"></span><span class="ggsp"></span><button type="button" class="ggb ggic" id="gg-ctr" title="Centra sulla mia posizione" aria-label="Centra sulla mia posizione"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.6" fill="currentColor" stroke="none"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/></svg></button><button type="button" class="ggb ggx" id="gg-x">✕ Esci</button></div>`;
   document.body.appendChild(w); document.body.classList.add('sdnoscroll');
   try { history.pushState({gguide: 1}, '', location.href); } catch (e) {}
-  w.querySelector('#gg-x').onclick = () => {
-    const esci = () => { if (history.state && history.state.gguide) history.back(); else ggClose(); };
-    if (GG.rec === 3 && !GG.saved) { const b = document.getElementById('gg-sv'); b.hidden = false; b.innerHTML = '⚠️ <b>La traccia non è ancora stata salvata.</b><br>Resterà nel telefono e la ritroverai riaprendo la guida.<br><button type="button" class="safgo" id="gg-sv1">💾 Salva GPX</button> <button type="button" class="safgo" id="gg-sv2" style="background:#fff">Esci comunque</button>'; b.querySelector('#gg-sv1').onclick = () => ggSaveGpx(); b.querySelector('#gg-sv2').onclick = esci; return; }
-    esci();
-  };
+  w.querySelector('#gg-x').onclick = () => ggEsci(false);
+
   w.querySelector('#gg-ctr').onclick = () => { GG.follow = true; w.querySelector('#gg-ctr').classList.add('on'); if (GG.me && GG.map) GG.map.setView([GG.me[0], GG.me[1]], Math.max(GG.map.getZoom(), 16)); };
   w.querySelector('#gg-ctr').classList.add('on');
   ggBtns();
@@ -15451,7 +15446,20 @@ function ggClose() {
   try { if (GG.map) GG.map.remove(); } catch (e) {} GG.map = null;
   w.remove(); document.body.classList.remove('sdnoscroll');
 }
-window.addEventListener('popstate', e => { if (document.getElementById('geoguide') && !(e.state && e.state.gguide)) ggClose(); });
+/* uscita dalla guida (✕ o Indietro): si chiede conferma */
+function ggEsci(daIndietro) {
+  const b = document.getElementById('gg-sv'); if (!b) return;
+  if (daIndietro && b.dataset.esci) { ggClose(); return; }
+  const esci = () => { delete b.dataset.esci; if (history.state && history.state.gguide) history.back(); else ggClose(); };
+  const resta = () => { delete b.dataset.esci; b.hidden = true; if (!(history.state && history.state.gguide)) try { history.pushState({gguide: 1}, '', location.href); } catch (e) {} };
+  const nonSalvata = GG.rec === 3 && !GG.saved;
+  b.dataset.esci = 1; b.hidden = false;
+  b.innerHTML = `<b>Uscire dalla guida?</b><br>${nonSalvata ? '⚠️ La traccia non è ancora stata salvata: resterà nel telefono e la ritroverai riaprendo la guida.' : GG.rec === 1 || GG.rec === 2 ? 'La registrazione della traccia verrà messa in pausa: la ritroverai riaprendo la guida.' : ''}<br>${nonSalvata ? '<button type="button" class="safgo" id="gg-e3">💾 Salva GPX</button> ' : ''}<button type="button" class="safgo" id="gg-e1" style="background:#fff">Resta</button> <button type="button" class="safgo" id="gg-e2">Esci</button>`;
+  b.querySelector('#gg-e1').onclick = resta;
+  b.querySelector('#gg-e2').onclick = esci;
+  const sv = b.querySelector('#gg-e3'); if (sv) sv.onclick = () => { delete b.dataset.esci; if (!(history.state && history.state.gguide)) try { history.pushState({gguide: 1}, '', location.href); } catch (e) {} ggSaveGpx(); };
+}
+window.addEventListener('popstate', e => { if (document.getElementById('geoguide') && !(e.state && e.state.gguide)) ggEsci(true); });
 function ggPos(p) {
   const c = p.coords, me = [c.latitude, c.longitude, c.accuracy, c.altitude, c.altitudeAccuracy, p.timestamp];
   const prev = GG.me; GG.me = me;
@@ -15469,7 +15477,7 @@ function ggPos(p) {
     const L = window.L, ll = [me[0], me[1]];
     if (!GG.ly.me) {
       GG.ly.acc = L.circle(ll, {radius: me[2], color: '#1a73e8', weight: 1, fillOpacity: .12, interactive: false}).addTo(GG.map);
-      GG.ly.me = L.marker(ll, {icon: L.divIcon({className: 'ggme', html: '<div class="ggme-c"><svg class="ggme-cone" viewBox="0 0 120 120" width="120" height="120"><defs><radialGradient id="ggcg" cx="60" cy="60" r="58" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1a73e8" stop-opacity=".9"/><stop offset=".7" stop-color="#1a73e8" stop-opacity=".55"/><stop offset="1" stop-color="#1a73e8" stop-opacity=".25"/></radialGradient></defs><path d="M60 60 L34 4 A58 58 0 0 1 86 4 Z" fill="url(#ggcg)"/></svg><svg class="ggme-arr" viewBox="0 0 30 30" width="30" height="30"><path d="M15 2 L26 27 L15 21 L4 27 Z" fill="#1a73e8" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></svg><div class="ggme-d"></div></div>', iconSize: [120, 120], iconAnchor: [60, 60]}), zIndexOffset: 1000}).addTo(GG.map);
+      GG.ly.me = L.marker(ll, {icon: L.divIcon({className: 'ggme', html: '<div class="ggme-c"><svg class="ggme-cone" viewBox="0 0 120 120" width="120" height="120"><defs><radialGradient id="ggcg" cx="60" cy="60" r="58" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1a73e8" stop-opacity=".9"/><stop offset=".7" stop-color="#1a73e8" stop-opacity=".55"/><stop offset="1" stop-color="#1a73e8" stop-opacity=".25"/></radialGradient></defs><path d="M60 60 L34 4 A58 58 0 0 1 86 4 Z" fill="url(#ggcg)"/><path d="M60 60 L60 2" stroke="#0b3d91" stroke-width="2" stroke-linecap="round"/></svg><svg class="ggme-arr" viewBox="0 0 30 30" width="30" height="30"><path d="M15 2 L26 27 L15 21 L4 27 Z" fill="#1a73e8" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/></svg><div class="ggme-d"></div></div>', iconSize: [120, 120], iconAnchor: [60, 60]}), zIndexOffset: 1000}).addTo(GG.map);
       GG.ly.line = L.polyline([ll, [GEOS.lat, GEOS.lon]], {color: '#e00000', weight: 4, opacity: .9, dashArray: '10 8', interactive: false}).addTo(GG.map);
       GG.ly.lab = L.marker(ll, {icon: L.divIcon({className: 'gglab', html: '<span></span>', iconSize: [0, 0]}), interactive: false, keyboard: false}).addTo(GG.map);
       if (GG.follow) GG.map.setView(ll, Math.max(GG.map.getZoom(), 16));
@@ -15582,7 +15590,7 @@ async function geoShare(id, copyOnly) {
   try { await navigator.clipboard.writeText(t); if (m) m.textContent = '✓ Copiato negli appunti.'; } catch (e) { if (m) m.textContent = 'Copia non riuscita: tieni premuto sul valore per selezionarlo.'; }
 }
 function geoSet(p) { GEOS = p; try { localStorage.setItem('saf-geo-last', JSON.stringify(p)); } catch (e) {} geoRender(); bindGeoOut(); }
-function geoStop(msg) { if (geoWatch != null) navigator.geolocation.clearWatch(geoWatch); geoWatch = null; clearTimeout(geoT); const b = document.getElementById('geo-find'); if (b) b.textContent = '📍 Trova la mia posizione'; if (msg != null) { const s = document.getElementById('geo-st'); if (s) s.textContent = msg; } }
+function geoStop(msg) { if (geoWatch != null) navigator.geolocation.clearWatch(geoWatch); geoWatch = null; clearTimeout(geoT); const b = document.getElementById('geo-find'); if (b) b.textContent = '📍 La mia posizione'; if (msg != null) { const s = document.getElementById('geo-st'); if (s) s.textContent = msg; } }
 function geoFind() {
   const st = document.getElementById('geo-st');
   if (geoWatch != null) { geoStop(GEOS && GEOS.src === 'gps' ? 'Ricerca fermata: resta l\'ultima posizione trovata.' : 'Ricerca fermata.'); return; }
