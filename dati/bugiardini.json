@@ -1,0 +1,2068 @@
+{
+ "fonte": "SAFe – Supporto Operatore SAF (VVF)",
+ "sito": "https://saf-vvf.github.io/saf-documenti/",
+ "versione_app": "1.4",
+ "aggiornato": "01/12/2026",
+ "contenuto": "note informative e manuali d'uso delle attrezzature (bugiardini)",
+ "nota": "Documenti VVF e note dei produttori: dati per consultazione e collegamento. I PDF restano dei rispettivi enti e produttori.",
+ "bugiardini": [
+  {
+   "id": "bug-camp-bloccanti",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Bloccanti – nota informativa",
+   "revisione": "19_r15",
+   "modelli": [
+    {
+     "ref": "2634R",
+     "nome": "Turbohand Right"
+    },
+    {
+     "ref": "2634L",
+     "nome": "Turbohand Left"
+    },
+    {
+     "ref": "2635R",
+     "nome": "Turbohand Pro Right"
+    },
+    {
+     "ref": "2635L",
+     "nome": "Turbohand Pro Left"
+    },
+    {
+     "ref": "2256",
+     "nome": "TurboChest"
+    },
+    {
+     "ref": "2257",
+     "nome": "Solo 2"
+    },
+    {
+     "ref": "1175",
+     "nome": "Lift"
+    },
+    {
+     "ref": "2258",
+     "nome": "TurboFoot R (non DPI)"
+    },
+    {
+     "ref": "2259",
+     "nome": "TurboFoot L (non DPI)"
+    }
+   ],
+   "norme": [
+    "EN 12841/B:2006",
+    "EN 567:2013"
+   ],
+   "lingue": "20 lingue",
+   "pagine_it": [
+    30,
+    33
+   ],
+   "argomenti": [
+    "bloccanti",
+    "progressione-corda"
+   ],
+   "schede_collegate": [
+    "bas-att-18",
+    "bas-att-26",
+    "bas-att-27",
+    "bas-att-36"
+   ],
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-bloccanti.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-bloccanti.pdf&n=C.A.M.P.%20%E2%80%93%20Bloccanti%20%E2%80%93%20nota%20informativa#page=30",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-bloccanti"
+  },
+  {
+   "id": "bug-camp-giant",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Giant – discensore",
+   "revisione": "119_r4",
+   "norme": [
+    "EN 12841/A/B/C:2006",
+    "EN 341/2A:2011",
+    "EN 15151-1:2012",
+    "ANSI/ASSE Z359.4-2013"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    29,
+    35
+   ],
+   "argomenti": [
+    "discensori",
+    "sicura-doppia-corda"
+   ],
+   "schede_collegate": [
+    "bas-att-29",
+    "bas-att-31",
+    "ava-att-07"
+   ],
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-giant.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-giant.pdf&n=C.A.M.P.%20%E2%80%93%20Giant%20%E2%80%93%20discensore#page=29",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-giant"
+  },
+  {
+   "id": "bug-camp-druid-pro",
+   "tipo_documento": "scheda-tecnica",
+   "titolo": "Druid Pro – discensore (scheda tecnica)",
+   "modelli": [
+    {
+     "ref": "2233",
+     "nome": "Druid Pro"
+    },
+    {
+     "ref": "223301",
+     "nome": "Druid Pro Black"
+    }
+   ],
+   "norme": [
+    "EN 12841/C",
+    "EN 341/2A",
+    "EN 15151-1"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "discensori"
+   ],
+   "schede_collegate": [
+    "bas-att-30"
+   ],
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-druid-pro.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-druid-pro.pdf&n=C.A.M.P.%20%E2%80%93%20Druid%20Pro%20%E2%80%93%20discensore%20%28scheda%20tecnica%29",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-druid-pro"
+  },
+  {
+   "id": "bug-camp-dynavario",
+   "tipo_documento": "nota-informativa",
+   "titolo": "DynaVario – cordino di posizionamento regolabile",
+   "revisione": "Manual 107_r0",
+   "norme": [
+    "EN 358:1999"
+   ],
+   "lingue": "multilingua (formato poster)",
+   "pagine_it": [
+    2,
+    2
+   ],
+   "argomenti": [
+    "cordini-fettucce",
+    "progressione-corda"
+   ],
+   "schede_collegate": [
+    "bas-att-07",
+    "ava-att-02"
+   ],
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-dynavario.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-dynavario.pdf&n=C.A.M.P.%20%E2%80%93%20DynaVario%20%E2%80%93%20cordino%20di%20posizionamento%20regolabile#page=2",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-dynavario"
+  },
+  {
+   "id": "bug-camp-lift",
+   "tipo_documento": "scheda-tecnica",
+   "titolo": "Lift – bloccante (scheda tecnica)",
+   "modelli": [
+    {
+     "ref": "1175",
+     "nome": "Lift"
+    }
+   ],
+   "norme": [
+    "EN 12841/B",
+    "EN 567"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "bloccanti"
+   ],
+   "schede_collegate": [
+    "bas-att-36"
+   ],
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-lift.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-lift.pdf&n=C.A.M.P.%20%E2%80%93%20Lift%20%E2%80%93%20bloccante%20%28scheda%20tecnica%29",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-lift"
+  },
+  {
+   "id": "bug-ferno-toboga",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Barella Toboga Serie 71",
+   "revisione": "Doc. MU-021-D",
+   "modelli": [
+    {
+     "ref": "71",
+     "nome": "Model 71"
+    },
+    {
+     "ref": "71-S",
+     "nome": "Model 71-S"
+    },
+    {
+     "ref": "71-M",
+     "nome": "Model 71-M"
+    }
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "barelle",
+    "barella-accompagnamento"
+   ],
+   "schede_collegate": [
+    "bas-att-24",
+    "ava-att-10"
+   ],
+   "produttore": {
+    "id": "ferno",
+    "nome": "Ferno Washington Italia",
+    "sito": "https://www.ferno.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-ferno-toboga.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-ferno-toboga.pdf&n=Ferno%20Washington%20Italia%20%E2%80%93%20Barella%20Toboga%20Serie%2071",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-ferno-toboga"
+  },
+  {
+   "id": "bug-ferno-xt",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Estricatori serie XT",
+   "revisione": "Rel. 05042024",
+   "modelli": [
+    {
+     "nome": "XT Plus"
+    },
+    {
+     "nome": "XT Pro"
+    },
+    {
+     "nome": "XT Military"
+    },
+    {
+     "nome": "XT Floating"
+    }
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "barelle",
+    "sanitario"
+   ],
+   "produttore": {
+    "id": "ferno",
+    "nome": "Ferno Washington Italia",
+    "sito": "https://www.ferno.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-ferno-xt.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-ferno-xt.pdf&n=Ferno%20Washington%20Italia%20%E2%80%93%20Estricatori%20serie%20XT",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-ferno-xt"
+  },
+  {
+   "id": "bug-harken-clutch",
+   "tipo_documento": "nota-informativa",
+   "titolo": "CMC Clutch – dispositivo multifunzione (discesa, assicurazione, recupero)",
+   "norme": [
+    "EN 12841:2006/C",
+    "EN 341:2011/2A",
+    "EN 15151-1:2012",
+    "NFPA 1983 (ed. 2017)"
+   ],
+   "lingue": "italiano (con parte in inglese)",
+   "argomenti": [
+    "discensori",
+    "bloccanti",
+    "paranchi"
+   ],
+   "schede_collegate": [
+    "ava-att-07",
+    "bas-att-31"
+   ],
+   "produttore": {
+    "id": "harken",
+    "nome": "Harken Italy",
+    "sito": "https://www.harken.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-harken-clutch.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-harken-clutch.pdf&n=Harken%20Italy%20%E2%80%93%20CMC%20Clutch%20%E2%80%93%20dispositivo%20multifunzione%20%28discesa%2C%20assicurazione%2C%20recupero%29",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-harken-clutch"
+  },
+  {
+   "id": "bug-harken-terradaptor",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "TerrAdaptor – sistema di ancoraggio portatile (manuale d'uso)",
+   "revisione": "Maggio 2023 (230316)",
+   "norme": [
+    "EN 795:2012 classe B",
+    "CEN/TS 16415:2013 tipo B (max 2 utenti)",
+    "NFPA 1983 / NFPA 2500 (ed. 2022)"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "ancoraggi-fissi",
+    "sollevamento",
+    "spazi-confinati"
+   ],
+   "schede_collegate": [
+    "bas-att-38",
+    "ava-att-13",
+    "ava-att-15"
+   ],
+   "produttore": {
+    "id": "harken",
+    "nome": "Harken Italy",
+    "sito": "https://www.harken.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-harken-terradaptor.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-harken-terradaptor.pdf&n=Harken%20Italy%20%E2%80%93%20TerrAdaptor%20%E2%80%93%20sistema%20di%20ancoraggio%20portatile%20%28manuale%20d%27uso%29",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-harken-terradaptor"
+  },
+  {
+   "id": "bug-harken-terradaptor-config",
+   "tipo_documento": "allegato-tecnico",
+   "titolo": "TerrAdaptor – allegato tecnico: configurazioni operative",
+   "revisione": "v03",
+   "lingue": "italiano",
+   "argomenti": [
+    "ancoraggi-fissi",
+    "sollevamento",
+    "spazi-confinati"
+   ],
+   "schede_collegate": [
+    "bas-att-38",
+    "ava-att-13",
+    "ava-att-15"
+   ],
+   "produttore": {
+    "id": "harken",
+    "nome": "Harken Italy",
+    "sito": "https://www.harken.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-harken-terradaptor-config.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-harken-terradaptor-config.pdf&n=Harken%20Italy%20%E2%80%93%20TerrAdaptor%20%E2%80%93%20allegato%20tecnico%3A%20configurazioni%20operative",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-harken-terradaptor-config"
+  },
+  {
+   "id": "bug-harken-terradaptor-sbalzo",
+   "tipo_documento": "approfondimento",
+   "titolo": "TerrAdaptor a sbalzo – test di resistenza",
+   "lingue": "italiano",
+   "argomenti": [
+    "ancoraggi-fissi",
+    "sollevamento"
+   ],
+   "schede_collegate": [
+    "bas-att-38"
+   ],
+   "produttore": {
+    "id": "harken",
+    "nome": "Harken Italy",
+    "sito": "https://www.harken.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-harken-terradaptor-sbalzo.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-harken-terradaptor-sbalzo.pdf&n=Harken%20Italy%20%E2%80%93%20TerrAdaptor%20a%20sbalzo%20%E2%80%93%20test%20di%20resistenza",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-harken-terradaptor-sbalzo"
+  },
+  {
+   "id": "bug-harken-lokhead",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Winch LokHead 500 Kit – verricello di soccorso",
+   "revisione": "Rev. 05 – UINLH500KIT-G",
+   "modelli": [
+    {
+     "ref": "INLH500",
+     "nome": "Winch LokHead 500"
+    },
+    {
+     "ref": "INLH500KIT",
+     "nome": "Winch LokHead 500 KIT"
+    },
+    {
+     "ref": "INLH500KIT.ASG",
+     "nome": "Winch LokHead 500 KIT ASG"
+    },
+    {
+     "ref": "INLH500KIT.C",
+     "nome": "Winch LokHead 500 KIT C"
+    },
+    {
+     "ref": "INLH500KIT.RP",
+     "nome": "Winch LokHead 500 KIT RP"
+    }
+   ],
+   "norme": [
+    "EN 13157:2009",
+    "EN 1496:2017 classe A",
+    "EN 341:2011 classe A tipo 2"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "sollevamento",
+    "paranchi"
+   ],
+   "schede_collegate": [
+    "ava-att-11"
+   ],
+   "produttore": {
+    "id": "harken",
+    "nome": "Harken Italy",
+    "sito": "https://www.harken.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-harken-lokhead.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-harken-lokhead.pdf&n=Harken%20Italy%20%E2%80%93%20Winch%20LokHead%20500%20Kit%20%E2%80%93%20verricello%20di%20soccorso",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-harken-lokhead"
+  },
+  {
+   "id": "bug-kong-indy-evo",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Indy Evo / Indy Evo Plus – discensore",
+   "modelli": [
+    {
+     "ref": "801.020",
+     "nome": "Indy"
+    },
+    {
+     "ref": "801.030",
+     "nome": "Indy"
+    },
+    {
+     "ref": "801.040",
+     "nome": "Indy Evo Plus"
+    },
+    {
+     "ref": "801.050",
+     "nome": "Indy Evo Plus"
+    }
+   ],
+   "norme": [
+    "EN 12841:2006/C",
+    "EN 341:2011/2A"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    2,
+    4
+   ],
+   "argomenti": [
+    "discensori"
+   ],
+   "schede_collegate": [
+    "bas-att-30",
+    "bas-att-28"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-indy-evo.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-indy-evo.pdf&n=Kong%20%E2%80%93%20Indy%20Evo%20%2F%20Indy%20Evo%20Plus%20%E2%80%93%20discensore#page=2",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-indy-evo"
+  },
+  {
+   "id": "bug-kong-gigi",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Gi-Gi – piastrina di assicurazione e discesa",
+   "revisione": "ZZV05452 rev.1",
+   "modelli": [
+    {
+     "ref": "859.000",
+     "nome": "Gi-Gi"
+    }
+   ],
+   "norme": [
+    "EN 15151-2:2012"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    2,
+    2
+   ],
+   "argomenti": [
+    "discensori",
+    "sicura-doppia-corda"
+   ],
+   "schede_collegate": [
+    "bas-att-25"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-gigi.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-gigi.pdf&n=Kong%20%E2%80%93%20Gi-Gi%20%E2%80%93%20piastrina%20di%20assicurazione%20e%20discesa#page=2",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-gigi"
+  },
+  {
+   "id": "bug-kong-everest",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Kit Everest – tavola spinale e immobilizzazione",
+   "lingue": "multilingua",
+   "pagine_it": [
+    16,
+    26
+   ],
+   "argomenti": [
+    "barelle",
+    "sanitario"
+   ],
+   "schede_collegate": [
+    "ava-att-10"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-everest.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-everest.pdf&n=Kong%20%E2%80%93%20Kit%20Everest%20%E2%80%93%20tavola%20spinale%20e%20immobilizzazione#page=16",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-everest"
+  },
+  {
+   "id": "bug-kong-lecco",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Lecco – barella portantina smontabile",
+   "modelli": [
+    {
+     "ref": "870.00",
+     "nome": "Barella Lecco"
+    },
+    {
+     "ref": "871.00",
+     "nome": "Sospendita Orion"
+    },
+    {
+     "ref": "855.05",
+     "nome": "Tavola spinale"
+    },
+    {
+     "ref": "855.02",
+     "nome": "Cinghiaggio Taylan"
+    }
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    25,
+    44
+   ],
+   "argomenti": [
+    "barelle",
+    "barella-accompagnamento"
+   ],
+   "schede_collegate": [
+    "ava-att-09"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-lecco.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-lecco.pdf&n=Kong%20%E2%80%93%20Lecco%20%E2%80%93%20barella%20portantina%20smontabile#page=25",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-lecco"
+  },
+  {
+   "id": "bug-kong-rolly",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Rolly – barella avvolgibile",
+   "modelli": [
+    {
+     "ref": "890.01",
+     "nome": "Rolly"
+    }
+   ],
+   "norme": [
+    "EN 1865-1"
+   ],
+   "lingue": "italiano e inglese",
+   "pagine_it": [
+    1,
+    31
+   ],
+   "argomenti": [
+    "barelle"
+   ],
+   "schede_collegate": [
+    "ava-att-10"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-rolly.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-rolly.pdf&n=Kong%20%E2%80%93%20Rolly%20%E2%80%93%20barella%20avvolgibile#page=1",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-rolly"
+  },
+  {
+   "id": "bug-kong-stelvio-ortles",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Argano Ortles e palo pescante Stelvio",
+   "norme": [
+    "EN 1496 classe B",
+    "EN 1891"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    52,
+    68
+   ],
+   "argomenti": [
+    "sollevamento",
+    "spazi-confinati"
+   ],
+   "schede_collegate": [
+    "ava-att-11",
+    "ava-att-12"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-stelvio-ortles.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-stelvio-ortles.pdf&n=Kong%20%E2%80%93%20Argano%20Ortles%20e%20palo%20pescante%20Stelvio#page=52",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-stelvio-ortles"
+  },
+  {
+   "id": "bug-msa-alphabelt",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "alphaBELT Pro / Basic – cintura di posizionamento e soccorso integrata all'autorespiratore",
+   "revisione": "10156928/04",
+   "modelli": [
+    {
+     "nome": "alphaBELT Pro"
+    },
+    {
+     "nome": "alphaBELT Basic"
+    },
+    {
+     "nome": "alphaBELT Lanyard"
+    }
+   ],
+   "norme": [
+    "EN 358:2018",
+    "EN 1498:2006",
+    "EN 137:2006",
+    "EN 362:2004"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "imbracature",
+    "autosoccorso"
+   ],
+   "produttore": {
+    "id": "msa",
+    "nome": "MSA Safety",
+    "sito": "https://www.msasafety.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-msa-alphabelt.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-msa-alphabelt.pdf&n=MSA%20Safety%20%E2%80%93%20alphaBELT%20Pro%20%2F%20Basic%20%E2%80%93%20cintura%20di%20posizionamento%20e%20soccorso%20integrata%20all%27autorespiratore",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-msa-alphabelt"
+  },
+  {
+   "id": "bug-petzl-absorbica",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Absorbica – cordino con assorbitore di energia",
+   "revisione": "L0026600B (19/09/2019)",
+   "norme": [
+    "EN 355",
+    "EN 354"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    8,
+    8
+   ],
+   "argomenti": [
+    "anticaduta",
+    "cordini-fettucce"
+   ],
+   "schede_collegate": [
+    "bas-att-19"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-absorbica.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-absorbica.pdf&n=Petzl%20%E2%80%93%20Absorbica%20%E2%80%93%20cordino%20con%20assorbitore%20di%20energia#page=8",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-absorbica"
+  },
+  {
+   "id": "bug-petzl-asap-lock-ce",
+   "tipo_documento": "nota-informativa",
+   "titolo": "ASAP Lock (CE) – anticaduta mobile su corda",
+   "revisione": "B0002200G (24/07/2020)",
+   "norme": [
+    "EN 353-2:2002",
+    "EN 12841:2006/A"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    8,
+    9
+   ],
+   "argomenti": [
+    "anticaduta"
+   ],
+   "schede_collegate": [
+    "bas-att-20"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-asap-lock-ce.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-asap-lock-ce.pdf&n=Petzl%20%E2%80%93%20ASAP%20Lock%20%28CE%29%20%E2%80%93%20anticaduta%20mobile%20su%20corda#page=8",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-asap-lock-ce"
+  },
+  {
+   "id": "bug-petzl-asap-lock-ansi",
+   "tipo_documento": "nota-informativa",
+   "titolo": "ASAP Lock (versione ANSI) – anticaduta mobile su corda",
+   "revisione": "B0002300G (24/07/2020)",
+   "lingue": "multilingua",
+   "pagine_it": [
+    6,
+    7
+   ],
+   "argomenti": [
+    "anticaduta"
+   ],
+   "schede_collegate": [
+    "bas-att-20"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-asap-lock-ansi.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-asap-lock-ansi.pdf&n=Petzl%20%E2%80%93%20ASAP%20Lock%20%28versione%20ANSI%29%20%E2%80%93%20anticaduta%20mobile%20su%20corda#page=6",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-asap-lock-ansi"
+  },
+  {
+   "id": "bug-petzl-id-s",
+   "tipo_documento": "nota-informativa",
+   "titolo": "I'D S – discensore autofrenante antipanico",
+   "revisione": "D0019600D (04/12/2019)",
+   "norme": [
+    "EN 12841:2006/C",
+    "EN 341:2011/2A",
+    "EN 15151-1:2012"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    12,
+    14
+   ],
+   "argomenti": [
+    "discensori"
+   ],
+   "schede_collegate": [
+    "bas-att-28",
+    "bas-att-30"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-id-s.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-id-s.pdf&n=Petzl%20%E2%80%93%20I%27D%20S%20%E2%80%93%20discensore%20autofrenante%20antipanico#page=12",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-id-s"
+  },
+  {
+   "id": "bug-petzl-jag-system",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Jag Traxion / Jag / Jag System – carrucole e paranco",
+   "revisione": "P0001400D (19/10/2020)",
+   "norme": [
+    "EN 12278",
+    "EN 567",
+    "EN 362:2004/B"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    11,
+    13
+   ],
+   "argomenti": [
+    "paranchi",
+    "carrucole",
+    "bloccanti"
+   ],
+   "schede_collegate": [
+    "bas-att-37",
+    "bas-att-34",
+    "bas-att-35"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-jag-system.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-jag-system.pdf&n=Petzl%20%E2%80%93%20Jag%20Traxion%20%2F%20Jag%20%2F%20Jag%20System%20%E2%80%93%20carrucole%20e%20paranco#page=11",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-jag-system"
+  },
+  {
+   "id": "bug-petzl-maestro",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Maestro – discensore con puleggia per soccorso",
+   "revisione": "D0003200G (01/12/2022)",
+   "norme": [
+    "EN 12841:2006/C",
+    "EN 341:2011/2A",
+    "EN 1496"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    10,
+    12
+   ],
+   "argomenti": [
+    "discensori",
+    "carrucole",
+    "paranchi"
+   ],
+   "schede_collegate": [
+    "ava-att-08"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-maestro.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-maestro.pdf&n=Petzl%20%E2%80%93%20Maestro%20%E2%80%93%20discensore%20con%20puleggia%20per%20soccorso#page=10",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-maestro"
+  },
+  {
+   "id": "bug-petzl-rescucender",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Rescucender – bloccante a camma",
+   "revisione": "B0004100C (17/08/2020)",
+   "norme": [
+    "EN 12841:2006/B",
+    "EN 567"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    4,
+    5
+   ],
+   "argomenti": [
+    "bloccanti",
+    "paranchi"
+   ],
+   "schede_collegate": [
+    "bas-att-36"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-rescucender.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-rescucender.pdf&n=Petzl%20%E2%80%93%20Rescucender%20%E2%80%93%20bloccante%20a%20camma#page=4",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-rescucender"
+  },
+  {
+   "id": "bug-petzl-rig",
+   "tipo_documento": "nota-informativa",
+   "titolo": "RIG – discensore autofrenante",
+   "revisione": "D0007600E (10/12/2019)",
+   "norme": [
+    "EN 12841:2006/C",
+    "EN 341:2011/2A",
+    "EN 15151-1:2012"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    11,
+    13
+   ],
+   "argomenti": [
+    "discensori"
+   ],
+   "schede_collegate": [
+    "bas-att-30"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-rig.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-rig.pdf&n=Petzl%20%E2%80%93%20RIG%20%E2%80%93%20discensore%20autofrenante#page=11",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-rig"
+  },
+  {
+   "id": "bug-petzl-ring-open",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Ring Open – anello di connessione apribile",
+   "revisione": "G0005700C (03/12/2019)",
+   "norme": [
+    "EN 362:2004"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    4,
+    4
+   ],
+   "argomenti": [
+    "connettori"
+   ],
+   "schede_collegate": [
+    "bas-att-15"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-ring-open.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-ring-open.pdf&n=Petzl%20%E2%80%93%20Ring%20Open%20%E2%80%93%20anello%20di%20connessione%20apribile#page=4",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-ring-open"
+  },
+  {
+   "id": "bug-petzl-stop",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Stop – discensore per corda singola",
+   "revisione": "D0021700B (25/02/2019)",
+   "norme": [
+    "EN 15151-1:2012"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    8,
+    9
+   ],
+   "argomenti": [
+    "discensori",
+    "grotta"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-stop.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-stop.pdf&n=Petzl%20%E2%80%93%20Stop%20%E2%80%93%20discensore%20per%20corda%20singola#page=8",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-stop"
+  },
+  {
+   "id": "bug-petzl-stop-old",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Stop – discensore (versione precedente, EN 341)",
+   "norme": [
+    "EN 341"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    8,
+    10
+   ],
+   "argomenti": [
+    "discensori",
+    "grotta"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-stop-old.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-stop-old.pdf&n=Petzl%20%E2%80%93%20Stop%20%E2%80%93%20discensore%20%28versione%20precedente%2C%20EN%20341%29#page=8",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-stop-old"
+  },
+  {
+   "id": "bug-spencer-shell",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Spencer Shell – barella basket",
+   "revisione": "Rev. 7",
+   "lingue": "italiano",
+   "pagine_it": [
+    1,
+    8
+   ],
+   "argomenti": [
+    "barelle"
+   ],
+   "schede_collegate": [
+    "bas-att-24",
+    "ava-att-10"
+   ],
+   "produttore": {
+    "id": "spencer",
+    "nome": "Spencer Italia",
+    "sito": "https://www.spencer.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-spencer-shell.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-spencer-shell.pdf&n=Spencer%20Italia%20%E2%80%93%20Spencer%20Shell%20%E2%80%93%20barella%20basket#page=1",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-spencer-shell"
+  },
+  {
+   "id": "bug-spencer-total-kon",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Total / Total Kon – barelle da recupero zainabili",
+   "lingue": "italiano",
+   "argomenti": [
+    "barelle"
+   ],
+   "schede_collegate": [
+    "ava-att-10"
+   ],
+   "produttore": {
+    "id": "spencer",
+    "nome": "Spencer Italia",
+    "sito": "https://www.spencer.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-spencer-total-kon.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-spencer-total-kon.pdf&n=Spencer%20Italia%20%E2%80%93%20Total%20%2F%20Total%20Kon%20%E2%80%93%20barelle%20da%20recupero%20zainabili",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-spencer-total-kon"
+  },
+  {
+   "id": "bug-camp-kit-ignifugo",
+   "tipo_documento": "scheda-tecnica",
+   "titolo": "Kit di sicurezza in altezza ignifugo – scheda tecnica del kit",
+   "norme": [
+    "EN 361:2002",
+    "EN 358:2018",
+    "EN 813:2008",
+    "EN 341:2011/2A",
+    "EN 12841/C",
+    "EN 353-2",
+    "EN 795/B",
+    "EN 354",
+    "EN 362"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "urbano-quota",
+    "imbracature",
+    "discensori"
+   ],
+   "schede_collegate": [
+    "bas-att-40",
+    "bas-att-41"
+   ],
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-kit-ignifugo.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-kit-ignifugo.pdf&n=C.A.M.P.%20%E2%80%93%20Kit%20di%20sicurezza%20in%20altezza%20ignifugo%20%E2%80%93%20scheda%20tecnica%20del%20kit",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-kit-ignifugo"
+  },
+  {
+   "id": "bug-camp-druid-pro-fire",
+   "tipo_documento": "scheda-tecnica",
+   "titolo": "Druid Pro Fire 20 m – kit di discesa ignifugo",
+   "modelli": [
+    {
+     "ref": "320201",
+     "nome": "con sacca di trasporto"
+    },
+    {
+     "ref": "320202",
+     "nome": "senza sacca"
+    }
+   ],
+   "norme": [
+    "EN 12841/A/B/C",
+    "EN 341/2A",
+    "EN 353-2",
+    "EN 358",
+    "EN 795/B"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "discensori",
+    "urbano-quota"
+   ],
+   "schede_collegate": [
+    "bas-att-41"
+   ],
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-druid-pro-fire.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-druid-pro-fire.pdf&n=C.A.M.P.%20%E2%80%93%20Druid%20Pro%20Fire%2020%20m%20%E2%80%93%20kit%20di%20discesa%20ignifugo",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-druid-pro-fire"
+  },
+  {
+   "id": "bug-camp-frx",
+   "tipo_documento": "scheda-tecnica",
+   "titolo": "FRX – imbracatura completa ignifuga (scheda tecnica)",
+   "modelli": [
+    {
+     "ref": "3200",
+     "nome": "FRX"
+    }
+   ],
+   "norme": [
+    "EN 361:2002",
+    "EN 358:2018",
+    "EN 813:2008"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "imbracature",
+    "urbano-quota"
+   ],
+   "schede_collegate": [
+    "bas-att-40"
+   ],
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-frx.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-frx.pdf&n=C.A.M.P.%20%E2%80%93%20FRX%20%E2%80%93%20imbracatura%20completa%20ignifuga%20%28scheda%20tecnica%29",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-frx"
+  },
+  {
+   "id": "bug-camp-frx-manuale",
+   "tipo_documento": "nota-informativa",
+   "titolo": "FRX – imbracatura completa ignifuga (nota informativa)",
+   "revisione": "r1",
+   "modelli": [
+    {
+     "ref": "3200",
+     "nome": "FRX"
+    }
+   ],
+   "norme": [
+    "EN 361:2002",
+    "EN 358:2018",
+    "EN 813:2008"
+   ],
+   "lingue": "multilingua (formato poster)",
+   "pagine_it": [
+    2,
+    2
+   ],
+   "argomenti": [
+    "imbracature",
+    "urbano-quota"
+   ],
+   "schede_collegate": [
+    "bas-att-40"
+   ],
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-frx-manuale.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-frx-manuale.pdf&n=C.A.M.P.%20%E2%80%93%20FRX%20%E2%80%93%20imbracatura%20completa%20ignifuga%20%28nota%20informativa%29#page=2",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-frx-manuale"
+  },
+  {
+   "id": "bug-camp-fireyard-longe",
+   "tipo_documento": "scheda-tecnica",
+   "titolo": "Fireyard Longe – longe doppia ignifuga",
+   "modelli": [
+    {
+     "ref": "320101",
+     "nome": "Fireyard Longe"
+    }
+   ],
+   "norme": [
+    "EN 354",
+    "EN 355"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "cordini-fettucce",
+    "urbano-quota"
+   ],
+   "schede_collegate": [
+    "bas-att-07"
+   ],
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-fireyard-longe.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-fireyard-longe.pdf&n=C.A.M.P.%20%E2%80%93%20Fireyard%20Longe%20%E2%80%93%20longe%20doppia%20ignifuga",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-fireyard-longe"
+  },
+  {
+   "id": "bug-camp-express-fire",
+   "tipo_documento": "scheda-tecnica",
+   "titolo": "Express Fire – anello in fettuccia ignifugo",
+   "modelli": [
+    {
+     "ref": "3199120",
+     "nome": "Express Fire"
+    }
+   ],
+   "norme": [
+    "EN 795/B",
+    "CEN/TS 16415",
+    "EN 354"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "cordini-fettucce",
+    "ancoraggi-naturali",
+    "urbano-quota"
+   ],
+   "schede_collegate": [
+    "bas-att-17"
+   ],
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-express-fire.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-express-fire.pdf&n=C.A.M.P.%20%E2%80%93%20Express%20Fire%20%E2%80%93%20anello%20in%20fettuccia%20ignifugo",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-express-fire"
+  },
+  {
+   "id": "bug-camp-druid-pro-fire-bag",
+   "tipo_documento": "scheda-tecnica",
+   "titolo": "Druid Pro Fire Spare Bag – sacca di trasporto",
+   "modelli": [
+    {
+     "ref": "3269",
+     "nome": "Spare Bag"
+    }
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "urbano-quota"
+   ],
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-druid-pro-fire-bag.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-druid-pro-fire-bag.pdf&n=C.A.M.P.%20%E2%80%93%20Druid%20Pro%20Fire%20Spare%20Bag%20%E2%80%93%20sacca%20di%20trasporto",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-druid-pro-fire-bag"
+  },
+  {
+   "id": "bug-skylotec-conrest",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Conrest – barella per evacuazione da spazi confinati",
+   "revisione": "MAT-BA-0190 del 15/05/2018",
+   "norme": [
+    "EN 1497:2007"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    15,
+    19
+   ],
+   "argomenti": [
+    "barelle",
+    "spazi-confinati"
+   ],
+   "schede_collegate": [
+    "bas-att-24",
+    "ava-att-10"
+   ],
+   "produttore": {
+    "id": "skylotec",
+    "nome": "SKYLOTEC",
+    "sito": "https://www.skylotec.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-skylotec-conrest.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-skylotec-conrest.pdf&n=SKYLOTEC%20%E2%80%93%20Conrest%20%E2%80%93%20barella%20per%20evacuazione%20da%20spazi%20confinati#page=15",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-skylotec-conrest"
+  },
+  {
+   "id": "bug-kong-hive",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "911 Hive – barella smontabile da recupero e trasporto",
+   "revisione": "Y5760000YBK – ed. 09/07/2024",
+   "modelli": [
+    {
+     "ref": "880.06",
+     "nome": "911 Hive"
+    }
+   ],
+   "norme": [
+    "EN 1865-1:2010+A1:2015"
+   ],
+   "lingue": "italiano e inglese",
+   "pagine_it": [
+    25,
+    47
+   ],
+   "argomenti": [
+    "barelle",
+    "sanitario"
+   ],
+   "schede_collegate": [
+    "ava-att-09",
+    "ava-att-10",
+    "bas-att-24"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-hive.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-hive.pdf&n=Kong%20%E2%80%93%20911%20Hive%20%E2%80%93%20barella%20smontabile%20da%20recupero%20e%20trasporto#page=25",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-hive"
+  },
+  {
+   "id": "bug-alpdesign-speleo",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Barella Speleo – barella da soccorso speleologico",
+   "lingue": "multilingua",
+   "pagine_it": [
+    2,
+    7
+   ],
+   "argomenti": [
+    "barelle",
+    "barella-accompagnamento"
+   ],
+   "schede_collegate": [
+    "ava-att-10",
+    "bas-att-24"
+   ],
+   "produttore": {
+    "id": "alpdesign",
+    "nome": "Alp Design"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-alpdesign-speleo.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-alpdesign-speleo.pdf&n=Alp%20Design%20%E2%80%93%20Barella%20Speleo%20%E2%80%93%20barella%20da%20soccorso%20speleologico#page=2",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-alpdesign-speleo"
+  },
+  {
+   "id": "bug-northwall-next",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "NEXT (N-E-XT) – tavola spinale per evacuazione da spazi confinati",
+   "revisione": "Rev. 6 – aprile 2023",
+   "lingue": "italiano",
+   "pagine_it": [
+    1,
+    28
+   ],
+   "argomenti": [
+    "sanitario",
+    "spazi-confinati",
+    "barelle"
+   ],
+   "produttore": {
+    "id": "northwall",
+    "nome": "Northwall"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-northwall-next.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-northwall-next.pdf&n=Northwall%20%E2%80%93%20NEXT%20%28N-E-XT%29%20%E2%80%93%20tavola%20spinale%20per%20evacuazione%20da%20spazi%20confinati#page=1",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-northwall-next"
+  },
+  {
+   "id": "bug-kong-totem",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Totem – discensore a frizione per carichi elevati (100–200 kg)",
+   "revisione": "ZZV05678 rev.0",
+   "modelli": [
+    {
+     "ref": "884.000",
+     "nome": "Totem"
+    }
+   ],
+   "lingue": "italiano e inglese (formato poster)",
+   "pagine_it": [
+    1,
+    2
+   ],
+   "argomenti": [
+    "discensori",
+    "calata"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-totem.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-totem.pdf&n=Kong%20%E2%80%93%20Totem%20%E2%80%93%20discensore%20a%20frizione%20per%20carichi%20elevati%20%28100%E2%80%93200%20kg%29#page=1",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-totem"
+  },
+  {
+   "id": "bug-kong-grizzly",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Grizzly – bipode per calate e recuperi",
+   "revisione": "ZZV05605",
+   "modelli": [
+    {
+     "ref": "817.400",
+     "nome": "Grizzly"
+    }
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    21,
+    40
+   ],
+   "argomenti": [
+    "sollevamento",
+    "calata"
+   ],
+   "schede_collegate": [
+    "ava-att-13",
+    "ava-man-40"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-grizzly.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-grizzly.pdf&n=Kong%20%E2%80%93%20Grizzly%20%E2%80%93%20bipode%20per%20calate%20e%20recuperi#page=21",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-grizzly"
+  },
+  {
+   "id": "bug-kong-cevedale",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Cevedale – tripode con argani per ancoraggio e sollevamento",
+   "revisione": "Y5484000YBK – ed. 12/02/2024",
+   "modelli": [
+    {
+     "ref": "842.000",
+     "nome": "Cevedale"
+    }
+   ],
+   "lingue": "italiano, inglese e tedesco",
+   "pagine_it": [
+    1,
+    23
+   ],
+   "argomenti": [
+    "sollevamento",
+    "calata"
+   ],
+   "schede_collegate": [
+    "ava-att-15",
+    "ava-man-41",
+    "ava-att-11"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-cevedale.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-cevedale.pdf&n=Kong%20%E2%80%93%20Cevedale%20%E2%80%93%20tripode%20con%20argani%20per%20ancoraggio%20e%20sollevamento#page=1",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-cevedale"
+  },
+  {
+   "id": "bug-camp-oltre-100kg",
+   "tipo_documento": "dichiarazione",
+   "titolo": "Utilizzatori oltre 100 kg – indicazioni per tutti i prodotti CAMP (fino a 150 kg)",
+   "revisione": "r7 – Premana, febbraio 2022",
+   "lingue": "italiano",
+   "argomenti": [
+    "normativa-dpi",
+    "imbracature",
+    "anticaduta",
+    "controllo-dpi"
+   ],
+   "generale": true,
+   "produttore": {
+    "id": "camp",
+    "nome": "C.A.M.P.",
+    "sito": "https://www.camp.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-camp-oltre-100kg.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-camp-oltre-100kg.pdf&n=C.A.M.P.%20%E2%80%93%20Utilizzatori%20oltre%20100%20kg%20%E2%80%93%20indicazioni%20per%20tutti%20i%20prodotti%20CAMP%20%28fino%20a%20150%20kg%29",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-camp-oltre-100kg"
+  },
+  {
+   "id": "bug-kong-thorig",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Thorig – piastra multiattacco per sistemi anticaduta e gancio verricello",
+   "revisione": "Y6020000BEK",
+   "modelli": [
+    {
+     "ref": "918.000",
+     "nome": "Thorig"
+    }
+   ],
+   "norme": [
+    "EN 17961:2025",
+    "EN 354:2010",
+    "EN 365:2004",
+    "EN 795:2012"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    2,
+    2
+   ],
+   "argomenti": [
+    "ripartitori",
+    "eli-verricello",
+    "eli-vincolo"
+   ],
+   "schede_collegate": [
+    "el-ab-6-3",
+    "el-aw-6-3",
+    "el-ab-6-2",
+    "el-aw-6-2"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-thorig.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-thorig.pdf&n=Kong%20%E2%80%93%20Thorig%20%E2%80%93%20piastra%20multiattacco%20per%20sistemi%20anticaduta%20e%20gancio%20verricello#page=2",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-thorig"
+  },
+  {
+   "id": "bug-skylotec-acx",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "ACX – risalitore/verricello a batteria per corda",
+   "revisione": "Rev. 12-2026 (traduzione italiana)",
+   "norme": [
+    "EN 1891"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "sollevamento",
+    "eli-dotazioni",
+    "paranchi"
+   ],
+   "schede_collegate": [
+    "ela-24"
+   ],
+   "produttore": {
+    "id": "skylotec",
+    "nome": "SKYLOTEC",
+    "sito": "https://www.skylotec.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-skylotec-acx.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-skylotec-acx.pdf&n=SKYLOTEC%20%E2%80%93%20ACX%20%E2%80%93%20risalitore%2Fverricello%20a%20batteria%20per%20corda",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-skylotec-acx"
+  },
+  {
+   "id": "bug-petzl-eashook-open",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Eashook Open – connettore automatico a grande apertura",
+   "revisione": "M0011000G (23/06/2025)",
+   "norme": [
+    "EN 362:2004/A/T",
+    "EN 12275 T/K"
+   ],
+   "lingue": "multilingua (senza italiano)",
+   "pagine_en": [
+    3,
+    3
+   ],
+   "argomenti": [
+    "connettori",
+    "anticaduta"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-eashook-open.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-eashook-open.pdf&n=Petzl%20%E2%80%93%20Eashook%20Open%20%E2%80%93%20connettore%20automatico%20a%20grande%20apertura#page=3",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-eashook-open"
+  },
+  {
+   "id": "bug-petzl-lezard",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Lezard – cordino per evacuazione in elicottero da una sosta",
+   "revisione": "L0019700E (10/10/2024)",
+   "lingue": "multilingua",
+   "pagine_it": [
+    8,
+    8
+   ],
+   "argomenti": [
+    "eli-vincolo",
+    "eli-verricello"
+   ],
+   "schede_collegate": [
+    "el-ab-5-1",
+    "el-aw-5-1",
+    "el-ab-6-1",
+    "el-aw-6-1"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-lezard.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-lezard.pdf&n=Petzl%20%E2%80%93%20Lezard%20%E2%80%93%20cordino%20per%20evacuazione%20in%20elicottero%20da%20una%20sosta#page=8",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-lezard"
+  },
+  {
+   "id": "bug-petzl-lezard-verifica",
+   "tipo_documento": "procedura-ispezione",
+   "titolo": "Lezard / Iguane – procedura d'ispezione DPI",
+   "revisione": "240315 (15/03/2024)",
+   "lingue": "italiano",
+   "argomenti": [
+    "controllo-dpi",
+    "eli-vincolo"
+   ],
+   "schede_collegate": [
+    "el-ab-5-1",
+    "el-aw-5-1",
+    "el-ab-6-1",
+    "el-aw-6-1"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-lezard-verifica.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-lezard-verifica.pdf&n=Petzl%20%E2%80%93%20Lezard%20%2F%20Iguane%20%E2%80%93%20procedura%20d%27ispezione%20DPI",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-lezard-verifica"
+  },
+  {
+   "id": "bug-petzl-progress-adjust-y",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Progress Adjust Y – cordino di posizionamento regolabile a Y",
+   "revisione": "L0023300F (22/10/2024)",
+   "norme": [
+    "EN 354:2010"
+   ],
+   "lingue": "multilingua (senza italiano)",
+   "pagine_en": [
+    5,
+    5
+   ],
+   "argomenti": [
+    "cordini-fettucce",
+    "anticaduta"
+   ],
+   "schede_collegate": [
+    "bas-att-07",
+    "ava-att-02"
+   ],
+   "produttore": {
+    "id": "petzl",
+    "nome": "Petzl",
+    "sito": "https://www.petzl.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-petzl-progress-adjust-y.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-petzl-progress-adjust-y.pdf&n=Petzl%20%E2%80%93%20Progress%20Adjust%20Y%20%E2%80%93%20cordino%20di%20posizionamento%20regolabile%20a%20Y#page=5",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-petzl-progress-adjust-y"
+  },
+  {
+   "id": "bug-kong-4d-pole",
+   "tipo_documento": "nota-informativa",
+   "titolo": "4D Pole – monopiede/bipiede per ancoraggio sopraelevato",
+   "revisione": "ZZV05439 rev.0 (versione originale del 09/01/2019)",
+   "modelli": [
+    {
+     "ref": "817.500",
+     "nome": "4D Pole"
+    },
+    {
+     "ref": "864.018",
+     "nome": "Discorig (piastra di testa)"
+    }
+   ],
+   "lingue": "italiano e inglese",
+   "pagine_it": [
+    1,
+    24
+   ],
+   "argomenti": [
+    "ancoraggi-fissi",
+    "frazionamenti-deviatori",
+    "spazi-confinati"
+   ],
+   "schede_collegate": [
+    "bas-att-38",
+    "bas-att-39"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-4d-pole.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-4d-pole.pdf&n=Kong%20%E2%80%93%204D%20Pole%20%E2%80%93%20monopiede%2Fbipiede%20per%20ancoraggio%20sopraelevato#page=1",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-4d-pole"
+  },
+  {
+   "id": "bug-kohlbrat-bunz-rollup",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "RollUP – barella avvolgibile di salvataggio",
+   "revisione": "2016 V02 (04/11/2017)",
+   "modelli": [
+    {
+     "ref": "RL2000 / RL3000 / RL4000",
+     "nome": "RollUP (versioni RP, RS, RX)"
+    }
+   ],
+   "norme": [
+    "EN 1497:2007",
+    "EN 12277:2007"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "barelle",
+    "interfaccia-elicottero",
+    "eli-verricello"
+   ],
+   "schede_collegate": [
+    "ava-att-10",
+    "ela-09"
+   ],
+   "produttore": {
+    "id": "kohlbrat-bunz",
+    "nome": "Kohlbrat & Bunz",
+    "sito": "https://www.kohlbrat-bunz.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kohlbrat-bunz-rollup.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kohlbrat-bunz-rollup.pdf&n=Kohlbrat%20%26%20Bunz%20%E2%80%93%20RollUP%20%E2%80%93%20barella%20avvolgibile%20di%20salvataggio",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kohlbrat-bunz-rollup"
+  },
+  {
+   "id": "bug-traverse-titan",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Barella basket serie Titan",
+   "revisione": "Manuale d'uso in italiano",
+   "modelli": [
+    {
+     "ref": "11-0100A",
+     "nome": "Titan Tapered SS"
+    },
+    {
+     "ref": "11-0101A",
+     "nome": "Titan Regular SS"
+    },
+    {
+     "ref": "11-0102",
+     "nome": "Titan 32 SS"
+    },
+    {
+     "ref": "11-0104A",
+     "nome": "Titan SS Tapered Split"
+    }
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "barelle",
+    "eli-verricello"
+   ],
+   "schede_collegate": [
+    "ava-att-10",
+    "ela-09"
+   ],
+   "produttore": {
+    "id": "traverse",
+    "nome": "Traverse Rescue, LLC",
+    "sito": "https://www.traverserescue.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-traverse-titan.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-traverse-titan.pdf&n=Traverse%20Rescue%2C%20LLC%20%E2%80%93%20Barella%20basket%20serie%20Titan",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-traverse-titan"
+  },
+  {
+   "id": "bug-northwall-tyrah-ar",
+   "tipo_documento": "manuale-uso-manutenzione",
+   "titolo": "Tyrah AR – dispositivo per recupero con sollevamento",
+   "revisione": "10/2023",
+   "norme": [
+    "EN 1498:2007"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "imbracature",
+    "barelle",
+    "eli-verricello"
+   ],
+   "schede_collegate": [
+    "bas-att-23",
+    "bas-man-30",
+    "el-aw-2-3"
+   ],
+   "produttore": {
+    "id": "northwall",
+    "nome": "Northwall"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-northwall-tyrah-ar.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-northwall-tyrah-ar.pdf&n=Northwall%20%E2%80%93%20Tyrah%20AR%20%E2%80%93%20dispositivo%20per%20recupero%20con%20sollevamento",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-northwall-tyrah-ar"
+  },
+  {
+   "id": "bug-northwall-tyrah-ar2",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Tyrah AR2 – triangolo di evacuazione",
+   "revisione": "Traduzione delle istruzioni originali A&H / Tyromont",
+   "norme": [
+    "EN 1498:2007"
+   ],
+   "lingue": "italiano",
+   "argomenti": [
+    "imbracature",
+    "eli-verricello"
+   ],
+   "schede_collegate": [
+    "bas-att-23",
+    "bas-man-30",
+    "el-aw-2-3"
+   ],
+   "produttore": {
+    "id": "northwall",
+    "nome": "Northwall"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-northwall-tyrah-ar2.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-northwall-tyrah-ar2.pdf&n=Northwall%20%E2%80%93%20Tyrah%20AR2%20%E2%80%93%20triangolo%20di%20evacuazione",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-northwall-tyrah-ar2"
+  },
+  {
+   "id": "bug-ct-alpine-up",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Alpine Up – assicuratore/discensore",
+   "revisione": "Istruzioni specifiche (cod. D651C)",
+   "modelli": [
+    {
+     "ref": "2K651",
+     "nome": "Alpine Up Kit"
+    }
+   ],
+   "norme": [
+    "EN 15151-2:2012"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    12,
+    13
+   ],
+   "argomenti": [
+    "discensori",
+    "arrampicata-sicura",
+    "sicura-doppia-corda"
+   ],
+   "schede_collegate": [
+    "bas-att-25",
+    "bas-att-29"
+   ],
+   "produttore": {
+    "id": "climbing-technology",
+    "nome": "Climbing Technology",
+    "sito": "https://www.climbingtechnology.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-ct-alpine-up.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-ct-alpine-up.pdf&n=Climbing%20Technology%20%E2%80%93%20Alpine%20Up%20%E2%80%93%20assicuratore%2Fdiscensore#page=12",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-ct-alpine-up"
+  },
+  {
+   "id": "bug-ct-cric",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Cric – bloccante multifunzione con carrucola",
+   "revisione": "Istruzioni specifiche (cod. D674C)",
+   "modelli": [
+    {
+     "ref": "2D674",
+     "nome": "Cric"
+    },
+    {
+     "ref": "2D674KIT01",
+     "nome": "Cric Cord"
+    }
+   ],
+   "norme": [
+    "EN 12841:2006-B",
+    "EN 567:2013",
+    "EN 12278:2007"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    11,
+    12
+   ],
+   "argomenti": [
+    "bloccanti",
+    "carrucole",
+    "paranchi"
+   ],
+   "schede_collegate": [
+    "bas-att-35",
+    "bas-att-36",
+    "bas-att-37",
+    "bas-man-29"
+   ],
+   "produttore": {
+    "id": "climbing-technology",
+    "nome": "Climbing Technology",
+    "sito": "https://www.climbingtechnology.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-ct-cric.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-ct-cric.pdf&n=Climbing%20Technology%20%E2%80%93%20Cric%20%E2%80%93%20bloccante%20multifunzione%20con%20carrucola#page=11",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-ct-cric"
+  },
+  {
+   "id": "bug-kong-full",
+   "tipo_documento": "nota-informativa",
+   "titolo": "FULL – piastra da rigging e freno/discensore",
+   "revisione": "rev.1",
+   "modelli": [
+    {
+     "ref": "864.015",
+     "nome": "FULL"
+    }
+   ],
+   "lingue": "italiano e inglese",
+   "argomenti": [
+    "ripartitori",
+    "discensori",
+    "paranchi"
+   ],
+   "schede_collegate": [
+    "bas-att-25",
+    "el-ab-6-3",
+    "el-aw-6-3"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-full.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-full.pdf&n=Kong%20%E2%80%93%20FULL%20%E2%80%93%20piastra%20da%20rigging%20e%20freno%2Fdiscensore",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-full"
+  },
+  {
+   "id": "bug-ct-sparrow-200r",
+   "tipo_documento": "nota-informativa",
+   "titolo": "Sparrow 200R – discensore autofrenante",
+   "revisione": "rev.0 12-21",
+   "norme": [
+    "EN 12841:2006-C",
+    "EN 341:2011-2A"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    10,
+    11
+   ],
+   "argomenti": [
+    "discensori"
+   ],
+   "schede_collegate": [
+    "bas-att-30",
+    "bas-att-31",
+    "bas-man-27"
+   ],
+   "produttore": {
+    "id": "climbing-technology",
+    "nome": "Climbing Technology",
+    "sito": "https://www.climbingtechnology.com"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-ct-sparrow-200r.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-ct-sparrow-200r.pdf&n=Climbing%20Technology%20%E2%80%93%20Sparrow%20200R%20%E2%80%93%20discensore%20autofrenante#page=10",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-ct-sparrow-200r"
+  },
+  {
+   "id": "bug-kong-8-classic",
+   "tipo_documento": "nota-informativa",
+   "titolo": "8 Classic – discensore a otto",
+   "revisione": "Y5685000BEK",
+   "modelli": [
+    {
+     "ref": "805.030",
+     "nome": "8 Classic"
+    }
+   ],
+   "norme": [
+    "EN 15151-2:2012"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    2,
+    2
+   ],
+   "argomenti": [
+    "discensori"
+   ],
+   "schede_collegate": [
+    "bas-att-25"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-8-classic.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-8-classic.pdf&n=Kong%20%E2%80%93%208%20Classic%20%E2%80%93%20discensore%20a%20otto#page=2",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-8-classic"
+  },
+  {
+   "id": "bug-kong-oka",
+   "tipo_documento": "nota-informativa",
+   "titolo": "OKA – dispositivo di frenatura manuale",
+   "revisione": "2023",
+   "modelli": [
+    {
+     "ref": "805.080",
+     "nome": "OKA"
+    }
+   ],
+   "norme": [
+    "EN 15151-2:2012"
+   ],
+   "lingue": "multilingua",
+   "pagine_it": [
+    1,
+    1
+   ],
+   "argomenti": [
+    "discensori"
+   ],
+   "schede_collegate": [
+    "bas-att-25",
+    "bas-att-29"
+   ],
+   "produttore": {
+    "id": "kong",
+    "nome": "Kong",
+    "sito": "https://www.kong.it"
+   },
+   "pdf": "https://saf-vvf.github.io/saf-documenti/bug-kong-oka.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=bug-kong-oka.pdf&n=Kong%20%E2%80%93%20OKA%20%E2%80%93%20dispositivo%20di%20frenatura%20manuale#page=1",
+   "app": "https://saf-vvf.github.io/saf-documenti/#b-bug-kong-oka"
+  }
+ ]
+}

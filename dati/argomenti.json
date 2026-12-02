@@ -1,0 +1,966 @@
+{
+ "fonte": "SAFe – Supporto Operatore SAF (VVF)",
+ "sito": "https://saf-vvf.github.io/saf-documenti/",
+ "versione_app": "1.4",
+ "aggiornato": "01/12/2026",
+ "contenuto": "argomenti usati per classificare schede, circolari e bugiardini",
+ "nota": "Documenti VVF e note dei produttori: dati per consultazione e collegamento. I PDF restano dei rispettivi enti e produttori.",
+ "argomenti": [
+  {
+   "codice": "corde",
+   "area": "Materiali e DPI",
+   "nome": "Corde",
+   "sinonimi": [
+    "corda statica",
+    "semistatica",
+    "dinamica",
+    "kernmantle",
+    "EN 1891",
+    "sacca corda"
+   ]
+  },
+  {
+   "codice": "cordini-fettucce",
+   "area": "Materiali e DPI",
+   "nome": "Cordini e fettucce",
+   "sinonimi": [
+    "anelli di fettuccia",
+    "cordino",
+    "daisy chain",
+    "longe",
+    "kevlar",
+    "dyneema"
+   ]
+  },
+  {
+   "codice": "connettori",
+   "area": "Materiali e DPI",
+   "nome": "Connettori",
+   "sinonimi": [
+    "moschettone",
+    "maillon",
+    "ghiera",
+    "HMS",
+    "EN 362",
+    "EN 12275"
+   ]
+  },
+  {
+   "codice": "discensori",
+   "area": "Materiali e DPI",
+   "nome": "Discensori",
+   "sinonimi": [
+    "I'D",
+    "stop",
+    "discensore autobloccante",
+    "freno",
+    "rack",
+    "EN 12841 C"
+   ]
+  },
+  {
+   "codice": "bloccanti",
+   "area": "Materiali e DPI",
+   "nome": "Bloccanti",
+   "sinonimi": [
+    "croll",
+    "maniglia",
+    "jumar",
+    "basic",
+    "shunt",
+    "EN 12841 B",
+    "EN 567"
+   ]
+  },
+  {
+   "codice": "carrucole",
+   "area": "Materiali e DPI",
+   "nome": "Carrucole",
+   "sinonimi": [
+    "puleggia",
+    "carrucola bloccante",
+    "pro traxion",
+    "rinvio",
+    "EN 12278"
+   ]
+  },
+  {
+   "codice": "imbracature",
+   "area": "Materiali e DPI",
+   "nome": "Imbracature",
+   "sinonimi": [
+    "imbrago",
+    "harness",
+    "imbracatura completa",
+    "pettorale",
+    "EN 361",
+    "EN 813"
+   ]
+  },
+  {
+   "codice": "caschi",
+   "area": "Materiali e DPI",
+   "nome": "Caschi",
+   "sinonimi": [
+    "elmetto",
+    "casco alpinistico",
+    "EN 12492",
+    "EN 397"
+   ]
+  },
+  {
+   "codice": "barelle",
+   "area": "Materiali e DPI",
+   "nome": "Barelle e presidi",
+   "sinonimi": [
+    "barella toboga",
+    "barella speleo",
+    "Nest",
+    "spinale",
+    "kong",
+    "triangolo evacuazione",
+    "materasso a depressione"
+   ]
+  },
+  {
+   "codice": "ancoraggi-fissi",
+   "area": "Materiali e DPI",
+   "nome": "Ancoraggi fissi",
+   "sinonimi": [
+    "tasselli",
+    "fix",
+    "spit",
+    "chiodi",
+    "piastrine",
+    "resinati",
+    "EN 795",
+    "EN 959"
+   ]
+  },
+  {
+   "codice": "controllo-dpi",
+   "area": "Materiali e DPI",
+   "nome": "Controllo e manutenzione DPI",
+   "sinonimi": [
+    "verifica periodica",
+    "ispezione",
+    "registro DPI",
+    "scheda controllo",
+    "vita utile",
+    "dismissione",
+    "lavaggio"
+   ]
+  },
+  {
+   "codice": "anticaduta",
+   "area": "Materiali e DPI",
+   "nome": "Sistemi e dispositivi anticaduta",
+   "sinonimi": [
+    "anticaduta",
+    "cordino di progressione",
+    "dispositivo anticaduta",
+    "retrattile",
+    "assorbitore",
+    "EN 353",
+    "EN 355",
+    "EN 360"
+   ]
+  },
+  {
+   "codice": "protezioni-corda",
+   "area": "Materiali e DPI",
+   "nome": "Protezioni per corda",
+   "sinonimi": [
+    "paracorda",
+    "proteggicorda",
+    "rulliera",
+    "spigolo",
+    "sfregamento"
+   ]
+  },
+  {
+   "codice": "nodi-ancoraggio",
+   "area": "Nodi",
+   "nome": "Nodi di ancoraggio e asola",
+   "sinonimi": [
+    "otto",
+    "otto inseguito",
+    "nove",
+    "bulino",
+    "asola guida",
+    "coniglio",
+    "farfalla"
+   ]
+  },
+  {
+   "codice": "nodi-giunzione",
+   "area": "Nodi",
+   "nome": "Nodi di giunzione",
+   "sinonimi": [
+    "inglese doppio",
+    "galleggiante",
+    "fettuccia",
+    "otto inseguito di giunzione"
+   ]
+  },
+  {
+   "codice": "nodi-autobloccanti",
+   "area": "Nodi",
+   "nome": "Nodi autobloccanti",
+   "sinonimi": [
+    "prusik",
+    "machard",
+    "bachmann",
+    "marchand",
+    "valdotain",
+    "bellunese",
+    "treccia",
+    "taz",
+    "nodo vero",
+    "autobloccante"
+   ]
+  },
+  {
+   "codice": "nodi-sicura-blocco",
+   "area": "Nodi",
+   "nome": "Nodi di sicura e bloccaggio",
+   "sinonimi": [
+    "mezzo barcaiolo",
+    "barcaiolo",
+    "asola di bloccaggio",
+    "MMO",
+    "mulo",
+    "nodo di bloccaggio"
+   ]
+  },
+  {
+   "codice": "ancoraggi-naturali",
+   "area": "Ancoraggi e armi",
+   "nome": "Ancoraggi naturali",
+   "sinonimi": [
+    "albero",
+    "spuntone",
+    "clessidra",
+    "masso",
+    "ancoraggio su vegetazione"
+   ]
+  },
+  {
+   "codice": "ripartitori",
+   "area": "Ancoraggi e armi",
+   "nome": "Ancoraggi ripartiti e collegati",
+   "sinonimi": [
+    "triangolo",
+    "armo a Y",
+    "ripartitore",
+    "collegamento ancoraggi",
+    "punto di sosta",
+    "angolo"
+   ]
+  },
+  {
+   "codice": "frazionamenti-deviatori",
+   "area": "Ancoraggi e armi",
+   "nome": "Frazionamenti e deviatori",
+   "sinonimi": [
+    "frazionamento",
+    "deviatore",
+    "rinvio",
+    "ansa"
+   ]
+  },
+  {
+   "codice": "corrimano",
+   "area": "Ancoraggi e armi",
+   "nome": "Corrimano e linee di vita",
+   "sinonimi": [
+    "corrimano",
+    "linea di vita",
+    "traverso",
+    "linea di sicurezza"
+   ]
+  },
+  {
+   "codice": "vestizione",
+   "area": "Progressione",
+   "nome": "Vestizione tecnica",
+   "sinonimi": [
+    "vestizione standard",
+    "dotazione personale",
+    "kit individuale",
+    "imbrago completo"
+   ]
+  },
+  {
+   "codice": "progressione-corda",
+   "area": "Progressione",
+   "nome": "Progressione su corda",
+   "sinonimi": [
+    "risalita",
+    "discesa",
+    "tecnica su sola corda",
+    "TSC",
+    "doppia corda"
+   ]
+  },
+  {
+   "codice": "passaggi-tecnici",
+   "area": "Progressione",
+   "nome": "Passaggi tecnici",
+   "sinonimi": [
+    "cambio attrezzo",
+    "passaggio frazionamento",
+    "passaggio nodo",
+    "passaggio deviatore"
+   ]
+  },
+  {
+   "codice": "arrampicata-sicura",
+   "area": "Progressione",
+   "nome": "Arrampicata e sicura",
+   "sinonimi": [
+    "progressione in conserva",
+    "sicura dinamica",
+    "assicurazione",
+    "primo di cordata"
+   ]
+  },
+  {
+   "codice": "autosoccorso",
+   "area": "Progressione",
+   "nome": "Autosoccorso e recupero compagno",
+   "sinonimi": [
+    "sblocco infortunato",
+    "taglio corda",
+    "sgancio",
+    "recupero da corda",
+    "soccorso in parete"
+   ]
+  },
+  {
+   "codice": "paranchi",
+   "area": "Manovre di recupero",
+   "nome": "Paranchi e demoltiplica",
+   "sinonimi": [
+    "paranco",
+    "demoltiplica",
+    "mezzo paranco",
+    "3:1",
+    "5:1",
+    "recupero",
+    "tiro"
+   ]
+  },
+  {
+   "codice": "contrappeso",
+   "area": "Manovre di recupero",
+   "nome": "Contrappeso",
+   "sinonimi": [
+    "contrappeso",
+    "bilancino",
+    "contrappeso semplice",
+    "contrappeso assistito"
+   ]
+  },
+  {
+   "codice": "calata",
+   "area": "Manovre di recupero",
+   "nome": "Calata",
+   "sinonimi": [
+    "calata barella",
+    "calata con discensore",
+    "calata su mezzo barcaiolo",
+    "abbassamento"
+   ]
+  },
+  {
+   "codice": "barella-accompagnamento",
+   "area": "Manovre di recupero",
+   "nome": "Barella e accompagnamento",
+   "sinonimi": [
+    "accompagnatore",
+    "imbragatura barella",
+    "orizzontale",
+    "verticale",
+    "ragno"
+   ]
+  },
+  {
+   "codice": "teleferiche",
+   "area": "Manovre di recupero",
+   "nome": "Teleferiche e tirolesi",
+   "sinonimi": [
+    "teleferica",
+    "tirolese",
+    "linea tesa",
+    "teleferica guidata",
+    "tensionamento",
+    "freccia"
+   ]
+  },
+  {
+   "codice": "sicura-doppia-corda",
+   "area": "Manovre di recupero",
+   "nome": "Sistemi di sicura e doppia corda",
+   "sinonimi": [
+    "corda di sicura",
+    "backup",
+    "doppia corda",
+    "sistema ridondante",
+    "TTRS"
+   ]
+  },
+  {
+   "codice": "interfaccia-elicottero",
+   "area": "Manovre di recupero",
+   "nome": "Interfaccia con elicottero",
+   "sinonimi": [
+    "verricello",
+    "hovering",
+    "gancio baricentrico",
+    "elisoccorso",
+    "sbarco",
+    "imbarco",
+    "elisoccorritore",
+    "ELI"
+   ]
+  },
+  {
+   "codice": "animali",
+   "area": "Manovre di recupero",
+   "nome": "Recupero animali",
+   "sinonimi": [
+    "animali vivi",
+    "animali morti",
+    "imbraco per animali",
+    "bovino",
+    "cavallo",
+    "cane"
+   ]
+  },
+  {
+   "codice": "forra",
+   "area": "Ambienti",
+   "nome": "Forra / torrentismo",
+   "sinonimi": [
+    "canyon",
+    "torrentismo",
+    "cascata",
+    "calata in acqua"
+   ]
+  },
+  {
+   "codice": "fluviale",
+   "area": "Ambienti",
+   "nome": "Acqua viva / fluviale",
+   "sinonimi": [
+    "soccorso fluviale",
+    "acqua mossa",
+    "sacca da lancio",
+    "corda tesa in acqua",
+    "alluvione",
+    "guado"
+   ]
+  },
+  {
+   "codice": "grotta",
+   "area": "Ambienti",
+   "nome": "Grotta / speleo",
+   "sinonimi": [
+    "speleologia",
+    "pozzo",
+    "strettoia",
+    "meandro",
+    "cavità"
+   ]
+  },
+  {
+   "codice": "montagna",
+   "area": "Ambienti",
+   "nome": "Montagna e terreno impervio",
+   "sinonimi": [
+    "parete",
+    "ghiaione",
+    "neve",
+    "ghiaccio",
+    "scarpata",
+    "dirupo"
+   ]
+  },
+  {
+   "codice": "spazi-confinati",
+   "area": "Ambienti",
+   "nome": "Pozzi e spazi confinati",
+   "sinonimi": [
+    "pozzo",
+    "cisterna",
+    "silo",
+    "spazio confinato",
+    "tripode"
+   ]
+  },
+  {
+   "codice": "urbano-quota",
+   "area": "Ambienti",
+   "nome": "Soccorso in quota in ambito urbano",
+   "sinonimi": [
+    "edificio",
+    "traliccio",
+    "gru",
+    "ponteggio",
+    "tetto",
+    "ascensore"
+   ]
+  },
+  {
+   "codice": "autoscale-piattaforme",
+   "area": "Ambienti",
+   "nome": "Autoscale e piattaforme aeree",
+   "sinonimi": [
+    "autoscala",
+    "AS",
+    "piattaforma aerea",
+    "cestello",
+    "PLE",
+    "ancoraggio su mezzo"
+   ]
+  },
+  {
+   "codice": "valutazione-rischi",
+   "area": "Sicurezza e organizzazione",
+   "nome": "Valutazione rischi e piano di sicurezza",
+   "sinonimi": [
+    "analisi rischi",
+    "piano sicurezza",
+    "briefing",
+    "zona operativa"
+   ]
+  },
+  {
+   "codice": "comunicazioni",
+   "area": "Sicurezza e organizzazione",
+   "nome": "Comunicazioni e segnali",
+   "sinonimi": [
+    "segnali convenzionali",
+    "fischietto",
+    "radio",
+    "comandi vocali"
+   ]
+  },
+  {
+   "codice": "organizzazione-intervento",
+   "area": "Sicurezza e organizzazione",
+   "nome": "Organizzazione dell'intervento",
+   "sinonimi": [
+    "ruoli",
+    "capo squadra",
+    "responsabile manovra",
+    "ICS",
+    "catena di comando"
+   ]
+  },
+  {
+   "codice": "fisica-forze",
+   "area": "Sicurezza e organizzazione",
+   "nome": "Forze in gioco e fattore di caduta",
+   "sinonimi": [
+    "fattore di caduta",
+    "forza d'arresto",
+    "carichi",
+    "angolo",
+    "tirante d'aria",
+    "resistenza"
+   ]
+  },
+  {
+   "codice": "sanitario",
+   "area": "Sicurezza e organizzazione",
+   "nome": "Aspetti sanitari",
+   "sinonimi": [
+    "sospensione inerte",
+    "sindrome da imbracatura",
+    "ipotermia",
+    "trauma",
+    "immobilizzazione",
+    "congelamento"
+   ]
+  },
+  {
+   "codice": "formazione-livelli",
+   "area": "Normativa e formazione",
+   "nome": "Formazione e livelli SAF",
+   "sinonimi": [
+    "corso",
+    "mantenimento",
+    "abilitazione",
+    "retraining",
+    "istruttore"
+   ]
+  },
+  {
+   "codice": "normativa-dpi",
+   "area": "Normativa e formazione",
+   "nome": "Normativa DPI e materiali",
+   "sinonimi": [
+    "norme EN",
+    "marcatura CE",
+    "categoria III",
+    "certificazione"
+   ]
+  },
+  {
+   "codice": "dlgs-81",
+   "area": "Normativa e formazione",
+   "nome": "D.Lgs 81/2008 e lavori in quota",
+   "sinonimi": [
+    "testo unico sicurezza",
+    "lavori in quota",
+    "deroga",
+    "accesso e posizionamento con funi"
+   ]
+  },
+  {
+   "codice": "procedure-operative",
+   "area": "Normativa e formazione",
+   "nome": "Procedure operative",
+   "sinonimi": [
+    "POS",
+    "protocollo",
+    "linee guida",
+    "disposizioni"
+   ]
+  },
+  {
+   "codice": "sollevamento",
+   "area": "Manovre di recupero",
+   "nome": "Attrezzature di sollevamento",
+   "sinonimi": [
+    "palo pescante",
+    "monopede",
+    "bipode",
+    "tripode",
+    "palo ruota",
+    "BRS",
+    "verricello",
+    "winch",
+    "USAR"
+   ]
+  },
+  {
+   "codice": "accessori-dpi",
+   "area": "Materiali e DPI",
+   "nome": "Accessori e dotazioni personali",
+   "sinonimi": [
+    "occhiali",
+    "calzature",
+    "scarponi",
+    "lampada frontale",
+    "illuminazione",
+    "led"
+   ]
+  },
+  {
+   "codice": "psicologia",
+   "area": "Sicurezza e organizzazione",
+   "nome": "Psicologia del soccorritore e capacità operativa",
+   "sinonimi": [
+    "stress",
+    "gestione emotiva",
+    "fattore umano",
+    "capacità operativa",
+    "lavoro di squadra"
+   ]
+  },
+  {
+   "codice": "mantenimento",
+   "area": "Normativa e formazione",
+   "nome": "Mantenimento e reintegro abilitazioni",
+   "sinonimi": [
+    "mantenimenti",
+    "cicli di mantenimento",
+    "reintegro",
+    "sospensione abilitazione",
+    "libretto personale",
+    "ore annue"
+   ]
+  },
+  {
+   "codice": "formatori",
+   "area": "Normativa e formazione",
+   "nome": "Formatori SAF",
+   "sinonimi": [
+    "formatore SAF basico",
+    "formatore SAF avanzato",
+    "formatore esperto",
+    "albo formatori",
+    "ITS",
+    "istruttore"
+   ]
+  },
+  {
+   "codice": "nivologia",
+   "area": "Ambienti",
+   "nome": "Neve e manto nevoso",
+   "sinonimi": [
+    "nivologia",
+    "neve",
+    "manto nevoso",
+    "cristalli",
+    "metamorfismo",
+    "profilo stratigrafico",
+    "test della pala",
+    "ECT",
+    "blocco di slittamento"
+   ]
+  },
+  {
+   "codice": "valanghe",
+   "area": "Ambienti",
+   "nome": "Valanghe",
+   "sinonimi": [
+    "valanga",
+    "slavina",
+    "bollettino valanghe",
+    "pericolo valanghe",
+    "distacco",
+    "lastrone"
+   ]
+  },
+  {
+   "codice": "ricerca-valanga",
+   "area": "Manovre di recupero",
+   "nome": "Ricerca e soccorso in valanga",
+   "sinonimi": [
+    "ARTVA",
+    "sonda",
+    "pala",
+    "RECCO",
+    "travolto",
+    "sepolto",
+    "sondaggio",
+    "scavo",
+    "autosoccorso in valanga",
+    "ricerca multipla"
+   ]
+  },
+  {
+   "codice": "progressione-neve",
+   "area": "Progressione",
+   "nome": "Progressione su neve e ghiaccio",
+   "sinonimi": [
+    "ramponi",
+    "piccozza",
+    "autoarresto",
+    "sci",
+    "scialpinismo",
+    "racchette",
+    "cordata",
+    "ghiacciaio",
+    "crepaccio",
+    "passo misto",
+    "punte avanti"
+   ]
+  },
+  {
+   "codice": "ancoraggi-neve",
+   "area": "Ancoraggi e armi",
+   "nome": "Ancoraggi su neve e ghiaccio",
+   "sinonimi": [
+    "corpo morto",
+    "fittone",
+    "vite da ghiaccio",
+    "fungo di neve",
+    "ancoraggio su piccozza",
+    "ancoraggio su sci"
+   ]
+  },
+  {
+   "codice": "neve-tetti",
+   "area": "Ambienti",
+   "nome": "Neve e ghiaccio su tetti e strade",
+   "sinonimi": [
+    "neve sul tetto",
+    "vetrato",
+    "cornici di neve",
+    "ghiaccio pericolante",
+    "rimozione neve"
+   ]
+  },
+  {
+   "codice": "impianti-fune",
+   "area": "Ambienti",
+   "nome": "Impianti a fune",
+   "sinonimi": [
+    "seggiovia",
+    "funivia",
+    "cabinovia",
+    "scarico impianti",
+    "evacuazione impianto"
+   ]
+  },
+  {
+   "codice": "bivacco",
+   "area": "Sicurezza e organizzazione",
+   "nome": "Bivacchi di emergenza",
+   "sinonimi": [
+    "bivacco",
+    "truna",
+    "igloo",
+    "riparo"
+   ]
+  },
+  {
+   "codice": "eli-hovering",
+   "area": "Elisoccorso",
+   "nome": "Sbarco e imbarco in hovering",
+   "sinonimi": [
+    "hovering",
+    "sbarco",
+    "imbarco",
+    "pattino",
+    "stazionario"
+   ]
+  },
+  {
+   "codice": "eli-verricello",
+   "area": "Elisoccorso",
+   "nome": "Operazioni con verricello",
+   "sinonimi": [
+    "verricello",
+    "hoist",
+    "HHO",
+    "SVEV",
+    "gancio del verricello",
+    "calata dall'elicottero",
+    "recupero con verricello"
+   ]
+  },
+  {
+   "codice": "eli-gancio",
+   "area": "Elisoccorso",
+   "nome": "Gancio baricentrico e carichi esterni",
+   "sinonimi": [
+    "gancio baricentrico",
+    "baricentrico",
+    "carico esterno",
+    "benna",
+    "anello apex",
+    "human cargo",
+    "HEC",
+    "long line",
+    "braca",
+    "funi di sollevamento"
+   ]
+  },
+  {
+   "codice": "eli-vincolo",
+   "area": "Elisoccorso",
+   "nome": "Vincolo e svincolo da punto di sosta",
+   "sinonimi": [
+    "vincolo",
+    "svincolo",
+    "punto di sosta",
+    "Lezard",
+    "piastrina autobloccante"
+   ]
+  },
+  {
+   "codice": "eli-acqua",
+   "area": "Elisoccorso",
+   "nome": "Elisoccorso in acqua",
+   "sinonimi": [
+    "naufrago",
+    "tuffo",
+    "ammaraggio",
+    "braca anulare",
+    "rescue strop",
+    "imbarcazione",
+    "battellino",
+    "muta",
+    "idrocostume"
+   ]
+  },
+  {
+   "codice": "eli-neve",
+   "area": "Elisoccorso",
+   "nome": "Elisoccorso su neve e ghiaccio",
+   "sinonimi": [
+    "ramponi",
+    "piccozza",
+    "sci",
+    "pendio innevato",
+    "ghiaccio"
+   ]
+  },
+  {
+   "codice": "eli-elicotteri",
+   "area": "Elisoccorso",
+   "nome": "Elicotteri e allestimenti",
+   "sinonimi": [
+    "AB 412",
+    "AW 139",
+    "S-64",
+    "Erickson",
+    "cabina",
+    "pianale",
+    "interfonico",
+    "AFM",
+    "carburante",
+    "life line"
+   ]
+  },
+  {
+   "codice": "eli-emergenze",
+   "area": "Elisoccorso",
+   "nome": "Emergenze in volo",
+   "sinonimi": [
+    "emergenza",
+    "ammaraggio forzato",
+    "trancia cavi",
+    "spegnimento incendio motore",
+    "discesa in emergenza"
+   ]
+  },
+  {
+   "codice": "eli-area",
+   "area": "Elisoccorso",
+   "nome": "Area di atterraggio e operazioni",
+   "sinonimi": [
+    "area di atterraggio",
+    "piazzola",
+    "circuito di avvicinamento",
+    "area d'operazioni",
+    "sicurezza area"
+   ]
+  },
+  {
+   "codice": "meteo-aero",
+   "area": "Elisoccorso",
+   "nome": "Meteo aeronautico",
+   "sinonimi": [
+    "meteo",
+    "METAR",
+    "TAF",
+    "visibilità",
+    "bollettino",
+    "atmosfera",
+    "carta del tempo significativo"
+   ]
+  },
+  {
+   "codice": "eli-dotazioni",
+   "area": "Elisoccorso",
+   "nome": "Dotazioni di squadra elisoccorso",
+   "sinonimi": [
+    "kit",
+    "termocamera",
+    "binocolo",
+    "fari",
+    "cesoia",
+    "divaricatore",
+    "cuscini di sollevamento",
+    "motosega"
+   ]
+  }
+ ]
+}

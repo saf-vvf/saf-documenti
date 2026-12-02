@@ -1,0 +1,519 @@
+{
+ "fonte": "SAFe – Supporto Operatore SAF (VVF)",
+ "sito": "https://saf-vvf.github.io/saf-documenti/",
+ "versione_app": "1.4",
+ "aggiornato": "01/12/2026",
+ "contenuto": "circolari di settore",
+ "nota": "Documenti VVF e note dei produttori: dati per consultazione e collegamento. I PDF restano dei rispettivi enti e produttori.",
+ "sezioni": [
+  {
+   "id": "saf",
+   "nome": "Circolari di riferimento SAF"
+  },
+  {
+   "id": "sicurezza",
+   "nome": "Sicurezza nelle operazioni SAF"
+  },
+  {
+   "id": "utili",
+   "nome": "Altre circolari utili nelle operazioni SAF"
+  },
+  {
+   "id": "cra",
+   "nome": "Circolari di riferimento Contrasto Rischio Acquatico"
+  },
+  {
+   "id": "cm",
+   "nome": "Circolari di riferimento Colonne Mobili"
+  }
+ ],
+ "circolari": [
+  {
+   "id": "circ-dcf-2020-01",
+   "tipo": "circolare",
+   "numero": "DCF-01/2020",
+   "titolo": "Sistema di formazione del personale del Corpo Nazionale dei Vigili del Fuoco nel settore SAF",
+   "ente": "DipVVF – DCFORM (Direzione Centrale per la Formazione)",
+   "data": "2020-09-17",
+   "protocollo": "DCFORM.REGISTRO UFFICIALE.0022489.U.17-09-2020",
+   "stato": "vigente",
+   "sezione": "saf",
+   "livelli": [
+    "basico"
+   ],
+   "argomenti": [
+    "formazione-livelli",
+    "mantenimento",
+    "formatori"
+   ],
+   "integrata_da": [
+    "circ-dcf-2025-01"
+   ],
+   "riferimenti": [
+    "Circolare EM 10/2015",
+    "Lettera Circ. n. 830 del 05.02.2005",
+    "Circolare DCFORM n. 37654 del 04.11.2015"
+   ],
+   "descrizione": "CIRCOLARE SAF BASICO",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2020-01.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2020-01.pdf&n=Circolare%20DCF-01%2F2020%20%E2%80%93%20Sistema%20di%20formazione%20del%20personale%20del%20Corpo%20Nazionale%20dei%20Vigili%20del%20Fuoco%20nel%20settore%20SAF",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-dcf-2020-01",
+   "allegati": [
+    {
+     "n": "I",
+     "titolo": "Programma didattico SAF Basico",
+     "pagine": [
+      8,
+      25
+     ],
+     "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2020-01.pdf",
+     "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2020-01.pdf&n=Circolare%20DCF-01%2F2020%20%E2%80%93%20Sistema%20di%20formazione%20del%20personale%20del%20Corpo%20Nazionale%20dei%20Vigili%20del%20Fuoco%20nel%20settore%20SAF%20%E2%80%93%20Allegato%20I#page=8"
+    },
+    {
+     "n": "IIa",
+     "titolo": "Programma didattico SAF Basico per personale con abilitazioni secondo precedenti livelli SAF (1A e 1B)",
+     "pagine": [
+      26,
+      39
+     ],
+     "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2020-01.pdf",
+     "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2020-01.pdf&n=Circolare%20DCF-01%2F2020%20%E2%80%93%20Sistema%20di%20formazione%20del%20personale%20del%20Corpo%20Nazionale%20dei%20Vigili%20del%20Fuoco%20nel%20settore%20SAF%20%E2%80%93%20Allegato%20IIa#page=26"
+    },
+    {
+     "n": "IIb",
+     "titolo": "Programma sessione di aggiornamento SAF Basico per personale con abilitazioni secondo precedenti livelli SAF",
+     "pagine": [
+      40,
+      42
+     ],
+     "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2020-01.pdf",
+     "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2020-01.pdf&n=Circolare%20DCF-01%2F2020%20%E2%80%93%20Sistema%20di%20formazione%20del%20personale%20del%20Corpo%20Nazionale%20dei%20Vigili%20del%20Fuoco%20nel%20settore%20SAF%20%E2%80%93%20Allegato%20IIb#page=40"
+    },
+    {
+     "n": "III",
+     "titolo": "Programma didattico Formatore SAF Basico",
+     "pagine": [
+      43,
+      46
+     ],
+     "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2020-01.pdf",
+     "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2020-01.pdf&n=Circolare%20DCF-01%2F2020%20%E2%80%93%20Sistema%20di%20formazione%20del%20personale%20del%20Corpo%20Nazionale%20dei%20Vigili%20del%20Fuoco%20nel%20settore%20SAF%20%E2%80%93%20Allegato%20III#page=43"
+    },
+    {
+     "n": "IV",
+     "titolo": "Mantenimenti settore SAF",
+     "pagine": [
+      47,
+      48
+     ],
+     "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2020-01.pdf",
+     "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2020-01.pdf&n=Circolare%20DCF-01%2F2020%20%E2%80%93%20Sistema%20di%20formazione%20del%20personale%20del%20Corpo%20Nazionale%20dei%20Vigili%20del%20Fuoco%20nel%20settore%20SAF%20%E2%80%93%20Allegato%20IV#page=47"
+    }
+   ]
+  },
+  {
+   "id": "circ-dcf-2025-01",
+   "tipo": "circolare",
+   "numero": "DCF-01/2025",
+   "titolo": "Sistema di formazione del personale del Corpo Nazionale dei Vigili del Fuoco nel settore SAF — Livello SAF Avanzato",
+   "ente": "DipVVF – DCFORM (Direzione Centrale per la Formazione)",
+   "data": "2025-04-29",
+   "protocollo": "DCFORM.REGISTRO UFFICIALE.0016940.U.29-04-2025",
+   "stato": "vigente",
+   "sezione": "saf",
+   "livelli": [
+    "avanzato"
+   ],
+   "argomenti": [
+    "formazione-livelli",
+    "mantenimento",
+    "formatori"
+   ],
+   "riferimenti": [
+    "Circolare EM 10/2015",
+    "Circolare DCF-01/2020",
+    "Lettera Circ. n. 830 del 05.02.2005"
+   ],
+   "descrizione": "CIRCOLARE SAF AVANZATO",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2025-01.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2025-01.pdf&n=Circolare%20DCF-01%2F2025%20%E2%80%93%20Sistema%20di%20formazione%20del%20personale%20del%20Corpo%20Nazionale%20dei%20Vigili%20del%20Fuoco%20nel%20settore%20SAF%20%E2%80%94%20Livello%20SAF%20Avanzato",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-dcf-2025-01",
+   "allegati": [
+    {
+     "n": "All. 1",
+     "titolo": "Programma didattico SAF AVANZATO",
+     "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2025-01_all-I.pdf",
+     "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2025-01_all-I.pdf&n=Circolare%20DCF-01%2F2025%20%E2%80%93%20Sistema%20di%20formazione%20del%20personale%20del%20Corpo%20Nazionale%20dei%20Vigili%20del%20Fuoco%20nel%20settore%20SAF%20%E2%80%94%20Livello%20SAF%20Avanzato%20%E2%80%93%20Allegato%20All.%201"
+    },
+    {
+     "n": "All. 2",
+     "titolo": "Programma sessione di aggiornamento SAF AVANZATO",
+     "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2025-01_all-II.pdf",
+     "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2025-01_all-II.pdf&n=Circolare%20DCF-01%2F2025%20%E2%80%93%20Sistema%20di%20formazione%20del%20personale%20del%20Corpo%20Nazionale%20dei%20Vigili%20del%20Fuoco%20nel%20settore%20SAF%20%E2%80%94%20Livello%20SAF%20Avanzato%20%E2%80%93%20Allegato%20All.%202"
+    },
+    {
+     "n": "All. 3",
+     "titolo": "Programma didattico FORMATORE SAF AVANZATO",
+     "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2025-01_all-III.pdf",
+     "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2025-01_all-III.pdf&n=Circolare%20DCF-01%2F2025%20%E2%80%93%20Sistema%20di%20formazione%20del%20personale%20del%20Corpo%20Nazionale%20dei%20Vigili%20del%20Fuoco%20nel%20settore%20SAF%20%E2%80%94%20Livello%20SAF%20Avanzato%20%E2%80%93%20Allegato%20All.%203"
+    },
+    {
+     "n": "All. 4",
+     "titolo": "Mantenimenti settore SAF AVANZATO",
+     "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2025-01_all-IV.pdf",
+     "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2025-01_all-IV.pdf&n=Circolare%20DCF-01%2F2025%20%E2%80%93%20Sistema%20di%20formazione%20del%20personale%20del%20Corpo%20Nazionale%20dei%20Vigili%20del%20Fuoco%20nel%20settore%20SAF%20%E2%80%94%20Livello%20SAF%20Avanzato%20%E2%80%93%20Allegato%20All.%204"
+    }
+   ]
+  },
+  {
+   "id": "circ-misa-2001-01",
+   "tipo": "circolare",
+   "numero": "MI.SA. 1/2001",
+   "titolo": "Organizzazione del settore SAF",
+   "ente": "Ministero dell'Interno – Dir. Gen. Protezione Civile e Servizi Antincendi, Servizio Tecnico Centrale – Ispettorato per l'Emergenza",
+   "data": "2001-03-12",
+   "sezione": "saf",
+   "argomenti": [
+    "organizzazione-intervento",
+    "formazione-livelli"
+   ],
+   "descrizione": "ORGANIZZAZIONE SETTORE SAF marzo 2001",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-misa-2001-01.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-misa-2001-01.pdf&n=Circolare%20MI.SA.%201%2F2001%20%E2%80%93%20Organizzazione%20del%20settore%20SAF",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-misa-2001-01"
+  },
+  {
+   "id": "circ-misa-2001-03",
+   "tipo": "circolare",
+   "numero": "MI.SA. 3/2001",
+   "titolo": "Addestramento minimo obbligatorio per il personale operativo abilitato all'uso delle tecniche SAF",
+   "ente": "Ministero dell'Interno – Dir. Gen. Protezione Civile e Servizi Antincendi, Servizio Tecnico Centrale – Ispettorato per l'Emergenza",
+   "data": "2001",
+   "sezione": "saf",
+   "argomenti": [
+    "mantenimento"
+   ],
+   "descrizione": "MISA N°3 DEL 2001",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-misa-2001-03.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-misa-2001-03.pdf&n=Circolare%20MI.SA.%203%2F2001%20%E2%80%93%20Addestramento%20minimo%20obbligatorio%20per%20il%20personale%20operativo%20abilitato%20all%27uso%20delle%20tecniche%20SAF",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-misa-2001-03"
+  },
+  {
+   "id": "circ-em-2013-3058",
+   "tipo": "circolare",
+   "numero": "EM 3058/3706",
+   "titolo": "Sicurezza delle operazioni SAF in attività di soccorso ed esercitazioni",
+   "ente": "DipVVF – DCEMER (Direzione Centrale per l'Emergenza e il Soccorso Tecnico)",
+   "data": "2013-05-15",
+   "sezione": "sicurezza",
+   "argomenti": [
+    "valutazione-rischi",
+    "sicura-doppia-corda"
+   ],
+   "descrizione": "SICUREZZA OPERAZIONI SAF",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-em-2013-3058.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-em-2013-3058.pdf&n=Circolare%20EM%203058%2F3706%20%E2%80%93%20Sicurezza%20delle%20operazioni%20SAF%20in%20attivit%C3%A0%20di%20soccorso%20ed%20esercitazioni",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-em-2013-3058"
+  },
+  {
+   "id": "circ-em-2014-0528",
+   "tipo": "circolare",
+   "numero": "Nota DCEMER del 26/05/2014",
+   "titolo": "Chiarimenti sulla circolare EM 3058/3706 – Sicurezza nelle operazioni SAF",
+   "ente": "DipVVF – DCEMER (Direzione Centrale per l'Emergenza e il Soccorso Tecnico)",
+   "data": "2014-05-28",
+   "sezione": "sicurezza",
+   "argomenti": [
+    "valutazione-rischi",
+    "sicura-doppia-corda",
+    "anticaduta"
+   ],
+   "descrizione": "CHIARIMENTI SICUREZZA OPERAZIONI SAF",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-em-2014-0528.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-em-2014-0528.pdf&n=Circolare%20Nota%20DCEMER%20del%2026%2F05%2F2014%20%E2%80%93%20Chiarimenti%20sulla%20circolare%20EM%203058%2F3706%20%E2%80%93%20Sicurezza%20nelle%20operazioni%20SAF",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-em-2014-0528"
+  },
+  {
+   "id": "circ-em-2015-4298",
+   "tipo": "circolare",
+   "numero": "EM 4298",
+   "titolo": "Sperimentazione tecniche per interventi in forra SAF – richiesta di assenso",
+   "ente": "DipVVF – DCEMER (Direzione Centrale per l'Emergenza e il Soccorso Tecnico)",
+   "data": "2015-04-21",
+   "protocollo": "DCEMER.REGISTRO UFFICIALE.U.0004298.21-04-2015",
+   "sezione": "saf",
+   "argomenti": [
+    "forra"
+   ],
+   "descrizione": "SPERIMENTAZIONE TECNICHE SAF IN FORRA",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-em-2015-4298.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-em-2015-4298.pdf&n=Circolare%20EM%204298%20%E2%80%93%20Sperimentazione%20tecniche%20per%20interventi%20in%20forra%20SAF%20%E2%80%93%20richiesta%20di%20assenso",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-em-2015-4298"
+  },
+  {
+   "id": "circ-dcf-2015-37654",
+   "tipo": "circolare",
+   "numero": "DCFORM 37654",
+   "titolo": "Regolamento per la disciplina delle attività di mantenimento e re-training per le attività specialistiche e di specializzazione",
+   "ente": "DipVVF – DCFORM (Direzione Centrale per la Formazione)",
+   "data": "2015-11-04",
+   "protocollo": "DCFORM.REGISTRO UFFICIALE.0037654.U.04-11-2015",
+   "sezione": "saf",
+   "argomenti": [
+    "mantenimento",
+    "formazione-livelli"
+   ],
+   "descrizione": "REGOLAMENTO ATTIVITA' DI MANTENIMENTO",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2015-37654.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2015-37654.pdf&n=Circolare%20DCFORM%2037654%20%E2%80%93%20Regolamento%20per%20la%20disciplina%20delle%20attivit%C3%A0%20di%20mantenimento%20e%20re-training%20per%20le%20attivit%C3%A0%20specialistiche%20e%20di%20specializzazione",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-dcf-2015-37654"
+  },
+  {
+   "id": "circ-em-2015-10",
+   "tipo": "circolare",
+   "numero": "EM 10/2015",
+   "titolo": "Circolare applicativa del progetto di riordino del C.N.VV.F. al settore SAF",
+   "ente": "DipVVF – DCEMER (Direzione Centrale per l'Emergenza e il Soccorso Tecnico)",
+   "data": "2015-12-23",
+   "protocollo": "DCEMER.REGISTRO UFFICIALE.U.0016195.23-12-2015",
+   "sezione": "saf",
+   "argomenti": [
+    "organizzazione-intervento",
+    "formazione-livelli"
+   ],
+   "descrizione": "RIORDINO SETTORE SAF",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-em-2015-10.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-em-2015-10.pdf&n=Circolare%20EM%2010%2F2015%20%E2%80%93%20Circolare%20applicativa%20del%20progetto%20di%20riordino%20del%20C.N.VV.F.%20al%20settore%20SAF",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-em-2015-10"
+  },
+  {
+   "id": "circ-em-2015-11",
+   "tipo": "circolare",
+   "numero": "EM 11/2015",
+   "titolo": "Qualificazione, composizione e dotazioni del Servizio di Elisoccorso",
+   "ente": "DipVVF – DCEMER (Direzione Centrale per l'Emergenza e il Soccorso Tecnico)",
+   "data": "2015-12-23",
+   "protocollo": "DCEMER.REGISTRO UFFICIALE.U.0016196.23-12-2015",
+   "sezione": "saf",
+   "argomenti": [
+    "interfaccia-elicottero",
+    "organizzazione-intervento"
+   ],
+   "descrizione": "SERVIZIO ELISOCCORSO",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-em-2015-11.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-em-2015-11.pdf&n=Circolare%20EM%2011%2F2015%20%E2%80%93%20Qualificazione%2C%20composizione%20e%20dotazioni%20del%20Servizio%20di%20Elisoccorso",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-em-2015-11"
+  },
+  {
+   "id": "circ-em-2016-16938",
+   "tipo": "circolare",
+   "numero": "EM 16938",
+   "titolo": "Sicurezza nelle operazioni con tecniche SAF in attività di soccorso, di addestramento e di formazione",
+   "ente": "DipVVF – DCEMER (Direzione Centrale per l'Emergenza e il Soccorso Tecnico)",
+   "data": "2016-11-22",
+   "protocollo": "DCEMER.REGISTRO UFFICIALE.U.0016938.22-11-2016",
+   "sezione": "sicurezza",
+   "argomenti": [
+    "valutazione-rischi",
+    "sicura-doppia-corda"
+   ],
+   "descrizione": "SICUREZZA OPERAZIONI SAF",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-em-2016-16938.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-em-2016-16938.pdf&n=Circolare%20EM%2016938%20%E2%80%93%20Sicurezza%20nelle%20operazioni%20con%20tecniche%20SAF%20in%20attivit%C3%A0%20di%20soccorso%2C%20di%20addestramento%20e%20di%20formazione",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-em-2016-16938"
+  },
+  {
+   "id": "circ-em-2018-1336",
+   "tipo": "circolare",
+   "numero": "EM 1336",
+   "titolo": "Procedure di sicurezza nelle operazioni con tecniche SAF in attività di soccorso, addestramento e formazione",
+   "ente": "DipVVF – DCEMER (Direzione Centrale per l'Emergenza e il Soccorso Tecnico)",
+   "data": "2018-01-12",
+   "protocollo": "DCEMER.REGISTRO UFFICIALE.U.0001336.12-01-2018",
+   "sezione": "sicurezza",
+   "argomenti": [
+    "valutazione-rischi",
+    "sicura-doppia-corda"
+   ],
+   "descrizione": "SICUREZZA OPERAZIONI SAF",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-em-2018-1336.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-em-2018-1336.pdf&n=Circolare%20EM%201336%20%E2%80%93%20Procedure%20di%20sicurezza%20nelle%20operazioni%20con%20tecniche%20SAF%20in%20attivit%C3%A0%20di%20soccorso%2C%20addestramento%20e%20formazione",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-em-2018-1336"
+  },
+  {
+   "id": "circ-dcf-2020-01-avvio",
+   "tipo": "circolare",
+   "numero": "DCFORM 22490",
+   "titolo": "Circolare DCF-01/2020 – Avvio delle attività formative",
+   "ente": "DipVVF – DCFORM (Direzione Centrale per la Formazione)",
+   "data": "2020-09-17",
+   "protocollo": "DCFORM.REGISTRO UFFICIALE.0022490.U.17-09-2020",
+   "sezione": "saf",
+   "livelli": [
+    "basico"
+   ],
+   "argomenti": [
+    "formazione-livelli",
+    "formatori"
+   ],
+   "descrizione": "AVVIO ATTIVITA'",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2020-01-avvio.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2020-01-avvio.pdf&n=Circolare%20DCFORM%2022490%20%E2%80%93%20Circolare%20DCF-01%2F2020%20%E2%80%93%20Avvio%20delle%20attivit%C3%A0%20formative",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-dcf-2020-01-avvio"
+  },
+  {
+   "id": "circ-staff-2023-24511",
+   "tipo": "circolare",
+   "numero": "STAFFCNVVF 24511",
+   "titolo": "Competenze del CNVVF e del Corpo Nazionale Soccorso Alpino e Speleologico (CNSAS) – parere dell'Avvocatura dello Stato",
+   "ente": "DipVVF – Capo del Corpo Nazionale dei Vigili del Fuoco",
+   "data": "2023-11-20",
+   "protocollo": "STAFFCNVVF.REGISTRO UFFICIALE.U.0024511.20-11-2023",
+   "sezione": "saf",
+   "argomenti": [
+    "organizzazione-intervento",
+    "montagna",
+    "grotta"
+   ],
+   "descrizione": "COMPETENZE CNVVF/CNSAS - PARERE AVVOCATURA DELLO STATO",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-staff-2023-24511.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-staff-2023-24511.pdf&n=Circolare%20STAFFCNVVF%2024511%20%E2%80%93%20Competenze%20del%20CNVVF%20e%20del%20Corpo%20Nazionale%20Soccorso%20Alpino%20e%20Speleologico%20%28CNSAS%29%20%E2%80%93%20parere%20dell%27Avvocatura%20dello%20Stato",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-staff-2023-24511"
+  },
+  {
+   "id": "circ-em-2023-46258",
+   "tipo": "circolare",
+   "numero": "EM 46258",
+   "titolo": "Abilitazione specializzazione SAF – SAF 1B e SAF Basico. Chiarimenti",
+   "ente": "DipVVF – DCEMER (Direzione Centrale per l'Emergenza e il Soccorso Tecnico)",
+   "data": "2023-11-22",
+   "protocollo": "DCEMER.REGISTRO UFFICIALE.U.0046258.22-11-2023",
+   "sezione": "saf",
+   "livelli": [
+    "basico"
+   ],
+   "argomenti": [
+    "formazione-livelli",
+    "organizzazione-intervento"
+   ],
+   "descrizione": "Chiarimenti SAF Basico-SAF 1B",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-em-2023-46258.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-em-2023-46258.pdf&n=Circolare%20EM%2046258%20%E2%80%93%20Abilitazione%20specializzazione%20SAF%20%E2%80%93%20SAF%201B%20e%20SAF%20Basico.%20Chiarimenti",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-em-2023-46258"
+  },
+  {
+   "id": "circ-em-2016-12",
+   "tipo": "circolare",
+   "numero": "EM 12/2016",
+   "titolo": "Contrasto al Rischio Acquatico (CRA) – soccorritori fluviali-alluvionali (SFA) e soccorritori acquatici (SA)",
+   "ente": "DipVVF – DCEMER (Direzione Centrale per l'Emergenza e il Soccorso Tecnico)",
+   "data": "2016-01-13",
+   "protocollo": "DCEMER.REGISTRO UFFICIALE.U.0000323.13-01-2016",
+   "sezione": "cra",
+   "argomenti": [
+    "fluviale",
+    "formazione-livelli",
+    "mantenimento"
+   ],
+   "descrizione": "Contrasto Rischio Acquatico",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-em-2016-12.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-em-2016-12.pdf&n=Circolare%20EM%2012%2F2016%20%E2%80%93%20Contrasto%20al%20Rischio%20Acquatico%20%28CRA%29%20%E2%80%93%20soccorritori%20fluviali-alluvionali%20%28SFA%29%20e%20soccorritori%20acquatici%20%28SA%29",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-em-2016-12"
+  },
+  {
+   "id": "circ-dcf-2017-31345",
+   "tipo": "circolare",
+   "numero": "DCFORM 31345",
+   "titolo": "Chiarimento circolare EM 12/2016 – mantenimento delle abilitazioni SFA e SA",
+   "ente": "DipVVF – DCFORM (Direzione Centrale per la Formazione)",
+   "data": "2017-10-24",
+   "protocollo": "DCFORM.REGISTRO UFFICIALE.0031345.U.24-10-2017",
+   "sezione": "cra",
+   "argomenti": [
+    "fluviale",
+    "mantenimento"
+   ],
+   "descrizione": "Chiarimento circolare EM 12/2016",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dcf-2017-31345.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dcf-2017-31345.pdf&n=Circolare%20DCFORM%2031345%20%E2%80%93%20Chiarimento%20circolare%20EM%2012%2F2016%20%E2%80%93%20mantenimento%20delle%20abilitazioni%20SFA%20e%20SA",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-dcf-2017-31345"
+  },
+  {
+   "id": "circ-dce-2007-1774",
+   "tipo": "circolare",
+   "numero": "DCE 1774 (SAS/SA/ORG)",
+   "titolo": "Soccorso acquatico di superficie – Organizzazione delle squadre non specialistiche",
+   "ente": "DipVVF – DCEMER (Direzione Centrale per l'Emergenza e il Soccorso Tecnico)",
+   "data": "2007-05-30",
+   "sezione": "cra",
+   "argomenti": [
+    "fluviale",
+    "organizzazione-intervento"
+   ],
+   "descrizione": "Soccorso Acquatico di superficie - 30/5/2007",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-dce-2007-1774.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-dce-2007-1774.pdf&n=Circolare%20DCE%201774%20%28SAS%2FSA%2FORG%29%20%E2%80%93%20Soccorso%20acquatico%20di%20superficie%20%E2%80%93%20Organizzazione%20delle%20squadre%20non%20specialistiche",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-dce-2007-1774"
+  },
+  {
+   "id": "circ-em-2010-2337",
+   "tipo": "circolare",
+   "numero": "EM 2337",
+   "titolo": "Sollevamento di persone con l'ausilio di autogrù",
+   "ente": "DipVVF – DCEMER (Direzione Centrale per l'Emergenza e il Soccorso Tecnico)",
+   "data": "2010-05-03",
+   "sezione": "utili",
+   "argomenti": [
+    "sollevamento",
+    "autoscale-piattaforme",
+    "urbano-quota"
+   ],
+   "descrizione": "Sollevamento di persone con autogrù",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-em-2010-2337.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-em-2010-2337.pdf&n=Circolare%20EM%202337%20%E2%80%93%20Sollevamento%20di%20persone%20con%20l%27ausilio%20di%20autogr%C3%B9",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-em-2010-2337"
+  },
+  {
+   "id": "lc-mlps-2011-3326",
+   "tipo": "circolare",
+   "numero": "Lettera circ. Min. Lavoro 3326",
+   "titolo": "Concetto di eccezionalità nel sollevamento di persone (D.Lgs. 81/2008, all. VI punto 3.1.4)",
+   "ente": "Ministero del Lavoro e delle Politiche Sociali – Dir. Gen. Tutela delle condizioni di lavoro",
+   "data": "2011-02-10",
+   "protocollo": "15/SEGR/0003326 del 10-02-2011",
+   "sezione": "utili",
+   "argomenti": [
+    "sollevamento",
+    "valutazione-rischi"
+   ],
+   "descrizione": "Concetto di eccezionalità (DL 81/08)",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/lc-mlps-2011-3326.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=lc-mlps-2011-3326.pdf&n=Lettera%20circ.%20Min.%20Lavoro%203326%20%E2%80%93%20Concetto%20di%20eccezionalit%C3%A0%20nel%20sollevamento%20di%20persone%20%28D.Lgs.%2081%2F2008%2C%20all.%20VI%20punto%203.1.4%29",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-lc-mlps-2011-3326"
+  },
+  {
+   "id": "circ-em-2011-01",
+   "tipo": "circolare",
+   "numero": "EM-01/2011",
+   "titolo": "Riorganizzazione delle Colonne Mobili Regionali e del dispositivo di mobilitazione per grande calamità",
+   "ente": "DipVVF – DCEMER (Direzione Centrale per l'Emergenza e il Soccorso Tecnico)",
+   "data": "2011-04-12",
+   "sezione": "cm",
+   "argomenti": [
+    "organizzazione-intervento"
+   ],
+   "descrizione": "Riorganizzazione Colonne Mobili",
+   "pdf": "https://saf-vvf.github.io/saf-documenti/circ-em-2011-01.pdf",
+   "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-em-2011-01.pdf&n=Circolare%20EM-01%2F2011%20%E2%80%93%20Riorganizzazione%20delle%20Colonne%20Mobili%20Regionali%20e%20del%20dispositivo%20di%20mobilitazione%20per%20grande%20calamit%C3%A0",
+   "app": "https://saf-vvf.github.io/saf-documenti/#c-circ-em-2011-01",
+   "allegati": [
+    {
+     "n": "All.",
+     "titolo": "Allegato Revisione Circolare EM 01-2020",
+     "pdf": "https://saf-vvf.github.io/saf-documenti/circ-em-2011-01_all-manuale-2020.pdf",
+     "apri": "https://saf-vvf.github.io/saf-documenti/viewer.html?file=circ-em-2011-01_all-manuale-2020.pdf&n=Circolare%20EM-01%2F2011%20%E2%80%93%20Riorganizzazione%20delle%20Colonne%20Mobili%20Regionali%20e%20del%20dispositivo%20di%20mobilitazione%20per%20grande%20calamit%C3%A0%20%E2%80%93%20Allegato%20All."
+    }
+   ]
+  }
+ ]
+}

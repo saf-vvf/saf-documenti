@@ -1,0 +1,21 @@
+{
+ "fonte": "SAFe – Supporto Operatore SAF (VVF)",
+ "sito": "https://saf-vvf.github.io/saf-documenti/",
+ "versione_app": "1.4",
+ "aggiornato": "01/12/2026",
+ "contenuto": "indice dei file di dati",
+ "nota": "Documenti VVF e note dei produttori: dati per consultazione e collegamento. I PDF restano dei rispettivi enti e produttori.",
+ "file": {
+  "manuali.json": "https://saf-vvf.github.io/saf-documenti/dati/manuali.json",
+  "circolari.json": "https://saf-vvf.github.io/saf-documenti/dati/circolari.json",
+  "bugiardini.json": "https://saf-vvf.github.io/saf-documenti/dati/bugiardini.json",
+  "argomenti.json": "https://saf-vvf.github.io/saf-documenti/dati/argomenti.json"
+ },
+ "conteggi": {
+  "manuali": 6,
+  "altri_manuali": 4,
+  "schede": 435,
+  "circolari": 21,
+  "bugiardini": 64
+ }
+}
