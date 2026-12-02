@@ -15822,7 +15822,7 @@ function sdScheda(o, titolo) {
     <dl class="meta"><dt>Comando ${esc(c.n)}</dt><dd><b class="sdch">${esc(c.ch || '—')}</b></dd><dt>Direzione ${esc(c.d)}</dt><dd><b class="sdch">${esc(c.chd || (dr && dr.ch) || '—')}</b></dd><dt>Nazionale (CON)</dt><dd><b class="sdch">${esc((SD.nazionali[0] || {}).ch || '—')}</b></dd></dl>
 </div>
     <div class="card lab sdinfo" style="--lc:#e07000"><h4>☎️ Sale operative</h4>
-    <dl class="meta"><dt>SO Comando ${esc(c.n)}</dt><dd>${sdTel(c.t)}</dd><dt>SO Direzione ${esc(c.d)}</dt><dd>${sdTel(c.td || (dr && dr.t))}</dd>${c.tc ? `<dt>Centralino</dt><dd>${sdTel(c.tc)}</dd>` : ''}${c.e ? `<dt>Email SO</dt><dd><a href="mailto:${esc(c.e)}">${esc(c.e)}</a></dd>` : ''}</dl>
+    <dl class="meta"><dt>SO Comando ${esc(c.n)}</dt><dd>${sdTel(c.t)}</dd><dt>SO Direzione ${esc(c.d)}</dt><dd>${sdTel(c.td || (dr && dr.t))}</dd>${c.e ? `<dt>Email SO</dt><dd><a href="mailto:${esc(c.e)}">${esc(c.e)}</a></dd>` : ''}</dl>
 </div>
     ${conf.length ? `<div class="card lab sdinfo" style="--lc:#6a1b9a"><h4>🗺️ Comandi confinanti (${conf.length})</h4><div class="chips">${conf.map(x => `<a class="chip" href="#t-sedi~${x.k}">${esc(x.n)}</a>`).join('')}</div></div>` : ''}` : ''}`;
 }
