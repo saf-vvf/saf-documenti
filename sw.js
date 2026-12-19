@@ -1,9 +1,9 @@
 // Service worker di SAFe – Supporto Operatore: rende l'app utilizzabile senza rete.
-const SHELL_CACHE = 'saf-shell-v30';
+const SHELL_CACHE = 'saf-shell-v31';
 const PDF_CACHE = 'saf-pdf';
 const SHELL = [
   './', 'index.html', 'viewer.html', 'sedi.json', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-192.png', 'icon-maskable-512.png', 'apple-touch-icon.png',
-  'pdfjs/pdf.min.js', 'pdfjs/pdf.worker.min.js'
+  'pdfjs/pdf.min.js', 'pdfjs/pdf.worker.min.js', 'splash-base.png', 'splash-heli.png', 'splash-resc.png'
 ];
 
 self.addEventListener('install', e => {

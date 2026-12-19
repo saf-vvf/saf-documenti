@@ -217,6 +217,19 @@ footer .info{margin-left:0}
 #splash img.mk{width:min(72vw,290px);border-radius:30%}
 #splash p{margin:0;color:#fff;font-family:var(--display);font-size:1.4rem;letter-spacing:.02em}
 #splash.out{opacity:0;pointer-events:none}
+#splash .mkan{position:relative;width:min(72vw,290px);aspect-ratio:1;border-radius:30%;overflow:hidden;background:#fdeb05;box-shadow:0 6px 30px #0006}
+#splash .mkan img{position:absolute;display:block;max-width:none;user-select:none;border-radius:0}
+#splash .mka-b,#splash .mka-i{inset:0;width:100%;height:100%}
+#splash .mka-h,#splash .mka-hb{position:absolute;inset:0}
+#splash .mka-h{transform-origin:66% 22%;animation:mkaIn 1.25s cubic-bezier(.2,.7,.3,1) .15s both}
+#splash .mka-hb{animation:mkaBob 1.1s ease-in-out 1.4s infinite alternate}
+#splash .mka-rw{position:absolute;left:0;top:35.24%;width:100%;height:64.76%;overflow:hidden}
+#splash .mka-r{left:0;top:-54.42%;width:100%;height:154.42%;transform:translateY(-16.2%);animation:mkaGiu 1.25s linear 1.45s forwards}
+#splash .mka-c{position:absolute;left:63.25%;top:35.24%;width:max(1px,.42%);height:0;background:#000;animation:mkaCavo 1.25s linear 1.45s forwards}
+@keyframes mkaIn{0%{transform:translate(62%,-7%) rotate(-9deg)}70%{transform:translate(-2%,0) rotate(3deg)}100%{transform:none}}
+@keyframes mkaBob{to{transform:translateY(-.9%)}}
+@keyframes mkaGiu{0%{transform:translateY(-16.2%);animation-timing-function:ease-out}62%{transform:translateY(-2.52%);animation-timing-function:ease-in-out}100%{transform:none}}
+@keyframes mkaCavo{0%,62%{height:0}100%{height:2.53%}}
 
 mark{background:#fdeb05;color:#14181d;border-radius:2px;padding:0 1px}
 .ftss{font-size:.86rem;font-weight:400}
@@ -378,7 +391,7 @@ button.seg-l{background:none;border:0;font:inherit;cursor:pointer;padding:0;marg
 </header>
 <main id="view"></main>
 <footer><a class="info" href="#info" aria-label="Informazioni e supporto">i</a><div><a href="#info">Informazioni, sviluppo e supporto</a> · Iniziativa non ufficiale: non sostituisce la documentazione ufficiale del CNVVF. Verifica sempre data e stato del documento.</div></footer>
-<script>window.SAF_SPLASH="icon-maskable-512.png";window.SAF_SIMG="sacche-img.json";window.SAF_GC="saf-supporto";window.SAF_TXT="testo.json";
+<script>window.SAF_SPLASH="icon-maskable-512.png";window.SAF_ANIM=1;window.SAF_SIMG="sacche-img.json";window.SAF_GC="saf-supporto";window.SAF_TXT="testo.json";
 window.SAFDATA = {
  "argomenti": [
   {
@@ -14819,7 +14832,7 @@ function novitaCheck() {
     /* le novità si considerano lette solo quando si chiude il messaggio; un tocco sullo sfondo nei primi 2 s (es. sul campo di ricerca) non lo chiude */
     const t0 = Date.now(), chiudi = () => { segna(); w.remove(); };
     document.body.appendChild(w); document.getElementById('nv-ok').onclick = chiudi; w.onclick = e => { if (e.target === w && Date.now() - t0 > 2000) chiudi(); };
-  }, document.getElementById('splash') ? 3200 : 300);
+  }, document.getElementById('splash') ? (document.querySelector('#splash .mkan') ? 4100 : 3200) : 300);
 }
 /* --- coordinate: calcoli geodetici (WGS84, UTM, MGRS, ED50, Roma40 Gauss-Boaga) --- */
 const GEO = (() => {
@@ -16101,11 +16114,16 @@ setLevel('__init__');
 (() => {
   const src = (window.SAF_SPLASH || document.querySelector('#brand img')?.src); if (!src) return;
   const s = document.createElement('div'); s.id = 'splash';
-  s.innerHTML = `<img src="${src}" alt=""${window.SAF_SPLASH ? ' class="mk"' : ''}>`;
-  const im = s.querySelector('img'); im.onerror = () => { im.onerror = null; im.className = ''; im.src = document.querySelector('#brand img').src; };
+  /* icona animata: l'elicottero entra da destra e il soccorritore si cala con il verricello */
+  const anim = window.SAF_ANIM && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  if (anim) s.innerHTML = `<div class="mkan"><img class="mka-b" src="splash-base.png" alt=""><div class="mka-h"><div class="mka-hb"><div class="mka-rw"><img class="mka-r" src="splash-resc.png" alt=""></div><div class="mka-c"></div><img class="mka-i" src="splash-heli.png" alt=""></div></div></div>`;
+  else s.innerHTML = `<img src="${src}" alt=""${window.SAF_SPLASH ? ' class="mk"' : ''}>`;
+  const im = s.querySelector('img'), fb = () => { s.innerHTML = '<img src="' + (window.SAF_SPLASH || document.querySelector('#brand img').src) + '" alt="" class="mk">'; };
+  if (anim) s.querySelectorAll('img').forEach(i => i.onerror = () => { if (s.querySelector('.mkan')) fb(); });
+  else im.onerror = () => { im.onerror = null; im.className = ''; im.src = document.querySelector('#brand img').src; };
   document.body.appendChild(s);
   const hide = () => { s.classList.add('out'); setTimeout(() => s.remove(), 600); };
-  setTimeout(hide, 2500);
+  setTimeout(hide, anim ? 3400 : 2500);
   s.addEventListener('click', hide);
 })();
 
